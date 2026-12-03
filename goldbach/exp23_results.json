@@ -1,0 +1,110 @@
+{
+  "elapsed_seconds": 36.29,
+  "windows": [
+    {
+      "two_n_range": [
+        2000000,
+        2040000
+      ],
+      "count": 20001,
+      "elapsed_s": 2.62,
+      "min_G": 7164,
+      "max_G": 29069,
+      "mean_G_over_HL": 0.985991,
+      "std_G_over_HL": 0.00524,
+      "min_G_over_HL": 0.962425,
+      "min_ratio_at": 2014238,
+      "max_G_over_HL": 1.008697,
+      "max_ratio_at": 2010052,
+      "mean_Z_score": -1.4645,
+      "std_Z_score": 0.5832,
+      "min_Z_score": -3.5469,
+      "max_Z_score": 0.7903,
+      "cramer_poisson_exp_neg_minG": 0.0
+    },
+    {
+      "two_n_range": [
+        5000000,
+        5040000
+      ],
+      "count": 20001,
+      "elapsed_s": 3.42,
+      "min_G": 15785,
+      "max_G": 62476,
+      "mean_G_over_HL": 0.988522,
+      "std_G_over_HL": 0.003523,
+      "min_G_over_HL": 0.971812,
+      "min_ratio_at": 5032088,
+      "max_G_over_HL": 1.0074,
+      "max_ratio_at": 5008282,
+      "mean_Z_score": -1.7691,
+      "std_Z_score": 0.6113,
+      "min_Z_score": -4.1636,
+      "max_Z_score": 0.9416,
+      "cramer_poisson_exp_neg_minG": 0.0
+    },
+    {
+      "two_n_range": [
+        10000000,
+        10040000
+      ],
+      "count": 20001,
+      "elapsed_s": 5.16,
+      "min_G": 28721,
+      "max_G": 113982,
+      "mean_G_over_HL": 0.989346,
+      "std_G_over_HL": 0.002673,
+      "min_G_over_HL": 0.976052,
+      "min_ratio_at": 10019192,
+      "max_G_over_HL": 1.001048,
+      "max_ratio_at": 10023784,
+      "mean_Z_score": -2.2112,
+      "std_Z_score": 0.6685,
+      "min_Z_score": -4.8156,
+      "max_Z_score": 0.1838,
+      "cramer_poisson_exp_neg_minG": 0.0
+    },
+    {
+      "two_n_range": [
+        20000000,
+        20040000
+      ],
+      "count": 20001,
+      "elapsed_s": 9.35,
+      "min_G": 52747,
+      "max_G": 224055,
+      "mean_G_over_HL": 0.991011,
+      "std_G_over_HL": 0.002027,
+      "min_G_over_HL": 0.982409,
+      "min_ratio_at": 20020732,
+      "max_G_over_HL": 0.999849,
+      "max_ratio_at": 20008762,
+      "mean_Z_score": -2.5198,
+      "std_Z_score": 0.7138,
+      "min_Z_score": -5.2235,
+      "max_Z_score": -0.0361,
+      "cramer_poisson_exp_neg_minG": 0.0
+    },
+    {
+      "two_n_range": [
+        39960000,
+        40000000
+      ],
+      "count": 20001,
+      "elapsed_s": 14.64,
+      "min_G": 96842,
+      "max_G": 388992,
+      "mean_G_over_HL": 0.991975,
+      "std_G_over_HL": 0.001525,
+      "min_G_over_HL": 0.984354,
+      "min_ratio_at": 39989732,
+      "max_G_over_HL": 0.998881,
+      "max_ratio_at": 39961846,
+      "mean_Z_score": -3.0434,
+      "std_Z_score": 0.788,
+      "min_Z_score": -6.016,
+      "max_Z_score": -0.3506,
+      "cramer_poisson_exp_neg_minG": 0.0
+    }
+  ]
+}

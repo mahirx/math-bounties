@@ -1,0 +1,178 @@
+{
+  "elapsed_seconds": 1.14,
+  "part_a_joint_survival_hazard": {
+    "range": [
+      1000000,
+      1200000
+    ],
+    "total_evens": 100001,
+    "k_max_tested": 80,
+    "survivors_at_k_max": 2,
+    "checkpoints": [
+      {
+        "k": 1,
+        "p_k": 3,
+        "survivors": 85562,
+        "survival_fraction": 0.855611,
+        "independent_odd_pred": 0.856227
+      },
+      {
+        "k": 3,
+        "p_k": 7,
+        "survivors": 60949,
+        "survival_fraction": 0.609484,
+        "independent_odd_pred": 0.627721
+      },
+      {
+        "k": 5,
+        "p_k": 13,
+        "survivors": 43667,
+        "survival_fraction": 0.436666,
+        "independent_odd_pred": 0.460198
+      },
+      {
+        "k": 10,
+        "p_k": 31,
+        "survivors": 19443,
+        "survival_fraction": 0.194428,
+        "independent_odd_pred": 0.211782
+      },
+      {
+        "k": 20,
+        "p_k": 73,
+        "survivors": 4740,
+        "survival_fraction": 0.0474,
+        "independent_odd_pred": 0.044852
+      },
+      {
+        "k": 30,
+        "p_k": 127,
+        "survivors": 1201,
+        "survival_fraction": 0.01201,
+        "independent_odd_pred": 0.009499
+      },
+      {
+        "k": 50,
+        "p_k": 233,
+        "survivors": 84,
+        "survival_fraction": 0.00084,
+        "independent_odd_pred": 0.000426
+      },
+      {
+        "k": 80,
+        "p_k": 419,
+        "survivors": 2,
+        "survival_fraction": 2e-05,
+        "independent_odd_pred": 4e-06
+      }
+    ]
+  },
+  "part_b_bit_modular_indistinguishability": {
+    "range": [
+      100000,
+      1000000
+    ],
+    "z_rough": 300,
+    "count_Omega1_primes": 68906,
+    "count_Omega2_semiprimes": 16348,
+    "max_single_bit_bias": 0.13889,
+    "worst_bit": 19,
+    "max_xor_pair_bias": 0.01139,
+    "worst_xor_pair": [
+      3,
+      13
+    ],
+    "popcount_odd_Om1": 0.53016,
+    "popcount_odd_Om2": 0.52673,
+    "popcount_parity_diff": 0.00343,
+    "modular_TV_distances": [
+      {
+        "q": 3,
+        "TV_distance": 0.00125
+      },
+      {
+        "q": 5,
+        "TV_distance": 0.00199
+      },
+      {
+        "q": 7,
+        "TV_distance": 0.00288
+      },
+      {
+        "q": 11,
+        "TV_distance": 0.00336
+      },
+      {
+        "q": 13,
+        "TV_distance": 0.00338
+      },
+      {
+        "q": 17,
+        "TV_distance": 0.00561
+      },
+      {
+        "q": 31,
+        "TV_distance": 0.00593
+      },
+      {
+        "q": 47,
+        "TV_distance": 0.00927
+      }
+    ],
+    "sampling_noise_scale_1_over_sqrt_N": 0.00782
+  },
+  "part_b_dyadic_524k_1048k": {
+    "range": [
+      524288,
+      1048575
+    ],
+    "z_rough": 300,
+    "count_Omega1_primes": 38635,
+    "count_Omega2_semiprimes": 11788,
+    "max_single_bit_bias": 0.03493,
+    "worst_bit": 18,
+    "max_xor_pair_bias": 0.01585,
+    "worst_xor_pair": [
+      5,
+      13
+    ],
+    "popcount_odd_Om1": 0.5415,
+    "popcount_odd_Om2": 0.53487,
+    "popcount_parity_diff": 0.00664,
+    "modular_TV_distances": [
+      {
+        "q": 3,
+        "TV_distance": 0.00109
+      },
+      {
+        "q": 5,
+        "TV_distance": 0.00198
+      },
+      {
+        "q": 7,
+        "TV_distance": 0.0017
+      },
+      {
+        "q": 11,
+        "TV_distance": 0.00396
+      },
+      {
+        "q": 13,
+        "TV_distance": 0.00665
+      },
+      {
+        "q": 17,
+        "TV_distance": 0.00857
+      },
+      {
+        "q": 31,
+        "TV_distance": 0.011
+      },
+      {
+        "q": 47,
+        "TV_distance": 0.01672
+      }
+    ],
+    "sampling_noise_scale_1_over_sqrt_N": 0.00921
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "elapsed_seconds": 32.65,
+  "part_a_beurling_counterexamples": {
+    "limit": 1000000,
+    "true_pi_limit": 78498,
+    "beurling_B1_1mod4": {
+      "pi_B1_limit": 78498,
+      "PNT_ratio_at_limit": 1.0,
+      "checked_evens_up_to": 100000,
+      "even_failures": 24998,
+      "even_failure_pct": 50.0,
+      "mod4_eq0_failures": 24998,
+      "mod4_eq0_total": 24998
+    },
+    "beurling_B2_mod5_obstruction": {
+      "pi_B2_limit": 59612,
+      "PNT_ratio_at_limit": 0.759408,
+      "mod12_distribution": {
+        "1": 14882,
+        "5": 14913,
+        "7": 14919,
+        "11": 14895
+      },
+      "checked_evens_up_to": 100000,
+      "even_failures": 13238,
+      "mod10_eq0_failures": 6185,
+      "mod10_eq0_total": 10000
+    }
+  },
+  "part_b_basis_fragility": [
+    {
+      "keep_prob": 1.0,
+      "kept_primes": 17983,
+      "k2_even_covered_pct": 100.0,
+      "k2_failures": 0,
+      "k3_odd_covered_pct": 100.0,
+      "k3_failures": 0,
+      "k4_even_covered_pct": 100.0,
+      "k4_failures": 0
+    },
+    {
+      "keep_prob": 0.5,
+      "kept_primes": 9167,
+      "k2_even_covered_pct": 100.0,
+      "k2_failures": 0,
+      "k3_odd_covered_pct": 100.0,
+      "k3_failures": 0,
+      "k4_even_covered_pct": 100.0,
+      "k4_failures": 0
+    },
+    {
+      "keep_prob": 0.25,
+      "kept_primes": 4454,
+      "k2_even_covered_pct": 100.0,
+      "k2_failures": 0,
+      "k3_odd_covered_pct": 100.0,
+      "k3_failures": 0,
+      "k4_even_covered_pct": 100.0,
+      "k4_failures": 0
+    },
+    {
+      "keep_prob": 0.1,
+      "kept_primes": 1776,
+      "k2_even_covered_pct": 98.244,
+      "k2_failures": 1668,
+      "k3_odd_covered_pct": 100.0,
+      "k3_failures": 0,
+      "k4_even_covered_pct": 100.0,
+      "k4_failures": 0
+    },
+    {
+      "keep_prob": 0.05,
+      "kept_primes": 877,
+      "k2_even_covered_pct": 82.846,
+      "k2_failures": 16296,
+      "k3_odd_covered_pct": 100.0,
+      "k3_failures": 0,
+      "k4_even_covered_pct": 100.0,
+      "k4_failures": 0
+    },
+    {
+      "keep_prob": 0.02,
+      "kept_primes": 392,
+      "k2_even_covered_pct": 31.667,
+      "k2_failures": 64917,
+      "k3_odd_covered_pct": 99.618,
+      "k3_failures": 363,
+      "k4_even_covered_pct": 100.0,
+      "k4_failures": 0
+    }
+  ]
+}

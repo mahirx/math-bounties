@@ -1,0 +1,65 @@
+{
+  "elapsed_seconds": 7.63,
+  "zeros_computed": 22489,
+  "range_two_n": [
+    1000,
+    3000
+  ],
+  "results": [
+    {
+      "K_zeros": 500,
+      "gamma_max": 811.18,
+      "nyquist_ratio_gamma_over_pi_3000": 0.0861,
+      "rel_RMSE_by_interval_H": {
+        "H_1": 0.58117,
+        "H_5": 0.50033,
+        "H_20": 0.49649,
+        "H_50": 0.49628
+      }
+    },
+    {
+      "K_zeros": 2000,
+      "gamma_max": 2515.29,
+      "nyquist_ratio_gamma_over_pi_3000": 0.2669,
+      "rel_RMSE_by_interval_H": {
+        "H_1": 0.49029,
+        "H_5": 0.48214,
+        "H_20": 0.48172,
+        "H_50": 0.48181
+      }
+    },
+    {
+      "K_zeros": 6000,
+      "gamma_max": 6365.85,
+      "nyquist_ratio_gamma_over_pi_3000": 0.6754,
+      "rel_RMSE_by_interval_H": {
+        "H_1": 0.11919,
+        "H_5": 0.1243,
+        "H_20": 0.12324,
+        "H_50": 0.12108
+      }
+    },
+    {
+      "K_zeros": 14000,
+      "gamma_max": 13222.82,
+      "nyquist_ratio_gamma_over_pi_3000": 1.403,
+      "rel_RMSE_by_interval_H": {
+        "H_1": 0.08794,
+        "H_5": 0.08635,
+        "H_20": 0.0858,
+        "H_50": 0.08512
+      }
+    },
+    {
+      "K_zeros": 22489,
+      "gamma_max": 19999.28,
+      "nyquist_ratio_gamma_over_pi_3000": 2.122,
+      "rel_RMSE_by_interval_H": {
+        "H_1": 0.02813,
+        "H_5": 0.02817,
+        "H_20": 0.02781,
+        "H_50": 0.0274
+      }
+    }
+  ]
+}

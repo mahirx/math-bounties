@@ -1,0 +1,110 @@
+{
+  "elapsed_seconds": 6.07,
+  "results": [
+    {
+      "N": 16384,
+      "M": 32768,
+      "Q": 30,
+      "targets": [
+        {
+          "label": "high_comet_mult30",
+          "two_n": 16380,
+          "exact_G_ordered": 1014,
+          "major_arc_G": 948.406,
+          "minor_arc_G_signed": 65.594,
+          "minor_arc_triangle_bound": 502.222,
+          "triangle_bound_over_major": 0.53,
+          "minor_cancellation_ratio": 0.130608,
+          "diff_major_at_target": 4.434,
+          "diff_minor_signed_at_target": -4.434
+        },
+        {
+          "label": "low_comet_coprime15",
+          "two_n": 16382,
+          "exact_G_ordered": 281,
+          "major_arc_G": 273.383,
+          "minor_arc_G_signed": 7.617,
+          "minor_arc_triangle_bound": 502.222,
+          "triangle_bound_over_major": 1.837,
+          "minor_cancellation_ratio": 0.015166,
+          "diff_major_at_target": 6.609,
+          "diff_minor_signed_at_target": -6.609
+        }
+      ],
+      "hankel_operator_indefinite_pairs": 16383,
+      "hankel_pos_L1_eig_mass": 473561.17,
+      "hankel_neg_L1_eig_mass": 469763.17,
+      "neg_to_pos_spectral_ratio": 0.99198
+    },
+    {
+      "N": 65536,
+      "M": 131072,
+      "Q": 36,
+      "targets": [
+        {
+          "label": "high_comet_mult30",
+          "two_n": 65520,
+          "exact_G_ordered": 2920,
+          "major_arc_G": 2777.074,
+          "minor_arc_G_signed": 142.926,
+          "minor_arc_triangle_bound": 2792.382,
+          "triangle_bound_over_major": 1.006,
+          "minor_cancellation_ratio": 0.051184,
+          "diff_major_at_target": 17.023,
+          "diff_minor_signed_at_target": -17.023
+        },
+        {
+          "label": "low_comet_coprime15",
+          "two_n": 65522,
+          "exact_G_ordered": 818,
+          "major_arc_G": 838.669,
+          "minor_arc_G_signed": -20.669,
+          "minor_arc_triangle_bound": 2792.382,
+          "triangle_bound_over_major": 3.33,
+          "minor_cancellation_ratio": 0.007402,
+          "diff_major_at_target": 16.874,
+          "diff_minor_signed_at_target": -16.874
+        }
+      ],
+      "hankel_operator_indefinite_pairs": 65535,
+      "hankel_pos_L1_eig_mass": 3485751.85,
+      "hankel_neg_L1_eig_mass": 3472669.85,
+      "neg_to_pos_spectral_ratio": 0.996247
+    },
+    {
+      "N": 262144,
+      "M": 524288,
+      "Q": 44,
+      "targets": [
+        {
+          "label": "high_comet_mult30",
+          "two_n": 262140,
+          "exact_G_ordered": 7584,
+          "major_arc_G": 7426.923,
+          "minor_arc_G_signed": 157.077,
+          "minor_arc_triangle_bound": 11697.64,
+          "triangle_bound_over_major": 1.575,
+          "minor_cancellation_ratio": 0.013428,
+          "diff_major_at_target": 37.201,
+          "diff_minor_signed_at_target": -37.201
+        },
+        {
+          "label": "low_comet_coprime15",
+          "two_n": 262142,
+          "exact_G_ordered": 2585,
+          "major_arc_G": 2623.167,
+          "minor_arc_G_signed": -38.167,
+          "minor_arc_triangle_bound": 11697.64,
+          "triangle_bound_over_major": 4.459,
+          "minor_cancellation_ratio": 0.003263,
+          "diff_major_at_target": 25.438,
+          "diff_minor_signed_at_target": -25.438
+        }
+      ],
+      "hankel_operator_indefinite_pairs": 262143,
+      "hankel_pos_L1_eig_mass": 26031031.67,
+      "hankel_neg_L1_eig_mass": 25985033.67,
+      "neg_to_pos_spectral_ratio": 0.998233
+    }
+  ]
+}
