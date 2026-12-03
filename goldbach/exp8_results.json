@@ -1,0 +1,870 @@
+{
+  "elapsed_seconds": 78.23,
+  "max_n": 20000000,
+  "part_a1_chowla_20m": [
+    {
+      "window": [
+        50000,
+        60000
+      ],
+      "count_2n": 5001,
+      "mean_C_lambda": 5.68e-05,
+      "rms_C_lambda": 0.0059818,
+      "rms_C_lambda_scaled_sqrtN": 1.3376,
+      "mean_C_mu": -6.8e-06,
+      "rms_C_mu": 0.0037726,
+      "mean_prime_shifted_lambda": -0.0105645,
+      "mean_prime_shifted_lambda_scaled_sqrtN": -2.362,
+      "rms_prime_shifted_lambda": 0.0196167,
+      "rms_prime_shifted_lambda_scaled_sqrt_pi": 1.3335,
+      "mean_prime_shifted_mu": -0.0016483,
+      "rms_prime_shifted_mu": 0.0126331,
+      "mean_G_om2_over_G1": 1.9886
+    },
+    {
+      "window": [
+        200000,
+        210000
+      ],
+      "count_2n": 5001,
+      "mean_C_lambda": -9.4e-06,
+      "rms_C_lambda": 0.0031188,
+      "rms_C_lambda_scaled_sqrtN": 1.3948,
+      "mean_C_mu": -1.62e-05,
+      "rms_C_mu": 0.0019671,
+      "mean_prime_shifted_lambda": -0.0053081,
+      "mean_prime_shifted_lambda_scaled_sqrtN": -2.374,
+      "rms_prime_shifted_lambda": 0.0101612,
+      "rms_prime_shifted_lambda_scaled_sqrt_pi": 1.3007,
+      "mean_prime_shifted_mu": -0.000449,
+      "rms_prime_shifted_mu": 0.0063683,
+      "mean_G_om2_over_G1": 2.1395
+    },
+    {
+      "window": [
+        500000,
+        510000
+      ],
+      "count_2n": 5001,
+      "mean_C_lambda": -2.1e-06,
+      "rms_C_lambda": 0.0020143,
+      "rms_C_lambda_scaled_sqrtN": 1.4243,
+      "mean_C_mu": -6.7e-06,
+      "rms_C_mu": 0.0012799,
+      "mean_prime_shifted_lambda": -0.003614,
+      "mean_prime_shifted_lambda_scaled_sqrtN": -2.556,
+      "rms_prime_shifted_lambda": 0.0067936,
+      "rms_prime_shifted_lambda_scaled_sqrt_pi": 1.3261,
+      "mean_prime_shifted_mu": -0.0005086,
+      "rms_prime_shifted_mu": 0.0041962,
+      "mean_G_om2_over_G1": 2.2294
+    },
+    {
+      "window": [
+        1000000,
+        1010000
+      ],
+      "count_2n": 5001,
+      "mean_C_lambda": -2.82e-05,
+      "rms_C_lambda": 0.0014109,
+      "rms_C_lambda_scaled_sqrtN": 1.4109,
+      "mean_C_mu": -5.1e-06,
+      "rms_C_mu": 0.0009133,
+      "mean_prime_shifted_lambda": -0.0017777,
+      "mean_prime_shifted_lambda_scaled_sqrtN": -1.778,
+      "rms_prime_shifted_lambda": 0.0046888,
+      "rms_prime_shifted_lambda_scaled_sqrt_pi": 1.2615,
+      "mean_prime_shifted_mu": 0.0001959,
+      "rms_prime_shifted_mu": 0.0029975,
+      "mean_G_om2_over_G1": 2.2961
+    },
+    {
+      "window": [
+        2000000,
+        2010000
+      ],
+      "count_2n": 5001,
+      "mean_C_lambda": 1.8e-05,
+      "rms_C_lambda": 0.0009849,
+      "rms_C_lambda_scaled_sqrtN": 1.3928,
+      "mean_C_mu": 5.5e-06,
+      "rms_C_mu": 0.0006339,
+      "mean_prime_shifted_lambda": -0.0018576,
+      "mean_prime_shifted_lambda_scaled_sqrtN": -2.627,
+      "rms_prime_shifted_lambda": 0.0035917,
+      "rms_prime_shifted_lambda_scaled_sqrt_pi": 1.3335,
+      "mean_prime_shifted_mu": -0.0002373,
+      "rms_prime_shifted_mu": 0.002178,
+      "mean_G_om2_over_G1": 2.3558
+    },
+    {
+      "window": [
+        5000000,
+        5010000
+      ],
+      "count_2n": 5001,
+      "mean_C_lambda": 7.1e-06,
+      "rms_C_lambda": 0.0006312,
+      "rms_C_lambda_scaled_sqrtN": 1.4113,
+      "mean_C_mu": 1.3e-06,
+      "rms_C_mu": 0.000405,
+      "mean_prime_shifted_lambda": -0.0012409,
+      "mean_prime_shifted_lambda_scaled_sqrtN": -2.775,
+      "rms_prime_shifted_lambda": 0.0023573,
+      "rms_prime_shifted_lambda_scaled_sqrt_pi": 1.3421,
+      "mean_prime_shifted_mu": -0.0001978,
+      "rms_prime_shifted_mu": 0.0014155,
+      "mean_G_om2_over_G1": 2.4313
+    },
+    {
+      "window": [
+        10000000,
+        10010000
+      ],
+      "count_2n": 5001,
+      "mean_C_lambda": 8.2e-06,
+      "rms_C_lambda": 0.0004492,
+      "rms_C_lambda_scaled_sqrtN": 1.4204,
+      "mean_C_mu": 6.8e-06,
+      "rms_C_mu": 0.0002853,
+      "mean_prime_shifted_lambda": -0.0005813,
+      "mean_prime_shifted_lambda_scaled_sqrtN": -1.838,
+      "rms_prime_shifted_lambda": 0.0015478,
+      "rms_prime_shifted_lambda_scaled_sqrt_pi": 1.2192,
+      "mean_prime_shifted_mu": 0.0001479,
+      "rms_prime_shifted_mu": 0.0010305,
+      "mean_G_om2_over_G1": 2.487
+    },
+    {
+      "window": [
+        19990000,
+        20000000
+      ],
+      "count_2n": 5001,
+      "mean_C_lambda": -4e-07,
+      "rms_C_lambda": 0.0003144,
+      "rms_C_lambda_scaled_sqrtN": 1.4055,
+      "mean_C_mu": 1.2e-06,
+      "rms_C_mu": 0.0002025,
+      "mean_prime_shifted_lambda": -0.0005212,
+      "mean_prime_shifted_lambda_scaled_sqrtN": -2.33,
+      "rms_prime_shifted_lambda": 0.001158,
+      "rms_prime_shifted_lambda_scaled_sqrt_pi": 1.2627,
+      "mean_prime_shifted_mu": -4.77e-05,
+      "rms_prime_shifted_mu": 0.000732,
+      "mean_G_om2_over_G1": 2.5371
+    }
+  ],
+  "part_a2_stratified_mi_510510": [
+    {
+      "2n": 200002,
+      "gcd_2n_210": 2,
+      "crt_levels": {
+        "2": {
+          "support": 99999,
+          "n11": 2344,
+          "expected_indep": 3233.92,
+          "I_actual_bits": 0.00280020979929696,
+          "I_ce_min_bits": 0.05735069826020145,
+          "ratio_ce_to_actual": 20.5
+        },
+        "6": {
+          "support": 33333,
+          "n11": 2342,
+          "expected_indep": 2426.79,
+          "I_actual_bits": 0.0001208042442799595,
+          "I_ce_min_bits": 0.1473147095268572,
+          "ratio_ce_to_actual": 1219.4
+        },
+        "30": {
+          "support": 19999,
+          "n11": 2342,
+          "expected_indep": 2275.54,
+          "I_actual_bits": 0.00015906704612755895,
+          "I_ce_min_bits": 0.259700291966696,
+          "ratio_ce_to_actual": 1632.6
+        },
+        "210": {
+          "support": 14287,
+          "n11": 2342,
+          "expected_indep": 2214.64,
+          "I_actual_bits": 0.0010039167407920324,
+          "I_ce_min_bits": 0.40051245631304466,
+          "ratio_ce_to_actual": 398.9
+        },
+        "2310": {
+          "support": 12988,
+          "n11": 2342,
+          "expected_indep": 2435.28,
+          "I_actual_bits": 0.0006177886960141432,
+          "I_ce_min_bits": 0.5397726672472352,
+          "ratio_ce_to_actual": 873.7
+        },
+        "30030": {
+          "support": 10990,
+          "n11": 2342,
+          "expected_indep": 2411.46,
+          "I_actual_bits": 0.0004648033173582089,
+          "I_ce_min_bits": 0.7175736266985762,
+          "ratio_ce_to_actual": 1543.8
+        },
+        "510510": {
+          "support": 9696,
+          "n11": 2342,
+          "expected_indep": 2401.05,
+          "I_actual_bits": 0.00042820231821449894,
+          "I_ce_min_bits": 0.9612599732292397,
+          "ratio_ce_to_actual": 2244.9
+        }
+      },
+      "stratified_16bin_I_U2310_bits": 0.000554007595484881,
+      "stratified_16bin_I_U30030_bits": 0.0005935135833482181
+    },
+    {
+      "2n": 200130,
+      "gcd_2n_210": 210,
+      "crt_levels": {
+        "2": {
+          "support": 100063,
+          "n11": 6716,
+          "expected_indep": 3235.44,
+          "I_actual_bits": 0.03470533042168,
+          "I_ce_min_bits": 0.057339927022825865,
+          "ratio_ce_to_actual": 1.7
+        },
+        "6": {
+          "support": 66708,
+          "n11": 6716,
+          "expected_indep": 4852.67,
+          "I_actual_bits": 0.013944991129846818,
+          "I_ce_min_bits": 0.14716845737982287,
+          "ratio_ce_to_actual": 10.6
+        },
+        "30": {
+          "support": 53366,
+          "n11": 6716,
+          "expected_indep": 6065.21,
+          "I_actual_bits": 0.002131749824738405,
+          "I_ce_min_bits": 0.2593062420225982,
+          "ratio_ce_to_actual": 121.6
+        },
+        "210": {
+          "support": 45742,
+          "n11": 6716,
+          "expected_indep": 7075.34,
+          "I_actual_bits": 0.000783702001367903,
+          "I_ce_min_bits": 0.39923902907637454,
+          "ratio_ce_to_actual": 509.4
+        },
+        "2310": {
+          "support": 37426,
+          "n11": 6716,
+          "expected_indep": 7001.85,
+          "I_actual_bits": 0.000699162336641912,
+          "I_ce_min_bits": 0.5377724280151095,
+          "ratio_ce_to_actual": 769.2
+        },
+        "30030": {
+          "support": 31666,
+          "n11": 6714,
+          "expected_indep": 6943.4,
+          "I_actual_bits": 0.0006107855010963892,
+          "I_ce_min_bits": 0.7165706618442869,
+          "ratio_ce_to_actual": 1173.2
+        },
+        "510510": {
+          "support": 27942,
+          "n11": 6714,
+          "expected_indep": 6917.67,
+          "I_actual_bits": 0.0006132915205283584,
+          "I_ce_min_bits": 0.960434887274306,
+          "ratio_ce_to_actual": 1566.0
+        }
+      },
+      "stratified_16bin_I_U2310_bits": 0.0006754406167813049,
+      "stratified_16bin_I_U30030_bits": 0.0006151529069547116
+    },
+    {
+      "2n": 1000002,
+      "gcd_2n_210": 6,
+      "crt_levels": {
+        "2": {
+          "support": 499999,
+          "n11": 16400,
+          "expected_indep": 12323.58,
+          "I_actual_bits": 0.0025676736608364337,
+          "I_ce_min_bits": 0.042427781053028024,
+          "ratio_ce_to_actual": 16.5
+        },
+        "6": {
+          "support": 333332,
+          "n11": 16400,
+          "expected_indep": 18484.94,
+          "I_actual_bits": 0.0008875966433885552,
+          "I_ce_min_bits": 0.1063692403709422,
+          "ratio_ce_to_actual": 119.8
+        },
+        "30": {
+          "support": 199998,
+          "n11": 16400,
+          "expected_indep": 17330.91,
+          "I_actual_bits": 0.0003645191704177986,
+          "I_ce_min_bits": 0.18270634954027165,
+          "ratio_ce_to_actual": 501.2
+        },
+        "210": {
+          "support": 142856,
+          "n11": 16400,
+          "expected_indep": 16829.78,
+          "I_actual_bits": 0.00012873818570313666,
+          "I_ce_min_bits": 0.2720825987984783,
+          "ratio_ce_to_actual": 2113.5
+        },
+        "2310": {
+          "support": 116882,
+          "n11": 16400,
+          "expected_indep": 16687.42,
+          "I_actual_bits": 7.90035475124462e-05,
+          "I_ce_min_bits": 0.35520370606155116,
+          "ratio_ce_to_actual": 4496.0
+        },
+        "30030": {
+          "support": 98898,
+          "n11": 16400,
+          "expected_indep": 16603.29,
+          "I_actual_bits": 5.212992206993228e-05,
+          "I_ce_min_bits": 0.45201807086854084,
+          "ratio_ce_to_actual": 8671.0
+        },
+        "510510": {
+          "support": 87268,
+          "n11": 16400,
+          "expected_indep": 16550.21,
+          "I_actual_bits": 3.536927856373495e-05,
+          "I_ce_min_bits": 0.5501765427165779,
+          "ratio_ce_to_actual": 15555.2
+        }
+      },
+      "stratified_16bin_I_U2310_bits": 0.00010562618748270424,
+      "stratified_16bin_I_U30030_bits": 9.61182361751552e-05
+    },
+    {
+      "2n": 1000230,
+      "gcd_2n_210": 210,
+      "crt_levels": {
+        "2": {
+          "support": 500113,
+          "n11": 28788,
+          "expected_indep": 12326.42,
+          "I_actual_bits": 0.036969552526511906,
+          "I_ce_min_bits": 0.04242790309884903,
+          "ratio_ce_to_actual": 1.1
+        },
+        "6": {
+          "support": 333408,
+          "n11": 28788,
+          "expected_indep": 18489.2,
+          "I_actual_bits": 0.01987422300288899,
+          "I_ce_min_bits": 0.10636956807659326,
+          "ratio_ce_to_actual": 5.4
+        },
+        "30": {
+          "support": 266726,
+          "n11": 28788,
+          "expected_indep": 23110.95,
+          "I_actual_bits": 0.007402724329097943,
+          "I_ce_min_bits": 0.1826834696707622,
+          "ratio_ce_to_actual": 24.7
+        },
+        "210": {
+          "support": 228622,
+          "n11": 28788,
+          "expected_indep": 26962.12,
+          "I_actual_bits": 0.0009006999330596344,
+          "I_ce_min_bits": 0.27246744609946383,
+          "ratio_ce_to_actual": 302.5
+        },
+        "2310": {
+          "support": 207838,
+          "n11": 28788,
+          "expected_indep": 29657.6,
+          "I_actual_bits": 0.00022892298030274816,
+          "I_ce_min_bits": 0.35493346922839186,
+          "ratio_ce_to_actual": 1550.4
+        },
+        "30030": {
+          "support": 175862,
+          "n11": 28788,
+          "expected_indep": 29442.46,
+          "I_actual_bits": 0.00017106523138377128,
+          "I_ce_min_bits": 0.45008130987217854,
+          "ratio_ce_to_actual": 2631.1
+        },
+        "510510": {
+          "support": 155170,
+          "n11": 28786,
+          "expected_indep": 29338.6,
+          "I_actual_bits": 0.0001515374410150372,
+          "I_ce_min_bits": 0.5473754028547524,
+          "ratio_ce_to_actual": 3612.1
+        }
+      },
+      "stratified_16bin_I_U2310_bits": 0.00019790804569938417,
+      "stratified_16bin_I_U30030_bits": 0.0001403465832319757
+    },
+    {
+      "2n": 5000002,
+      "gcd_2n_210": 14,
+      "crt_levels": {
+        "2": {
+          "support": 2499999,
+          "n11": 40448,
+          "expected_indep": 48584.27,
+          "I_actual_bits": 0.0005537084822593297,
+          "I_ce_min_bits": 0.03272251908157098,
+          "ratio_ce_to_actual": 59.1
+        },
+        "6": {
+          "support": 833333,
+          "n11": 40446,
+          "expected_indep": 36465.39,
+          "I_actual_bits": 0.0005903358147558713,
+          "I_ce_min_bits": 0.08078727141633313,
+          "ratio_ce_to_actual": 136.8
+        },
+        "30": {
+          "support": 499999,
+          "n11": 40446,
+          "expected_indep": 34176.03,
+          "I_actual_bits": 0.0029740283461068273,
+          "I_ce_min_bits": 0.1364573679733343,
+          "ratio_ce_to_actual": 45.9
+        },
+        "210": {
+          "support": 428572,
+          "n11": 40446,
+          "expected_indep": 39871.9,
+          "I_actual_bits": 2.8762747951383005e-05,
+          "I_ce_min_bits": 0.19986040485672962,
+          "ratio_ce_to_actual": 6948.6
+        },
+        "2310": {
+          "support": 350650,
+          "n11": 40446,
+          "expected_indep": 39502.76,
+          "I_actual_bits": 0.00010477586454049614,
+          "I_ce_min_bits": 0.2562820728879167,
+          "ratio_ce_to_actual": 2446.0
+        },
+        "30030": {
+          "support": 296704,
+          "n11": 40446,
+          "expected_indep": 39234.05,
+          "I_actual_bits": 0.0002243555734589009,
+          "I_ce_min_bits": 0.3187021888603603,
+          "ratio_ce_to_actual": 1420.5
+        },
+        "510510": {
+          "support": 261796,
+          "n11": 40446,
+          "expected_indep": 39080.51,
+          "I_actual_bits": 0.00034860914406964483,
+          "I_ce_min_bits": 0.3788774951260716,
+          "ratio_ce_to_actual": 1086.8
+        }
+      },
+      "stratified_16bin_I_U2310_bits": 0.00018291083130451665,
+      "stratified_16bin_I_U30030_bits": 0.000333825311817255
+    },
+    {
+      "2n": 5000100,
+      "gcd_2n_210": 210,
+      "crt_levels": {
+        "2": {
+          "support": 2500048,
+          "n11": 102466,
+          "expected_indep": 48584.43,
+          "I_actual_bits": 0.019433080328325802,
+          "I_ce_min_bits": 0.032721941707219315,
+          "ratio_ce_to_actual": 1.7
+        },
+        "6": {
+          "support": 1666698,
+          "n11": 102466,
+          "expected_indep": 72876.25,
+          "I_actual_bits": 0.007825066479976606,
+          "I_ce_min_bits": 0.08071618282562043,
+          "ratio_ce_to_actual": 10.3
+        },
+        "30": {
+          "support": 1333358,
+          "n11": 102466,
+          "expected_indep": 91094.82,
+          "I_actual_bits": 0.0013851730568990028,
+          "I_ce_min_bits": 0.13637939583640524,
+          "ratio_ce_to_actual": 98.5
+        },
+        "210": {
+          "support": 1142878,
+          "n11": 102466,
+          "expected_indep": 106276.71,
+          "I_actual_bits": 0.00017921036485124553,
+          "I_ce_min_bits": 0.19974047415457763,
+          "ratio_ce_to_actual": 1114.6
+        },
+        "2310": {
+          "support": 935080,
+          "n11": 102466,
+          "expected_indep": 105178.14,
+          "I_actual_bits": 0.00012240302640598166,
+          "I_ce_min_bits": 0.25575172014158376,
+          "ratio_ce_to_actual": 2089.4
+        },
+        "30030": {
+          "support": 791222,
+          "n11": 102464,
+          "expected_indep": 104493.46,
+          "I_actual_bits": 8.878322368888192e-05,
+          "I_ce_min_bits": 0.31814091550320134,
+          "ratio_ce_to_actual": 3583.3
+        },
+        "510510": {
+          "support": 698142,
+          "n11": 102464,
+          "expected_indep": 104109.31,
+          "I_actual_bits": 7.135566017613115e-05,
+          "I_ce_min_bits": 0.37830263384209717,
+          "ratio_ce_to_actual": 5301.6
+        }
+      },
+      "stratified_16bin_I_U2310_bits": 9.513729357707778e-05,
+      "stratified_16bin_I_U30030_bits": 6.608035209551541e-05
+    },
+    {
+      "2n": 10000002,
+      "gcd_2n_210": 6,
+      "crt_levels": {
+        "2": {
+          "support": 4999999,
+          "n11": 119248,
+          "expected_indep": 88332.8,
+          "I_actual_bits": 0.001929238928120025,
+          "I_ce_min_bits": 0.02951065892680793,
+          "ratio_ce_to_actual": 15.3
+        },
+        "6": {
+          "support": 3333332,
+          "n11": 119248,
+          "expected_indep": 132498.83,
+          "I_actual_bits": 0.00045631771041887426,
+          "I_ce_min_bits": 0.07238646728864584,
+          "ratio_ce_to_actual": 158.6
+        },
+        "30": {
+          "support": 1999998,
+          "n11": 119248,
+          "expected_indep": 124183.96,
+          "I_actual_bits": 0.00012628613945842027,
+          "I_ce_min_bits": 0.121602692559873,
+          "ratio_ce_to_actual": 962.9
+        },
+        "210": {
+          "support": 1428570,
+          "n11": 119248,
+          "expected_indep": 120759.31,
+          "I_actual_bits": 1.9013433988135375e-05,
+          "I_ce_min_bits": 0.17711710340691966,
+          "ratio_ce_to_actual": 9315.4
+        },
+        "2310": {
+          "support": 1168830,
+          "n11": 119246,
+          "expected_indep": 119623.18,
+          "I_actual_bits": 1.5873307790403857e-06,
+          "I_ce_min_bits": 0.22592025762045753,
+          "ratio_ce_to_actual": 142327.1
+        },
+        "30030": {
+          "support": 989010,
+          "n11": 119246,
+          "expected_indep": 118790.61,
+          "I_actual_bits": 2.9812939392748206e-06,
+          "I_ce_min_bits": 0.27927884117462587,
+          "ratio_ce_to_actual": 93677.1
+        },
+        "510510": {
+          "support": 872646,
+          "n11": 119246,
+          "expected_indep": 118315.08,
+          "I_actual_bits": 1.5161848641476183e-05,
+          "I_ce_min_bits": 0.3300663999578002,
+          "ratio_ce_to_actual": 21769.5
+        }
+      },
+      "stratified_16bin_I_U2310_bits": 5.952868397498101e-06,
+      "stratified_16bin_I_U30030_bits": 1.7831817731870928e-05
+    },
+    {
+      "2n": 10000230,
+      "gcd_2n_210": 30,
+      "crt_levels": {
+        "2": {
+          "support": 5000113,
+          "n11": 154668,
+          "expected_indep": 88333.18,
+          "I_actual_bits": 0.008319497577026214,
+          "I_ce_min_bits": 0.029510068165633507,
+          "ratio_ce_to_actual": 3.5
+        },
+        "6": {
+          "support": 3333408,
+          "n11": 154668,
+          "expected_indep": 132499.4,
+          "I_actual_bits": 0.0012162924088805482,
+          "I_ce_min_bits": 0.0723849422011198,
+          "ratio_ce_to_actual": 59.5
+        },
+        "30": {
+          "support": 2666726,
+          "n11": 154668,
+          "expected_indep": 165623.77,
+          "I_actual_bits": 0.00035135573290734357,
+          "I_ce_min_bits": 0.12163886345807984,
+          "ratio_ce_to_actual": 346.2
+        },
+        "210": {
+          "support": 1904804,
+          "n11": 154666,
+          "expected_indep": 161018.0,
+          "I_actual_bits": 0.0001895332924040094,
+          "I_ce_min_bits": 0.17711966626971964,
+          "ratio_ce_to_actual": 934.5
+        },
+        "2310": {
+          "support": 1558476,
+          "n11": 154666,
+          "expected_indep": 159419.46,
+          "I_actual_bits": 0.00014221192311114628,
+          "I_ce_min_bits": 0.22576984010422585,
+          "ratio_ce_to_actual": 1587.6
+        },
+        "30030": {
+          "support": 1318710,
+          "n11": 154666,
+          "expected_indep": 158349.46,
+          "I_actual_bits": 0.0001099500209296167,
+          "I_ce_min_bits": 0.2791795217982622,
+          "ratio_ce_to_actual": 2539.1
+        },
+        "510510": {
+          "support": 1163568,
+          "n11": 154666,
+          "expected_indep": 157710.47,
+          "I_actual_bits": 9.136929844832942e-05,
+          "I_ce_min_bits": 0.32992393521872776,
+          "ratio_ce_to_actual": 3610.9
+        }
+      },
+      "stratified_16bin_I_U2310_bits": 0.00011992239774516496,
+      "stratified_16bin_I_U30030_bits": 8.955598782609342e-05
+    },
+    {
+      "2n": 19999998,
+      "gcd_2n_210": 6,
+      "crt_levels": {
+        "2": {
+          "support": 9999997,
+          "n11": 213516,
+          "expected_indep": 161443.76,
+          "I_actual_bits": 0.0014828832859219432,
+          "I_ce_min_bits": 0.026776616534370135,
+          "ratio_ce_to_actual": 18.1
+        },
+        "6": {
+          "support": 6666664,
+          "n11": 213516,
+          "expected_indep": 242165.28,
+          "I_actual_bits": 0.0005736233234969745,
+          "I_ce_min_bits": 0.06535749366374954,
+          "ratio_ce_to_actual": 113.9
+        },
+        "30": {
+          "support": 3999998,
+          "n11": 213516,
+          "expected_indep": 226985.66,
+          "I_actual_bits": 0.0002508042355375828,
+          "I_ce_min_bits": 0.10929221608278494,
+          "ratio_ce_to_actual": 435.8
+        },
+        "210": {
+          "support": 2857140,
+          "n11": 213516,
+          "expected_indep": 220725.08,
+          "I_actual_bits": 0.00011450172708182826,
+          "I_ce_min_bits": 0.15841421678207412,
+          "ratio_ce_to_actual": 1383.5
+        },
+        "2310": {
+          "support": 2337660,
+          "n11": 213516,
+          "expected_indep": 218468.3,
+          "I_actual_bits": 7.203606425809639e-05,
+          "I_ce_min_bits": 0.20101408517038633,
+          "ratio_ce_to_actual": 2790.5
+        },
+        "30030": {
+          "support": 1978020,
+          "n11": 213516,
+          "expected_indep": 216936.59,
+          "I_actual_bits": 4.402944895476324e-05,
+          "I_ce_min_bits": 0.24733283699245145,
+          "ratio_ce_to_actual": 5617.4
+        },
+        "510510": {
+          "support": 1745312,
+          "n11": 213514,
+          "expected_indep": 216117.52,
+          "I_actual_bits": 3.088719806365603e-05,
+          "I_ce_min_bits": 0.2910910772116768,
+          "ratio_ce_to_actual": 9424.3
+        }
+      },
+      "stratified_16bin_I_U2310_bits": 5.637564086046049e-05,
+      "stratified_16bin_I_U30030_bits": 3.09870868314894e-05
+    },
+    {
+      "2n": 19999830,
+      "gcd_2n_210": 30,
+      "crt_levels": {
+        "2": {
+          "support": 9999913,
+          "n11": 283960,
+          "expected_indep": 161442.82,
+          "I_actual_bits": 0.007627702669326775,
+          "I_ce_min_bits": 0.026776692473132524,
+          "ratio_ce_to_actual": 3.5
+        },
+        "6": {
+          "support": 6666608,
+          "n11": 283960,
+          "expected_indep": 242163.88,
+          "I_actual_bits": 0.0011549781048796337,
+          "I_ce_min_bits": 0.065357688087059,
+          "ratio_ce_to_actual": 56.6
+        },
+        "30": {
+          "support": 5333286,
+          "n11": 283960,
+          "expected_indep": 302704.4,
+          "I_actual_bits": 0.00027329058937697326,
+          "I_ce_min_bits": 0.10931750476643698,
+          "ratio_ce_to_actual": 400.0
+        },
+        "210": {
+          "support": 3809490,
+          "n11": 283960,
+          "expected_indep": 294359.13,
+          "I_actual_bits": 0.00013405185208981152,
+          "I_ce_min_bits": 0.15845483950304717,
+          "ratio_ce_to_actual": 1182.0
+        },
+        "2310": {
+          "support": 3116854,
+          "n11": 283960,
+          "expected_indep": 291423.75,
+          "I_actual_bits": 9.204598931034091e-05,
+          "I_ce_min_bits": 0.2011328220575983,
+          "ratio_ce_to_actual": 2185.1
+        },
+        "30030": {
+          "support": 2637336,
+          "n11": 283958,
+          "expected_indep": 289361.6,
+          "I_actual_bits": 6.1810360060921e-05,
+          "I_ce_min_bits": 0.2474631884016565,
+          "ratio_ce_to_actual": 4003.6
+        },
+        "510510": {
+          "support": 2327056,
+          "n11": 283958,
+          "expected_indep": 288250.09,
+          "I_actual_bits": 4.722243227894829e-05,
+          "I_ce_min_bits": 0.2912244786341174,
+          "ratio_ce_to_actual": 6167.1
+        }
+      },
+      "stratified_16bin_I_U2310_bits": 7.415106231368622e-05,
+      "stratified_16bin_I_U30030_bits": 4.6019053593950764e-05
+    }
+  ],
+  "part_a3_fft_2p21_rigidity": [
+    {
+      "2n": 524282,
+      "gcd_2n_210": 2,
+      "fft_M": 1048576,
+      "Q_major": 24,
+      "pi_lt_2n": 43389,
+      "G_ord_exact": 5190,
+      "G_major": 5375.51,
+      "G_minor": -185.51,
+      "minor_arc_L2_energy": 27025.22,
+      "actual_minor_phase_alignment": -0.006864,
+      "required_minor_phase_alignment_for_zero": 0.198907,
+      "H_spec_full": 0.77245,
+      "H_spec_minor_amp": 0.924074,
+      "H_phase_power_weighted": 0.999814,
+      "additive_energy_ratio_vs_tri": 2.2638
+    },
+    {
+      "2n": 524160,
+      "gcd_2n_210": 210,
+      "fft_M": 1048576,
+      "Q_major": 24,
+      "pi_lt_2n": 43377,
+      "G_ord_exact": 16416,
+      "G_major": 14526.34,
+      "G_minor": 1889.66,
+      "minor_arc_L2_energy": 27017.32,
+      "actual_minor_phase_alignment": 0.069943,
+      "required_minor_phase_alignment_for_zero": 0.537668,
+      "H_spec_full": 0.772443,
+      "H_spec_minor_amp": 0.924072,
+      "H_phase_power_weighted": 0.994782,
+      "additive_energy_ratio_vs_tri": 2.264
+    },
+    {
+      "2n": 1048570,
+      "gcd_2n_210": 10,
+      "fft_M": 2097152,
+      "Q_major": 28,
+      "pi_lt_2n": 82023,
+      "G_ord_exact": 12096,
+      "G_major": 12037.96,
+      "G_minor": 58.04,
+      "minor_arc_L2_energy": 52301.4,
+      "actual_minor_phase_alignment": 0.00111,
+      "required_minor_phase_alignment_for_zero": 0.230165,
+      "H_spec_full": 0.772703,
+      "H_spec_minor_amp": 0.923011,
+      "H_phase_power_weighted": 0.999648,
+      "additive_energy_ratio_vs_tri": 2.2679
+    },
+    {
+      "2n": 1048530,
+      "gcd_2n_210": 210,
+      "fft_M": 2097152,
+      "Q_major": 28,
+      "pi_lt_2n": 82021,
+      "G_ord_exact": 27160,
+      "G_major": 25401.39,
+      "G_minor": 1758.61,
+      "minor_arc_L2_energy": 52300.09,
+      "actual_minor_phase_alignment": 0.033625,
+      "required_minor_phase_alignment_for_zero": 0.485686,
+      "H_spec_full": 0.772702,
+      "H_spec_minor_amp": 0.923011,
+      "H_phase_power_weighted": 0.998383,
+      "additive_energy_ratio_vs_tri": 2.2679
+    }
+  ]
+}

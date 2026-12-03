@@ -1,0 +1,149 @@
+{
+  "elapsed_seconds": 4.46,
+  "num_zeta_zeros_computed": 22489,
+  "first_10_zeros": [
+    14.1371961,
+    21.02437671,
+    25.0184014,
+    30.42764583,
+    32.93256176,
+    37.58686189,
+    40.91883913,
+    43.3264902,
+    48.00638033,
+    49.77264065
+  ],
+  "normalized_zero_spacing_mean": 1.00003,
+  "normalized_zero_spacing_var": 0.15696,
+  "min_normalized_spacing": 0.04194,
+  "spectral_comet_convergence": [
+    {
+      "K_zeros": 100,
+      "gamma_max": 236.5243,
+      "lambda_pointwise_RMSE": 2.2568,
+      "comet_pearson_r": 0.79505,
+      "comet_relative_RMSE": 0.76075,
+      "min_R_spectral": 190.9
+    },
+    {
+      "K_zeros": 500,
+      "gamma_max": 811.1843,
+      "lambda_pointwise_RMSE": 2.0043,
+      "comet_pearson_r": 0.866844,
+      "comet_relative_RMSE": 0.70493,
+      "min_R_spectral": 389.7
+    },
+    {
+      "K_zeros": 2000,
+      "gamma_max": 2515.2864,
+      "lambda_pointwise_RMSE": 1.353,
+      "comet_pearson_r": 0.848658,
+      "comet_relative_RMSE": 0.45478,
+      "min_R_spectral": 339.0
+    },
+    {
+      "K_zeros": 6000,
+      "gamma_max": 6365.8523,
+      "lambda_pointwise_RMSE": 0.3944,
+      "comet_pearson_r": 0.997836,
+      "comet_relative_RMSE": 0.13823,
+      "min_R_spectral": 340.6
+    },
+    {
+      "K_zeros": 14000,
+      "gamma_max": 13222.8207,
+      "lambda_pointwise_RMSE": 0.297,
+      "comet_pearson_r": 0.998697,
+      "comet_relative_RMSE": 0.03254,
+      "min_R_spectral": 344.9
+    },
+    {
+      "K_zeros": 22489,
+      "gamma_max": 19999.2756,
+      "lambda_pointwise_RMSE": 0.1826,
+      "comet_pearson_r": 0.999362,
+      "comet_relative_RMSE": 0.02809,
+      "min_R_spectral": 343.6
+    }
+  ],
+  "sample_comet_comparisons": [
+    {
+      "2n": 420,
+      "gcd_n_105": 105,
+      "R_exact": 1595.0,
+      "R_spectral": {
+        "100": 522.7,
+        "500": 1284.2,
+        "2000": 1705.2,
+        "6000": 1617.8,
+        "14000": 1594.6,
+        "22489": 1591.3
+      }
+    },
+    {
+      "2n": 430,
+      "gcd_n_105": 5,
+      "R_exact": 740.9,
+      "R_spectral": {
+        "100": 423.5,
+        "500": 497.0,
+        "2000": 780.4,
+        "6000": 736.5,
+        "14000": 741.3,
+        "22489": 739.4
+      }
+    },
+    {
+      "2n": 1000,
+      "gcd_n_105": 5,
+      "R_exact": 1880.1,
+      "R_spectral": {
+        "100": 959.0,
+        "500": 955.5,
+        "2000": 1828.0,
+        "6000": 1987.7,
+        "14000": 1869.7,
+        "22489": 1880.6
+      }
+    },
+    {
+      "2n": 1050,
+      "gcd_n_105": 105,
+      "R_exact": 4085.4,
+      "R_spectral": {
+        "100": 1080.2,
+        "500": 1546.1,
+        "2000": 3894.8,
+        "6000": 4359.4,
+        "14000": 4060.1,
+        "22489": 4102.7
+      }
+    },
+    {
+      "2n": 1990,
+      "gcd_n_105": 5,
+      "R_exact": 3523.4,
+      "R_spectral": {
+        "100": 1897.5,
+        "500": 1924.8,
+        "2000": 1735.6,
+        "6000": 4233.3,
+        "14000": 3665.8,
+        "22489": 3396.2
+      }
+    },
+    {
+      "2n": 2000,
+      "gcd_n_105": 5,
+      "R_exact": 3423.0,
+      "R_spectral": {
+        "100": 1912.5,
+        "500": 1988.6,
+        "2000": 1676.1,
+        "6000": 4131.5,
+        "14000": 3577.3,
+        "22489": 3281.4
+      }
+    }
+  ]
+}

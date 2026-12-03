@@ -1,0 +1,1078 @@
+{
+  "elapsed_seconds": 6.8,
+  "max_n": 2000000,
+  "part_a_crt_mutual_information": [
+    {
+      "2n": 10002,
+      "gcd_2n_210": 6,
+      "raw_n11_ordered": 394,
+      "raw_I_bits": 0.02856843612863047,
+      "raw_I_counterexample_min_bits": 0.02492103039296567,
+      "H_X_bits": 0.5376049294839033,
+      "crt_levels": {
+        "2": {
+          "I_cond_mod_W_bits": 0.00345534427365587,
+          "sifted_support_size": 5001,
+          "sifted_n11": 394,
+          "sifted_expected_indep": 301.54,
+          "sifted_I_actual_bits": 0.006909939908838814,
+          "sifted_I_counterexample_min_bits": 0.11742668054418459,
+          "ratio_ce_to_actual": 16.99,
+          "KL_actual_vs_indep_bits": 0.006909939908838567,
+          "KL_counterexample_vs_indep_bits": 0.11742668054418466
+        },
+        "6": {
+          "I_cond_mod_W_bits": 0.0013371461359717883,
+          "sifted_support_size": 3334,
+          "sifted_n11": 394,
+          "sifted_expected_indep": 451.57,
+          "sifted_I_actual_bits": 0.0040117417082059514,
+          "sifted_I_counterexample_min_bits": 0.3295919548189219,
+          "ratio_ce_to_actual": 82.16,
+          "KL_actual_vs_indep_bits": 0.0040117417082057155,
+          "KL_counterexample_vs_indep_bits": 0.329591954818922
+        },
+        "30": {
+          "I_cond_mod_W_bits": 0.0006329044756065818,
+          "sifted_support_size": 2000,
+          "sifted_n11": 394,
+          "sifted_expected_indep": 421.36,
+          "sifted_I_actual_bits": 0.0021918405464707025,
+          "sifted_I_counterexample_min_bits": 0.6631010129401558,
+          "ratio_ce_to_actual": 302.53,
+          "KL_actual_vs_indep_bits": 0.002191840546470803,
+          "KL_counterexample_vs_indep_bits": 0.6631010129401561
+        },
+        "210": {
+          "I_cond_mod_W_bits": 0.0019032374992828066,
+          "sifted_support_size": 1430,
+          "sifted_n11": 394,
+          "sifted_expected_indep": 411.39,
+          "sifted_I_actual_bits": 0.0017265336390099861,
+          "sifted_I_counterexample_min_bits": 1.0,
+          "ratio_ce_to_actual": 579.2,
+          "KL_actual_vs_indep_bits": 0.0017265336390101943,
+          "KL_counterexample_vs_indep_bits": 1.1895841440297577
+        },
+        "2310": {
+          "I_cond_mod_W_bits": 0.02804039899612217,
+          "sifted_support_size": 1170,
+          "sifted_n11": 394,
+          "sifted_expected_indep": 405.74,
+          "sifted_I_actual_bits": 0.0012427856379826352,
+          "sifted_I_counterexample_min_bits": 1.0,
+          "ratio_ce_to_actual": 804.64,
+          "KL_actual_vs_indep_bits": 0.0012427856379825086,
+          "KL_counterexample_vs_indep_bits": 1.5103819050475205
+        }
+      }
+    },
+    {
+      "2n": 10080,
+      "gcd_2n_210": 210,
+      "raw_n11_ordered": 630,
+      "raw_I_bits": 0.0978839801722603,
+      "raw_I_counterexample_min_bits": 0.024852582714415483,
+      "H_X_bits": 0.5371588042704128,
+      "crt_levels": {
+        "2": {
+          "I_cond_mod_W_bits": 0.040491077836200325,
+          "sifted_support_size": 5040,
+          "sifted_n11": 630,
+          "sifted_expected_indep": 303.11,
+          "sifted_I_actual_bits": 0.08097406491039849,
+          "sifted_I_counterexample_min_bits": 0.11707168428864945,
+          "ratio_ce_to_actual": 1.45,
+          "KL_actual_vs_indep_bits": 0.0809740649103985,
+          "KL_counterexample_vs_indep_bits": 0.11707168428864936
+        },
+        "6": {
+          "I_cond_mod_W_bits": 0.012104522918878993,
+          "sifted_support_size": 3360,
+          "sifted_n11": 630,
+          "sifted_expected_indep": 453.94,
+          "sifted_I_actual_bits": 0.036301870835540484,
+          "sifted_I_counterexample_min_bits": 0.3284176822143472,
+          "ratio_ce_to_actual": 9.05,
+          "KL_actual_vs_indep_bits": 0.036301870835540206,
+          "KL_counterexample_vs_indep_bits": 0.328417682214347
+        },
+        "30": {
+          "I_cond_mod_W_bits": 0.002022946915452513,
+          "sifted_support_size": 2688,
+          "sifted_n11": 630,
+          "sifted_expected_indep": 566.5,
+          "sifted_I_actual_bits": 0.006532642317838233,
+          "sifted_I_counterexample_min_bits": 0.6635224593030329,
+          "ratio_ce_to_actual": 101.57,
+          "KL_actual_vs_indep_bits": 0.006532642317838289,
+          "KL_counterexample_vs_indep_bits": 0.6635224593030328
+        },
+        "210": {
+          "I_cond_mod_W_bits": 0.0030642541613009134,
+          "sifted_support_size": 2304,
+          "sifted_n11": 630,
+          "sifted_expected_indep": 659.85,
+          "sifted_I_actual_bits": 0.0019578502044965695,
+          "sifted_I_counterexample_min_bits": 1.0,
+          "ratio_ce_to_actual": 510.76,
+          "KL_actual_vs_indep_bits": 0.0019578502044963267,
+          "KL_counterexample_vs_indep_bits": 1.1828903627094667
+        },
+        "2310": {
+          "I_cond_mod_W_bits": 0.03382157422619252,
+          "sifted_support_size": 1884,
+          "sifted_n11": 628,
+          "sifted_expected_indep": 657.52,
+          "sifted_I_actual_bits": 0.003041846031377471,
+          "sifted_I_counterexample_min_bits": 1.0,
+          "ratio_ce_to_actual": 328.75,
+          "KL_actual_vs_indep_bits": 0.003041846031377596,
+          "KL_counterexample_vs_indep_bits": 1.5229859556938374
+        }
+      }
+    },
+    {
+      "2n": 50002,
+      "gcd_2n_210": 2,
+      "raw_n11_ordered": 724,
+      "raw_I_bits": 0.0012116032096144425,
+      "raw_I_counterexample_min_bits": 0.016980596801101533,
+      "H_X_bits": 0.47736490252226477,
+      "crt_levels": {
+        "2": {
+          "I_cond_mod_W_bits": 0.002519221412715494,
+          "sifted_support_size": 25001,
+          "sifted_n11": 724,
+          "sifted_expected_indep": 1053.45,
+          "sifted_I_actual_bits": 0.005038339752292842,
+          "sifted_I_counterexample_min_bits": 0.07736578635577662,
+          "ratio_ce_to_actual": 15.36,
+          "KL_actual_vs_indep_bits": 0.005038339752293196,
+          "KL_counterexample_vs_indep_bits": 0.07736578635577676
+        },
+        "6": {
+          "I_cond_mod_W_bits": 0.00027663069723800213,
+          "sifted_support_size": 8333,
+          "sifted_n11": 722,
+          "sifted_expected_indep": 795.71,
+          "sifted_I_actual_bits": 0.0012505705559742175,
+          "sifted_I_counterexample_min_bits": 0.20661033071094614,
+          "ratio_ce_to_actual": 165.21,
+          "KL_actual_vs_indep_bits": 0.0012505705559743077,
+          "KL_counterexample_vs_indep_bits": 0.2066103307109461
+        },
+        "30": {
+          "I_cond_mod_W_bits": 0.00013078881014341382,
+          "sifted_support_size": 4999,
+          "sifted_n11": 722,
+          "sifted_expected_indep": 747.45,
+          "sifted_I_actual_bits": 0.0003328956642367764,
+          "sifted_I_counterexample_min_bits": 0.37977157917362536,
+          "ratio_ce_to_actual": 1140.81,
+          "KL_actual_vs_indep_bits": 0.00033289566423671136,
+          "KL_counterexample_vs_indep_bits": 0.3797715791736252
+        },
+        "210": {
+          "I_cond_mod_W_bits": 0.00035109793215026825,
+          "sifted_support_size": 3571,
+          "sifted_n11": 722,
+          "sifted_expected_indep": 725.88,
+          "sifted_I_actual_bits": 1.3858317819082089e-05,
+          "sifted_I_counterexample_min_bits": 0.6207737827790907,
+          "ratio_ce_to_actual": 44794.31,
+          "KL_actual_vs_indep_bits": 1.3858317819082306e-05,
+          "KL_counterexample_vs_indep_bits": 0.6207737827790907
+        },
+        "2310": {
+          "I_cond_mod_W_bits": 0.0026581021320763554,
+          "sifted_support_size": 2923,
+          "sifted_n11": 720,
+          "sifted_expected_indep": 720.29,
+          "sifted_I_actual_bits": 1.118371555364206e-07,
+          "sifted_I_counterexample_min_bits": 0.9456228470412591,
+          "ratio_ce_to_actual": 8455354.95,
+          "KL_actual_vs_indep_bits": 1.1183715554585315e-07,
+          "KL_counterexample_vs_indep_bits": 0.9456228470412585
+        }
+      }
+    },
+    {
+      "2n": 50190,
+      "gcd_2n_210": 210,
+      "raw_n11_ordered": 2248,
+      "raw_I_bits": 0.06630256361534581,
+      "raw_I_counterexample_min_bits": 0.01698548859377058,
+      "H_X_bits": 0.4774085445449195,
+      "crt_levels": {
+        "2": {
+          "I_cond_mod_W_bits": 0.02683916120920433,
+          "sifted_support_size": 25095,
+          "sifted_n11": 2248,
+          "sifted_expected_indep": 1057.7,
+          "sifted_I_actual_bits": 0.05367725062501805,
+          "sifted_I_counterexample_min_bits": 0.07738999062001373,
+          "ratio_ce_to_actual": 1.44,
+          "KL_actual_vs_indep_bits": 0.053677250625017714,
+          "KL_counterexample_vs_indep_bits": 0.07738999062001337
+        },
+        "6": {
+          "I_cond_mod_W_bits": 0.008054584596070682,
+          "sifted_support_size": 16730,
+          "sifted_n11": 2248,
+          "sifted_expected_indep": 1585.94,
+          "sifted_I_actual_bits": 0.024159814053820394,
+          "sifted_I_counterexample_min_bits": 0.20469758755813272,
+          "ratio_ce_to_actual": 8.47,
+          "KL_actual_vs_indep_bits": 0.02415981405382011,
+          "KL_counterexample_vs_indep_bits": 0.20469758755813283
+        },
+        "30": {
+          "I_cond_mod_W_bits": 0.0013998051505448444,
+          "sifted_support_size": 13384,
+          "sifted_n11": 2248,
+          "sifted_expected_indep": 1981.66,
+          "sifted_I_actual_bits": 0.005074230091621779,
+          "sifted_I_counterexample_min_bits": 0.3743808715209662,
+          "ratio_ce_to_actual": 73.78,
+          "KL_actual_vs_indep_bits": 0.005074230091621959,
+          "KL_counterexample_vs_indep_bits": 0.37438087152096644
+        },
+        "210": {
+          "I_cond_mod_W_bits": 0.0003861669491999174,
+          "sifted_support_size": 11472,
+          "sifted_n11": 2248,
+          "sifted_expected_indep": 2311.04,
+          "sifted_I_actual_bits": 0.00035602307774462716,
+          "sifted_I_counterexample_min_bits": 0.6108432682492242,
+          "ratio_ce_to_actual": 1715.74,
+          "KL_actual_vs_indep_bits": 0.00035602307774424725,
+          "KL_counterexample_vs_indep_bits": 0.6108432682492243
+        },
+        "2310": {
+          "I_cond_mod_W_bits": 0.006568319592838046,
+          "sifted_support_size": 9386,
+          "sifted_n11": 2248,
+          "sifted_expected_indep": 2280.96,
+          "sifted_I_actual_bits": 0.0001424208208742339,
+          "sifted_I_counterexample_min_bits": 0.9071149061646102,
+          "ratio_ce_to_actual": 6369.26,
+          "KL_actual_vs_indep_bits": 0.00014242082087462683,
+          "KL_counterexample_vs_indep_bits": 0.9071149061646102
+        }
+      }
+    },
+    {
+      "2n": 200002,
+      "gcd_2n_210": 2,
+      "raw_n11_ordered": 2344,
+      "raw_I_bits": 0.001281164589845285,
+      "raw_I_counterexample_min_bits": 0.01283842699270521,
+      "H_X_bits": 0.436201229774602,
+      "crt_levels": {
+        "2": {
+          "I_cond_mod_W_bits": 0.001399891844353798,
+          "sifted_support_size": 100001,
+          "sifted_n11": 2344,
+          "sifted_expected_indep": 3233.85,
+          "sifted_I_actual_bits": 0.002799769545659636,
+          "sifted_I_counterexample_min_bits": 0.057348129677524895,
+          "ratio_ce_to_actual": 20.48,
+          "KL_actual_vs_indep_bits": 0.002799769545659683,
+          "KL_counterexample_vs_indep_bits": 0.05734812967752463
+        },
+        "6": {
+          "I_cond_mod_W_bits": 3.904367093755524e-05,
+          "sifted_support_size": 33333,
+          "sifted_n11": 2342,
+          "sifted_expected_indep": 2426.79,
+          "sifted_I_actual_bits": 0.0001208042442799595,
+          "sifted_I_counterexample_min_bits": 0.1473147095268572,
+          "ratio_ce_to_actual": 1219.45,
+          "KL_actual_vs_indep_bits": 0.0001208042442798784,
+          "KL_counterexample_vs_indep_bits": 0.14731470952685755
+        },
+        "30": {
+          "I_cond_mod_W_bits": 3.779908254966922e-05,
+          "sifted_support_size": 19999,
+          "sifted_n11": 2342,
+          "sifted_expected_indep": 2275.54,
+          "sifted_I_actual_bits": 0.00015906704612755895,
+          "sifted_I_counterexample_min_bits": 0.259700291966696,
+          "ratio_ce_to_actual": 1632.65,
+          "KL_actual_vs_indep_bits": 0.00015906704612757283,
+          "KL_counterexample_vs_indep_bits": 0.259700291966696
+        },
+        "210": {
+          "I_cond_mod_W_bits": 0.00010346877438822351,
+          "sifted_support_size": 14287,
+          "sifted_n11": 2342,
+          "sifted_expected_indep": 2214.64,
+          "sifted_I_actual_bits": 0.0010039167407920324,
+          "sifted_I_counterexample_min_bits": 0.40051245631304466,
+          "ratio_ce_to_actual": 398.95,
+          "KL_actual_vs_indep_bits": 0.0010039167407921452,
+          "KL_counterexample_vs_indep_bits": 0.40051245631304455
+        },
+        "2310": {
+          "I_cond_mod_W_bits": 0.0005128882841818837,
+          "sifted_support_size": 12988,
+          "sifted_n11": 2342,
+          "sifted_expected_indep": 2435.28,
+          "sifted_I_actual_bits": 0.0006177886960141432,
+          "sifted_I_counterexample_min_bits": 0.5397726672472352,
+          "ratio_ce_to_actual": 873.72,
+          "KL_actual_vs_indep_bits": 0.0006177886960142195,
+          "KL_counterexample_vs_indep_bits": 0.5397726672472352
+        }
+      }
+    },
+    {
+      "2n": 200130,
+      "gcd_2n_210": 210,
+      "raw_n11_ordered": 6716,
+      "raw_I_bits": 0.04557720432623946,
+      "raw_I_counterexample_min_bits": 0.012836162694349285,
+      "H_X_bits": 0.4361760388692469,
+      "crt_levels": {
+        "2": {
+          "I_cond_mod_W_bits": 0.017353132023388642,
+          "sifted_support_size": 100065,
+          "sifted_n11": 6716,
+          "sifted_expected_indep": 3235.38,
+          "sifted_I_actual_bits": 0.03470609048409412,
+          "sifted_I_counterexample_min_bits": 0.057337360596051434,
+          "ratio_ce_to_actual": 1.65,
+          "KL_actual_vs_indep_bits": 0.03470609048409398,
+          "KL_counterexample_vs_indep_bits": 0.057337360596051136
+        },
+        "6": {
+          "I_cond_mod_W_bits": 0.0046489562853552656,
+          "sifted_support_size": 66710,
+          "sifted_n11": 6716,
+          "sifted_expected_indep": 4852.53,
+          "sifted_I_actual_bits": 0.013946781110429463,
+          "sifted_I_counterexample_min_bits": 0.1471577026317692,
+          "ratio_ce_to_actual": 10.55,
+          "KL_actual_vs_indep_bits": 0.013946781110429525,
+          "KL_counterexample_vs_indep_bits": 0.14715770263176942
+        },
+        "30": {
+          "I_cond_mod_W_bits": 0.000576531375731543,
+          "sifted_support_size": 53368,
+          "sifted_n11": 6716,
+          "sifted_expected_indep": 6064.98,
+          "sifted_I_actual_bits": 0.002133150188657007,
+          "sifted_I_counterexample_min_bits": 0.2592803442140694,
+          "ratio_ce_to_actual": 121.55,
+          "KL_actual_vs_indep_bits": 0.002133150188657146,
+          "KL_counterexample_vs_indep_bits": 0.25928034421406926
+        },
+        "210": {
+          "I_cond_mod_W_bits": 0.00030394537722855706,
+          "sifted_support_size": 45744,
+          "sifted_n11": 6716,
+          "sifted_expected_indep": 7075.03,
+          "sifted_I_actual_bits": 0.0007823076555069086,
+          "sifted_I_counterexample_min_bits": 0.3991871936851177,
+          "ratio_ce_to_actual": 510.27,
+          "KL_actual_vs_indep_bits": 0.0007823076555069555,
+          "KL_counterexample_vs_indep_bits": 0.3991871936851175
+        },
+        "2310": {
+          "I_cond_mod_W_bits": 0.0017040582295776026,
+          "sifted_support_size": 37428,
+          "sifted_n11": 6716,
+          "sifted_expected_indep": 7001.48,
+          "sifted_I_actual_bits": 0.0006972757874612601,
+          "sifted_I_counterexample_min_bits": 0.5376766449778325,
+          "ratio_ce_to_actual": 771.11,
+          "KL_actual_vs_indep_bits": 0.0006972757874608836,
+          "KL_counterexample_vs_indep_bits": 0.5376766449778322
+        }
+      }
+    },
+    {
+      "2n": 500002,
+      "gcd_2n_210": 2,
+      "raw_n11_ordered": 4680,
+      "raw_I_bits": 0.0006886156761871653,
+      "raw_I_counterexample_min_bits": 0.010873923308374556,
+      "H_X_bits": 0.412925421722534,
+      "crt_levels": {
+        "2": {
+          "I_cond_mod_W_bits": 0.001607958136566659,
+          "sifted_support_size": 250001,
+          "sifted_n11": 4680,
+          "sifted_expected_indep": 6901.26,
+          "sifted_I_actual_bits": 0.0032159098182433787,
+          "sifted_I_counterexample_min_bits": 0.04808200113997718,
+          "ratio_ce_to_actual": 14.95,
+          "KL_actual_vs_indep_bits": 0.0032159098182433666,
+          "KL_counterexample_vs_indep_bits": 0.04808200113997716
+        },
+        "6": {
+          "I_cond_mod_W_bits": 0.00013363958193688842,
+          "sifted_support_size": 83333,
+          "sifted_n11": 4680,
+          "sifted_expected_indep": 5193.2,
+          "sifted_I_actual_bits": 0.0007919367178326198,
+          "sifted_I_counterexample_min_bits": 0.12213207106112178,
+          "ratio_ce_to_actual": 154.22,
+          "KL_actual_vs_indep_bits": 0.0007919367178329077,
+          "KL_counterexample_vs_indep_bits": 0.12213207106112195
+        },
+        "30": {
+          "I_cond_mod_W_bits": 2.7827448868693655e-05,
+          "sifted_support_size": 49999,
+          "sifted_n11": 4680,
+          "sifted_expected_indep": 4873.54,
+          "sifted_I_actual_bits": 0.00023536281973579598,
+          "sifted_I_counterexample_min_bits": 0.21212918382644186,
+          "ratio_ce_to_actual": 901.29,
+          "KL_actual_vs_indep_bits": 0.0002353628197360241,
+          "KL_counterexample_vs_indep_bits": 0.21212918382644178
+        },
+        "210": {
+          "I_cond_mod_W_bits": 1.2953321013898971e-05,
+          "sifted_support_size": 35715,
+          "sifted_n11": 4680,
+          "sifted_expected_indep": 4728.27,
+          "sifted_I_actual_bits": 2.4605752383166646e-05,
+          "sifted_I_counterexample_min_bits": 0.31922628664324915,
+          "ratio_ce_to_actual": 12973.64,
+          "KL_actual_vs_indep_bits": 2.4605752383357465e-05,
+          "KL_counterexample_vs_indep_bits": 0.319226286643249
+        },
+        "2310": {
+          "I_cond_mod_W_bits": 0.00017724787628045977,
+          "sifted_support_size": 29223,
+          "sifted_n11": 4680,
+          "sifted_expected_indep": 4692.33,
+          "sifted_I_actual_bits": 2.228773307466625e-06,
+          "sifted_I_counterexample_min_bits": 0.4222354532707424,
+          "ratio_ce_to_actual": 189447.47,
+          "KL_actual_vs_indep_bits": 2.228773307708619e-06,
+          "KL_counterexample_vs_indep_bits": 0.4222354532707426
+        }
+      }
+    },
+    {
+      "2n": 500010,
+      "gcd_2n_210": 210,
+      "raw_n11_ordered": 14530,
+      "raw_I_bits": 0.03907934468802432,
+      "raw_I_counterexample_min_bits": 0.010874107124834831,
+      "H_X_bits": 0.4129277454837714,
+      "crt_levels": {
+        "2": {
+          "I_cond_mod_W_bits": 0.014925672871553164,
+          "sifted_support_size": 250005,
+          "sifted_n11": 14530,
+          "sifted_expected_indep": 6901.48,
+          "sifted_I_actual_bits": 0.02985128601852649,
+          "sifted_I_counterexample_min_bits": 0.04808286133754547,
+          "ratio_ce_to_actual": 1.61,
+          "KL_actual_vs_indep_bits": 0.029851286018526532,
+          "KL_counterexample_vs_indep_bits": 0.048082861337545246
+        },
+        "6": {
+          "I_cond_mod_W_bits": 0.004116018443573273,
+          "sifted_support_size": 166670,
+          "sifted_n11": 14530,
+          "sifted_expected_indep": 10351.73,
+          "sifted_I_actual_bits": 0.01234781405641927,
+          "sifted_I_counterexample_min_bits": 0.12164257125883493,
+          "ratio_ce_to_actual": 9.85,
+          "KL_actual_vs_indep_bits": 0.012347814056419514,
+          "KL_counterexample_vs_indep_bits": 0.12164257125883503
+        },
+        "30": {
+          "I_cond_mod_W_bits": 0.0005910848601856349,
+          "sifted_support_size": 133336,
+          "sifted_n11": 14530,
+          "sifted_expected_indep": 12939.04,
+          "sifted_I_actual_bits": 0.0022082589535203923,
+          "sifted_I_counterexample_min_bits": 0.21092303705512094,
+          "ratio_ce_to_actual": 95.52,
+          "KL_actual_vs_indep_bits": 0.0022082589535200974,
+          "KL_counterexample_vs_indep_bits": 0.21092303705512083
+        },
+        "210": {
+          "I_cond_mod_W_bits": 0.0001432109299429208,
+          "sifted_support_size": 114288,
+          "sifted_n11": 14530,
+          "sifted_expected_indep": 15094.82,
+          "sifted_I_actual_bits": 0.0003299762861301847,
+          "sifted_I_counterexample_min_bits": 0.3181780914446126,
+          "ratio_ce_to_actual": 964.25,
+          "KL_actual_vs_indep_bits": 0.00032997628612961745,
+          "KL_counterexample_vs_indep_bits": 0.31817809144461245
+        },
+        "2310": {
+          "I_cond_mod_W_bits": 0.0006854512226280446,
+          "sifted_support_size": 93510,
+          "sifted_n11": 14530,
+          "sifted_expected_indep": 14956.0,
+          "sifted_I_actual_bits": 0.0002602403458666913,
+          "sifted_I_counterexample_min_bits": 0.4197358661642343,
+          "ratio_ce_to_actual": 1612.88,
+          "KL_actual_vs_indep_bits": 0.00026024034586632095,
+          "KL_counterexample_vs_indep_bits": 0.4197358661642343
+        }
+      }
+    },
+    {
+      "2n": 1000002,
+      "gcd_2n_210": 6,
+      "raw_n11_ordered": 16400,
+      "raw_I_bits": 0.010675813467321715,
+      "raw_I_counterexample_min_bits": 0.00965875132438554,
+      "H_X_bits": 0.3968642827577442,
+      "crt_levels": {
+        "2": {
+          "I_cond_mod_W_bits": 0.0012838658953436134,
+          "sifted_support_size": 500001,
+          "sifted_n11": 16400,
+          "sifted_expected_indep": 12323.53,
+          "sifted_I_actual_bits": 0.0025677292171899513,
+          "sifted_I_counterexample_min_bits": 0.04242740764708608,
+          "ratio_ce_to_actual": 16.52,
+          "KL_actual_vs_indep_bits": 0.0025677292171899305,
+          "KL_counterexample_vs_indep_bits": 0.04242740764708621
+        },
+        "6": {
+          "I_cond_mod_W_bits": 0.00029583210036215267,
+          "sifted_support_size": 333334,
+          "sifted_n11": 16400,
+          "sifted_expected_indep": 18484.83,
+          "sifted_I_actual_bits": 0.0008874981867799114,
+          "sifted_I_counterexample_min_bits": 0.1063677392539808,
+          "ratio_ce_to_actual": 119.85,
+          "KL_actual_vs_indep_bits": 0.0008874981867796807,
+          "KL_counterexample_vs_indep_bits": 0.10636773925398059
+        },
+        "30": {
+          "I_cond_mod_W_bits": 7.480374999268092e-05,
+          "sifted_support_size": 200000,
+          "sifted_n11": 16400,
+          "sifted_expected_indep": 17330.74,
+          "sifted_I_actual_bits": 0.00036438003727479185,
+          "sifted_I_counterexample_min_bits": 0.1827017639842632,
+          "ratio_ce_to_actual": 501.4,
+          "KL_actual_vs_indep_bits": 0.00036438003727477884,
+          "KL_counterexample_vs_indep_bits": 0.1827017639842633
+        },
+        "210": {
+          "I_cond_mod_W_bits": 2.8863848853685606e-05,
+          "sifted_support_size": 142858,
+          "sifted_n11": 16400,
+          "sifted_expected_indep": 16829.54,
+          "sifted_I_actual_bits": 0.00012859505820461692,
+          "sifted_I_counterexample_min_bits": 0.27207234682918013,
+          "ratio_ce_to_actual": 2115.73,
+          "KL_actual_vs_indep_bits": 0.00012859505820469411,
+          "KL_counterexample_vs_indep_bits": 0.2720723468291799
+        },
+        "2310": {
+          "I_cond_mod_W_bits": 0.0001690663172161139,
+          "sifted_support_size": 116884,
+          "sifted_n11": 16400,
+          "sifted_expected_indep": 16687.13,
+          "sifted_I_actual_bits": 7.884494698706668e-05,
+          "sifted_I_counterexample_min_bits": 0.3551862677152495,
+          "ratio_ce_to_actual": 4504.87,
+          "KL_actual_vs_indep_bits": 7.884494698711915e-05,
+          "KL_counterexample_vs_indep_bits": 0.35518626771524964
+        }
+      }
+    },
+    {
+      "2n": 1000230,
+      "gcd_2n_210": 210,
+      "raw_n11_ordered": 28788,
+      "raw_I_bits": 0.04327235209853464,
+      "raw_I_counterexample_min_bits": 0.009658777643445582,
+      "H_X_bits": 0.3968646467907857,
+      "crt_levels": {
+        "2": {
+          "I_cond_mod_W_bits": 0.01848485143505094,
+          "sifted_support_size": 500115,
+          "sifted_n11": 28788,
+          "sifted_expected_indep": 12326.38,
+          "sifted_I_actual_bits": 0.036969665903131776,
+          "sifted_I_counterexample_min_bits": 0.042427529776893014,
+          "ratio_ce_to_actual": 1.15,
+          "KL_actual_vs_indep_bits": 0.03696966590313151,
+          "KL_counterexample_vs_indep_bits": 0.042427529776892896
+        },
+        "6": {
+          "I_cond_mod_W_bits": 0.006624861555058582,
+          "sifted_support_size": 333410,
+          "sifted_n11": 28788,
+          "sifted_expected_indep": 18489.09,
+          "sifted_I_actual_bits": 0.019874549480448422,
+          "sifted_I_counterexample_min_bits": 0.10636806729673198,
+          "ratio_ce_to_actual": 5.35,
+          "KL_actual_vs_indep_bits": 0.01987454948044854,
+          "KL_counterexample_vs_indep_bits": 0.10636806729673198
+        },
+        "30": {
+          "I_cond_mod_W_bits": 0.001974764046805505,
+          "sifted_support_size": 266728,
+          "sifted_n11": 28788,
+          "sifted_expected_indep": 23110.78,
+          "sifted_I_actual_bits": 0.0074031216225798335,
+          "sifted_I_counterexample_min_bits": 0.1826800317804027,
+          "ratio_ce_to_actual": 24.68,
+          "KL_actual_vs_indep_bits": 0.007403121622579598,
+          "KL_counterexample_vs_indep_bits": 0.18268003178040265
+        },
+        "210": {
+          "I_cond_mod_W_bits": 0.00021920182194351762,
+          "sifted_support_size": 228624,
+          "sifted_n11": 28788,
+          "sifted_expected_indep": 26961.89,
+          "sifted_I_actual_bits": 0.0009009237319861363,
+          "sifted_I_counterexample_min_bits": 0.2724610290570342,
+          "ratio_ce_to_actual": 302.42,
+          "KL_actual_vs_indep_bits": 0.0009009237319864329,
+          "KL_counterexample_vs_indep_bits": 0.2724610290570341
+        },
+        "2310": {
+          "I_cond_mod_W_bits": 0.000333777507914237,
+          "sifted_support_size": 207840,
+          "sifted_n11": 28788,
+          "sifted_expected_indep": 29657.32,
+          "sifted_I_actual_bits": 0.00022876996943232975,
+          "sifted_I_counterexample_min_bits": 0.35492367175651407,
+          "ratio_ce_to_actual": 1551.44,
+          "KL_actual_vs_indep_bits": 0.0002287699694320921,
+          "KL_counterexample_vs_indep_bits": 0.35492367175651396
+        }
+      }
+    },
+    {
+      "2n": 2000000,
+      "gcd_2n_210": 10,
+      "raw_n11_ordered": 19440,
+      "raw_I_bits": 0.0022344887596381646,
+      "raw_I_counterexample_min_bits": 0.008653150594908232,
+      "H_X_bits": 0.38237504769889585,
+      "crt_levels": {
+        "2": {
+          "I_cond_mod_W_bits": 0.00017370109568923847,
+          "sifted_support_size": 1000000,
+          "sifted_n11": 19440,
+          "sifted_expected_indep": 22180.74,
+          "sifted_I_actual_bits": 0.00034740201623484346,
+          "sifted_I_counterexample_min_bits": 0.037794161390295455,
+          "ratio_ce_to_actual": 108.79,
+          "KL_actual_vs_indep_bits": 0.00034740201623471335,
+          "KL_counterexample_vs_indep_bits": 0.03779416139029572
+        },
+        "6": {
+          "I_cond_mod_W_bits": 0.00028079002014402295,
+          "sifted_support_size": 333334,
+          "sifted_n11": 19440,
+          "sifted_expected_indep": 16611.4,
+          "sifted_I_actual_bits": 0.0016825456187090637,
+          "sifted_I_counterexample_min_bits": 0.09387573922916403,
+          "ratio_ce_to_actual": 55.79,
+          "KL_actual_vs_indep_bits": 0.001682545618709192,
+          "KL_counterexample_vs_indep_bits": 0.0938757392291643
+        },
+        "30": {
+          "I_cond_mod_W_bits": 5.982052558915736e-05,
+          "sifted_support_size": 266668,
+          "sifted_n11": 19440,
+          "sifted_expected_indep": 20764.19,
+          "sifted_I_actual_bits": 0.00044317320649489567,
+          "sifted_I_counterexample_min_bits": 0.1599592325599306,
+          "ratio_ce_to_actual": 360.94,
+          "KL_actual_vs_indep_bits": 0.00044317320649497373,
+          "KL_counterexample_vs_indep_bits": 0.15995923255993086
+        },
+        "210": {
+          "I_cond_mod_W_bits": 2.94013484771328e-05,
+          "sifted_support_size": 190476,
+          "sifted_n11": 19438,
+          "sifted_expected_indep": 20212.93,
+          "sifted_I_actual_bits": 0.0002483765636711599,
+          "sifted_I_counterexample_min_bits": 0.23684335622666386,
+          "ratio_ce_to_actual": 953.57,
+          "KL_actual_vs_indep_bits": 0.0002483765636713299,
+          "KL_counterexample_vs_indep_bits": 0.2368433562266639
+        },
+        "2310": {
+          "I_cond_mod_W_bits": 6.612422950602023e-05,
+          "sifted_support_size": 155844,
+          "sifted_n11": 19438,
+          "sifted_expected_indep": 20024.35,
+          "sifted_I_actual_bits": 0.0001934705866373232,
+          "sifted_I_counterexample_min_bits": 0.3062485020717518,
+          "ratio_ce_to_actual": 1582.92,
+          "KL_actual_vs_indep_bits": 0.0001934705866375357,
+          "KL_counterexample_vs_indep_bits": 0.306248502071752
+        }
+      }
+    },
+    {
+      "2n": 1999830,
+      "gcd_2n_210": 210,
+      "raw_n11_ordered": 47596,
+      "raw_I_bits": 0.031648989935261995,
+      "raw_I_counterexample_min_bits": 0.008653472435751874,
+      "H_X_bits": 0.38237988221776537,
+      "crt_levels": {
+        "2": {
+          "I_cond_mod_W_bits": 0.012151447388348276,
+          "sifted_support_size": 999915,
+          "sifted_n11": 47596,
+          "sifted_expected_indep": 22179.65,
+          "sifted_I_actual_bits": 0.02430288262277358,
+          "sifted_I_counterexample_min_bits": 0.03779563752709092,
+          "ratio_ce_to_actual": 1.56,
+          "KL_actual_vs_indep_bits": 0.024302882622773463,
+          "KL_counterexample_vs_indep_bits": 0.037795637527090975
+        },
+        "6": {
+          "I_cond_mod_W_bits": 0.0034797406913244125,
+          "sifted_support_size": 666610,
+          "sifted_n11": 47596,
+          "sifted_expected_indep": 33269.02,
+          "sifted_I_actual_bits": 0.010439186553498514,
+          "sifted_I_counterexample_min_bits": 0.0940370776075421,
+          "ratio_ce_to_actual": 9.01,
+          "KL_actual_vs_indep_bits": 0.010439186553498618,
+          "KL_counterexample_vs_indep_bits": 0.09403707760754203
+        },
+        "30": {
+          "I_cond_mod_W_bits": 0.0005934938698892705,
+          "sifted_support_size": 533288,
+          "sifted_n11": 47596,
+          "sifted_expected_indep": 41585.72,
+          "sifted_I_actual_bits": 0.0022251998258659977,
+          "sifted_I_counterexample_min_bits": 0.1602491303307121,
+          "ratio_ce_to_actual": 72.02,
+          "KL_actual_vs_indep_bits": 0.0022251998258661435,
+          "KL_counterexample_vs_indep_bits": 0.16024913033071186
+        },
+        "210": {
+          "I_cond_mod_W_bits": 2.5465171696275484e-05,
+          "sifted_support_size": 457104,
+          "sifted_n11": 47596,
+          "sifted_expected_indep": 48516.02,
+          "sifted_I_actual_bits": 6.067318944991129e-05,
+          "sifted_I_counterexample_min_bits": 0.2369013086359777,
+          "ratio_ce_to_actual": 3904.55,
+          "KL_actual_vs_indep_bits": 6.067318944972611e-05,
+          "KL_counterexample_vs_indep_bits": 0.23690130863597741
+        },
+        "2310": {
+          "I_cond_mod_W_bits": 0.00016687375070049515,
+          "sifted_support_size": 373994,
+          "sifted_n11": 47594,
+          "sifted_expected_indep": 48017.2,
+          "sifted_I_actual_bits": 1.748156592795702e-05,
+          "sifted_I_counterexample_min_bits": 0.30592124417675803,
+          "ratio_ce_to_actual": 17499.65,
+          "KL_actual_vs_indep_bits": 1.7481565927809353e-05,
+          "KL_counterexample_vs_indep_bits": 0.3059212441767584
+        }
+      }
+    }
+  ],
+  "part_b_chowla_goldbach_parity": [
+    {
+      "window": [
+        10000,
+        12000
+      ],
+      "count_2n": 1001,
+      "mean_C_lambda": 9e-06,
+      "rms_C_lambda": 0.012846,
+      "rms_C_lambda_scaled_sqrtN": 1.2846,
+      "mean_C_lambda_mod4_0": 3.7e-05,
+      "mean_C_lambda_mod4_2": -1.9e-05,
+      "mean_C_lambda_div3": 0.000512,
+      "mean_C_lambda_ndiv3": -0.000242,
+      "mean_C_mu": -0.000132,
+      "rms_C_mu": 0.008661,
+      "mean_prime_shifted_lambda": -0.019785,
+      "rms_prime_shifted_lambda": 0.039021,
+      "rms_prime_shifted_lambda_scaled_sqrt_pi": 1.2858,
+      "mean_prime_shifted_mu": -0.002813,
+      "rms_prime_shifted_mu": 0.028358,
+      "mean_G_om2_over_G1": 1.7857
+    },
+    {
+      "window": [
+        50000,
+        52000
+      ],
+      "count_2n": 1001,
+      "mean_C_lambda": 0.000129,
+      "rms_C_lambda": 0.006237,
+      "rms_C_lambda_scaled_sqrtN": 1.3946,
+      "mean_C_lambda_mod4_0": -7.7e-05,
+      "mean_C_lambda_mod4_2": 0.000335,
+      "mean_C_lambda_div3": 0.000362,
+      "mean_C_lambda_ndiv3": 1.3e-05,
+      "mean_C_mu": 3e-06,
+      "rms_C_mu": 0.003947,
+      "mean_prime_shifted_lambda": -0.009404,
+      "rms_prime_shifted_lambda": 0.019699,
+      "rms_prime_shifted_lambda_scaled_sqrt_pi": 1.3391,
+      "mean_prime_shifted_mu": -0.000678,
+      "rms_prime_shifted_mu": 0.012907,
+      "mean_G_om2_over_G1": 1.9843
+    },
+    {
+      "window": [
+        200000,
+        202000
+      ],
+      "count_2n": 1001,
+      "mean_C_lambda": -7.9e-05,
+      "rms_C_lambda": 0.003157,
+      "rms_C_lambda_scaled_sqrtN": 1.4118,
+      "mean_C_lambda_mod4_0": -0.000244,
+      "mean_C_lambda_mod4_2": 8.6e-05,
+      "mean_C_lambda_div3": 0.000103,
+      "mean_C_lambda_ndiv3": -0.00017,
+      "mean_C_mu": -8e-05,
+      "rms_C_mu": 0.00197,
+      "mean_prime_shifted_lambda": -0.005385,
+      "rms_prime_shifted_lambda": 0.010318,
+      "rms_prime_shifted_lambda_scaled_sqrt_pi": 1.3207,
+      "mean_prime_shifted_mu": -0.000245,
+      "rms_prime_shifted_mu": 0.006599,
+      "mean_G_om2_over_G1": 2.1381
+    },
+    {
+      "window": [
+        500000,
+        502000
+      ],
+      "count_2n": 1001,
+      "mean_C_lambda": -2.4e-05,
+      "rms_C_lambda": 0.00202,
+      "rms_C_lambda_scaled_sqrtN": 1.4282,
+      "mean_C_lambda_mod4_0": 1e-05,
+      "mean_C_lambda_mod4_2": -5.9e-05,
+      "mean_C_lambda_div3": -9e-06,
+      "mean_C_lambda_ndiv3": -3.2e-05,
+      "mean_C_mu": -4e-06,
+      "rms_C_mu": 0.001298,
+      "mean_prime_shifted_lambda": -0.003569,
+      "rms_prime_shifted_lambda": 0.007005,
+      "rms_prime_shifted_lambda_scaled_sqrt_pi": 1.3674,
+      "mean_prime_shifted_mu": -0.000597,
+      "rms_prime_shifted_mu": 0.00427,
+      "mean_G_om2_over_G1": 2.2269
+    },
+    {
+      "window": [
+        1000000,
+        1002000
+      ],
+      "count_2n": 1001,
+      "mean_C_lambda": 0.0,
+      "rms_C_lambda": 0.001398,
+      "rms_C_lambda_scaled_sqrtN": 1.3979,
+      "mean_C_lambda_mod4_0": -3.3e-05,
+      "mean_C_lambda_mod4_2": 3.4e-05,
+      "mean_C_lambda_div3": -7e-06,
+      "mean_C_lambda_ndiv3": 4e-06,
+      "mean_C_mu": 1.2e-05,
+      "rms_C_mu": 0.000898,
+      "mean_prime_shifted_lambda": -0.001661,
+      "rms_prime_shifted_lambda": 0.004512,
+      "rms_prime_shifted_lambda_scaled_sqrt_pi": 1.2138,
+      "mean_prime_shifted_mu": 0.0003,
+      "rms_prime_shifted_mu": 0.002927,
+      "mean_G_om2_over_G1": 2.2959
+    },
+    {
+      "window": [
+        1998000,
+        2000000
+      ],
+      "count_2n": 1001,
+      "mean_C_lambda": 3.7e-05,
+      "rms_C_lambda": 0.000987,
+      "rms_C_lambda_scaled_sqrtN": 1.3953,
+      "mean_C_lambda_mod4_0": 3.9e-05,
+      "mean_C_lambda_mod4_2": 3.5e-05,
+      "mean_C_lambda_div3": 2.8e-05,
+      "mean_C_lambda_ndiv3": 4.2e-05,
+      "mean_C_mu": 3e-05,
+      "rms_C_mu": 0.000599,
+      "mean_prime_shifted_lambda": -0.00183,
+      "rms_prime_shifted_lambda": 0.003546,
+      "rms_prime_shifted_lambda_scaled_sqrt_pi": 1.316,
+      "mean_prime_shifted_mu": -0.000163,
+      "rms_prime_shifted_mu": 0.002108,
+      "mean_G_om2_over_G1": 2.3548
+    }
+  ],
+  "part_c_block_entropy_and_compression": [
+    {
+      "2n": 100002,
+      "gcd_2n_210": 42,
+      "num_primes_lt_2n": 9592,
+      "prime_reflection_Y": {
+        "ones": 2846,
+        "kmer_actual": {
+          "H_1_per_bit": 0.877226,
+          "H_2_per_bit": 0.876789,
+          "H_4_per_bit": 0.876259,
+          "H_8_per_bit": 0.873593
+        },
+        "kmer_shuffled": {
+          "H_1_per_bit": 0.877226,
+          "H_2_per_bit": 0.877264,
+          "H_4_per_bit": 0.877164,
+          "H_8_per_bit": 0.874673
+        },
+        "zlib_ratio_actual": 0.94829,
+        "zlib_ratio_shuffled": 0.95413
+      },
+      "parity_reflection_lambda": {
+        "ones_odd_Omega": 4821,
+        "kmer_actual": {
+          "H_1_per_bit": 0.99998,
+          "H_2_per_bit": 0.999969,
+          "H_4_per_bit": 0.99971,
+          "H_8_per_bit": 0.997178
+        },
+        "kmer_shuffled": {
+          "H_1_per_bit": 0.99998,
+          "H_2_per_bit": 0.999969,
+          "H_4_per_bit": 0.999857,
+          "H_8_per_bit": 0.997746
+        },
+        "zlib_ratio_actual": 1.00917,
+        "zlib_ratio_shuffled": 1.00917
+      }
+    },
+    {
+      "2n": 500010,
+      "gcd_2n_210": 210,
+      "num_primes_lt_2n": 41539,
+      "prime_reflection_Y": {
+        "ones": 14530,
+        "kmer_actual": {
+          "H_1_per_bit": 0.933882,
+          "H_2_per_bit": 0.93387,
+          "H_4_per_bit": 0.933787,
+          "H_8_per_bit": 0.933274
+        },
+        "kmer_shuffled": {
+          "H_1_per_bit": 0.933882,
+          "H_2_per_bit": 0.93385,
+          "H_4_per_bit": 0.933792,
+          "H_8_per_bit": 0.933235
+        },
+        "zlib_ratio_actual": 0.95455,
+        "zlib_ratio_shuffled": 0.95417
+      },
+      "parity_reflection_lambda": {
+        "ones_odd_Omega": 21186,
+        "kmer_actual": {
+          "H_1_per_bit": 0.99971,
+          "H_2_per_bit": 0.999709,
+          "H_4_per_bit": 0.999637,
+          "H_8_per_bit": 0.999205
+        },
+        "kmer_shuffled": {
+          "H_1_per_bit": 0.99971,
+          "H_2_per_bit": 0.999708,
+          "H_4_per_bit": 0.999681,
+          "H_8_per_bit": 0.999143
+        },
+        "zlib_ratio_actual": 1.00212,
+        "zlib_ratio_shuffled": 1.00212
+      }
+    },
+    {
+      "2n": 1000002,
+      "gcd_2n_210": 6,
+      "num_primes_lt_2n": 78498,
+      "prime_reflection_Y": {
+        "ones": 16400,
+        "kmer_actual": {
+          "H_1_per_bit": 0.739418,
+          "H_2_per_bit": 0.73904,
+          "H_4_per_bit": 0.738813,
+          "H_8_per_bit": 0.738469
+        },
+        "kmer_shuffled": {
+          "H_1_per_bit": 0.739418,
+          "H_2_per_bit": 0.739423,
+          "H_4_per_bit": 0.739428,
+          "H_8_per_bit": 0.739186
+        },
+        "zlib_ratio_actual": 0.78365,
+        "zlib_ratio_shuffled": 0.78773
+      },
+      "parity_reflection_lambda": {
+        "ones_odd_Omega": 39655,
+        "kmer_actual": {
+          "H_1_per_bit": 0.999923,
+          "H_2_per_bit": 0.999923,
+          "H_4_per_bit": 0.999905,
+          "H_8_per_bit": 0.999639
+        },
+        "kmer_shuffled": {
+          "H_1_per_bit": 0.999923,
+          "H_2_per_bit": 0.999917,
+          "H_4_per_bit": 0.999911,
+          "H_8_per_bit": 0.999576
+        },
+        "zlib_ratio_actual": 1.00112,
+        "zlib_ratio_shuffled": 1.00112
+      }
+    },
+    {
+      "2n": 2000000,
+      "gcd_2n_210": 10,
+      "num_primes_lt_2n": 148933,
+      "prime_reflection_Y": {
+        "ones": 19440,
+        "kmer_actual": {
+          "H_1_per_bit": 0.558886,
+          "H_2_per_bit": 0.558123,
+          "H_4_per_bit": 0.557717,
+          "H_8_per_bit": 0.557356
+        },
+        "kmer_shuffled": {
+          "H_1_per_bit": 0.558886,
+          "H_2_per_bit": 0.558868,
+          "H_4_per_bit": 0.558854,
+          "H_8_per_bit": 0.558731
+        },
+        "zlib_ratio_actual": 0.64468,
+        "zlib_ratio_shuffled": 0.6478
+      },
+      "parity_reflection_lambda": {
+        "ones_odd_Omega": 74599,
+        "kmer_actual": {
+          "H_1_per_bit": 0.999998,
+          "H_2_per_bit": 0.999993,
+          "H_4_per_bit": 0.999985,
+          "H_8_per_bit": 0.999861
+        },
+        "kmer_shuffled": {
+          "H_1_per_bit": 0.999998,
+          "H_2_per_bit": 0.999998,
+          "H_4_per_bit": 0.999982,
+          "H_8_per_bit": 0.999862
+        },
+        "zlib_ratio_actual": 1.00086,
+        "zlib_ratio_shuffled": 1.00086
+      }
+    }
+  ]
+}

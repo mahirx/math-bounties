@@ -1,0 +1,223 @@
+{
+  "elapsed_seconds": 4.5,
+  "drop_small_primes": [
+    {
+      "min_prime_P0": 5,
+      "check_range": [
+        110,
+        200000
+      ],
+      "total_checked": 99946,
+      "num_failures": 0,
+      "largest_failure": null,
+      "sample_failures": []
+    },
+    {
+      "min_prime_P0": 11,
+      "check_range": [
+        122,
+        200000
+      ],
+      "total_checked": 99940,
+      "num_failures": 0,
+      "largest_failure": null,
+      "sample_failures": []
+    },
+    {
+      "min_prime_P0": 20,
+      "check_range": [
+        140,
+        200000
+      ],
+      "total_checked": 99931,
+      "num_failures": 0,
+      "largest_failure": null,
+      "sample_failures": []
+    },
+    {
+      "min_prime_P0": 50,
+      "check_range": [
+        200,
+        200000
+      ],
+      "total_checked": 99901,
+      "num_failures": 0,
+      "largest_failure": null,
+      "sample_failures": []
+    },
+    {
+      "min_prime_P0": 100,
+      "check_range": [
+        300,
+        200000
+      ],
+      "total_checked": 99851,
+      "num_failures": 0,
+      "largest_failure": null,
+      "sample_failures": []
+    },
+    {
+      "min_prime_P0": 500,
+      "check_range": [
+        1100,
+        200000
+      ],
+      "total_checked": 99451,
+      "num_failures": 1,
+      "largest_failure": 1106,
+      "sample_failures": [
+        1106
+      ]
+    },
+    {
+      "min_prime_P0": 1000,
+      "check_range": [
+        2100,
+        200000
+      ],
+      "total_checked": 98951,
+      "num_failures": 1,
+      "largest_failure": 2228,
+      "sample_failures": [
+        2228
+      ]
+    }
+  ],
+  "residue_class_restrictions": [
+    {
+      "prime_class": "p == 1 (mod 4)",
+      "target_even_class": "2n == 2 (mod 4)",
+      "range": [
+        100,
+        200000
+      ],
+      "total_targets": 49975,
+      "represented": 49975,
+      "num_failures": 0,
+      "largest_failure": null,
+      "first_5_failures": []
+    },
+    {
+      "prime_class": "p == 3 (mod 4)",
+      "target_even_class": "2n == 2 (mod 4)",
+      "range": [
+        100,
+        200000
+      ],
+      "total_targets": 49975,
+      "represented": 49975,
+      "num_failures": 0,
+      "largest_failure": null,
+      "first_5_failures": []
+    },
+    {
+      "prime_class": "p == 1 (mod 6)",
+      "target_even_class": "2n == 2 (mod 6)",
+      "range": [
+        100,
+        200000
+      ],
+      "total_targets": 33317,
+      "represented": 33317,
+      "num_failures": 0,
+      "largest_failure": null,
+      "first_5_failures": []
+    },
+    {
+      "prime_class": "p == 5 (mod 6)",
+      "target_even_class": "2n == 4 (mod 6)",
+      "range": [
+        100,
+        200000
+      ],
+      "total_targets": 33317,
+      "represented": 33317,
+      "num_failures": 0,
+      "largest_failure": null,
+      "first_5_failures": []
+    }
+  ],
+  "random_prime_thinning": [
+    {
+      "keep_prob": 0.5,
+      "num_primes_kept": 8943,
+      "range": [
+        10000,
+        200000
+      ],
+      "represented_pct": 100.0,
+      "num_failures": 0,
+      "largest_failure": null
+    },
+    {
+      "keep_prob": 0.25,
+      "num_primes_kept": 4505,
+      "range": [
+        10000,
+        200000
+      ],
+      "represented_pct": 100.0,
+      "num_failures": 0,
+      "largest_failure": null
+    },
+    {
+      "keep_prob": 0.1,
+      "num_primes_kept": 1841,
+      "range": [
+        10000,
+        200000
+      ],
+      "represented_pct": 97.76,
+      "num_failures": 2128,
+      "largest_failure": 144962
+    },
+    {
+      "keep_prob": 0.05,
+      "num_primes_kept": 896,
+      "range": [
+        10000,
+        200000
+      ],
+      "represented_pct": 81.6907,
+      "num_failures": 17394,
+      "largest_failure": 199982
+    }
+  ],
+  "two_vs_three_prime_scaling": [
+    {
+      "N_even": 1000,
+      "G2_unordered_even": 28,
+      "N_odd": 1001,
+      "G3_ordered_odd_primes": 6465,
+      "ratio_G3_over_G2": 230.9
+    },
+    {
+      "N_even": 5000,
+      "G2_unordered_even": 76,
+      "N_odd": 5001,
+      "G3_ordered_odd_primes": 55786,
+      "ratio_G3_over_G2": 734.0
+    },
+    {
+      "N_even": 10000,
+      "G2_unordered_even": 127,
+      "N_odd": 10001,
+      "G3_ordered_odd_primes": 255348,
+      "ratio_G3_over_G2": 2010.6
+    },
+    {
+      "N_even": 25000,
+      "G2_unordered_even": 264,
+      "N_odd": 25001,
+      "G3_ordered_odd_primes": 1142673,
+      "ratio_G3_over_G2": 4328.3
+    },
+    {
+      "N_even": 49998,
+      "G2_unordered_even": 764,
+      "N_odd": 49999,
+      "G3_ordered_odd_primes": 3584163,
+      "ratio_G3_over_G2": 4691.3
+    }
+  ]
+}

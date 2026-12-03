@@ -1,0 +1,171 @@
+{
+  "elapsed_seconds": 5.68,
+  "window_parity_and_chen_analysis": [
+    {
+      "window": [
+        10000,
+        10500
+      ],
+      "avg_G1_ordered": 305.27,
+      "avg_G2_p_plus_p1p2": 489.88,
+      "avg_G3": 304.37,
+      "avg_Chen_p_plus_P2": 795.15,
+      "ratio_Chen_to_G1": 2.605,
+      "min_G1_ordered": 183,
+      "min_Chen": 617,
+      "sifting_limits": {
+        "alpha_0.5000": {
+          "avg_S": 300.09,
+          "pct_primes_Omega1": 100.0,
+          "pct_semiprimes_Omega2": 0.0,
+          "pct_Omega_ge_3": 0.0
+        },
+        "alpha_0.3333": {
+          "avg_S": 430.86,
+          "pct_primes_Omega1": 70.5,
+          "pct_semiprimes_Omega2": 29.5,
+          "pct_Omega_ge_3": 0.0
+        },
+        "alpha_0.2500": {
+          "avg_S": 575.12,
+          "pct_primes_Omega1": 52.97,
+          "pct_semiprimes_Omega2": 42.53,
+          "pct_Omega_ge_3": 4.51
+        },
+        "alpha_0.1667": {
+          "avg_S": 837.73,
+          "pct_primes_Omega1": 36.41,
+          "pct_semiprimes_Omega2": 44.67,
+          "pct_Omega_ge_3": 18.91
+        }
+      }
+    },
+    {
+      "window": [
+        50000,
+        50500
+      ],
+      "avg_G1_ordered": 1049.92,
+      "avg_G2_p_plus_p1p2": 1921.61,
+      "avg_G3": 1353.67,
+      "avg_Chen_p_plus_P2": 2971.53,
+      "ratio_Chen_to_G1": 2.83,
+      "min_G1_ordered": 668,
+      "min_Chen": 2308,
+      "sifting_limits": {
+        "alpha_0.5000": {
+          "avg_S": 1040.87,
+          "pct_primes_Omega1": 100.0,
+          "pct_semiprimes_Omega2": 0.0,
+          "pct_Omega_ge_3": 0.0
+        },
+        "alpha_0.3333": {
+          "avg_S": 1577.69,
+          "pct_primes_Omega1": 66.43,
+          "pct_semiprimes_Omega2": 33.57,
+          "pct_Omega_ge_3": 0.0
+        },
+        "alpha_0.2500": {
+          "avg_S": 1976.62,
+          "pct_primes_Omega1": 53.07,
+          "pct_semiprimes_Omega2": 43.47,
+          "pct_Omega_ge_3": 3.46
+        },
+        "alpha_0.1667": {
+          "avg_S": 2747.53,
+          "pct_primes_Omega1": 38.2,
+          "pct_semiprimes_Omega2": 46.49,
+          "pct_Omega_ge_3": 15.31
+        }
+      }
+    },
+    {
+      "window": [
+        200000,
+        200500
+      ],
+      "avg_G1_ordered": 3215.08,
+      "avg_G2_p_plus_p1p2": 6401.07,
+      "avg_G3": 4964.05,
+      "avg_Chen_p_plus_P2": 9616.15,
+      "ratio_Chen_to_G1": 2.991,
+      "min_G1_ordered": 2060,
+      "min_Chen": 7432,
+      "sifting_limits": {
+        "alpha_0.5000": {
+          "avg_S": 3200.98,
+          "pct_primes_Omega1": 100.0,
+          "pct_semiprimes_Omega2": 0.0,
+          "pct_Omega_ge_3": 0.0
+        },
+        "alpha_0.3333": {
+          "avg_S": 4906.29,
+          "pct_primes_Omega1": 65.48,
+          "pct_semiprimes_Omega2": 34.52,
+          "pct_Omega_ge_3": 0.0
+        },
+        "alpha_0.2500": {
+          "avg_S": 6150.6,
+          "pct_primes_Omega1": 52.25,
+          "pct_semiprimes_Omega2": 44.44,
+          "pct_Omega_ge_3": 3.31
+        },
+        "alpha_0.1667": {
+          "avg_S": 8223.41,
+          "pct_primes_Omega1": 39.09,
+          "pct_semiprimes_Omega2": 47.48,
+          "pct_Omega_ge_3": 13.43
+        }
+      }
+    },
+    {
+      "window": [
+        499500,
+        500000
+      ],
+      "avg_G1_ordered": 6878.17,
+      "avg_G2_p_plus_p1p2": 14308.1,
+      "avg_G3": 11696.58,
+      "avg_Chen_p_plus_P2": 21186.27,
+      "ratio_Chen_to_G1": 3.08,
+      "min_G1_ordered": 4421,
+      "min_Chen": 16256,
+      "sifting_limits": {
+        "alpha_0.5000": {
+          "avg_S": 6857.55,
+          "pct_primes_Omega1": 100.0,
+          "pct_semiprimes_Omega2": 0.0,
+          "pct_Omega_ge_3": 0.0
+        },
+        "alpha_0.3333": {
+          "avg_S": 10383.86,
+          "pct_primes_Omega1": 66.21,
+          "pct_semiprimes_Omega2": 33.79,
+          "pct_Omega_ge_3": 0.0
+        },
+        "alpha_0.2500": {
+          "avg_S": 13604.66,
+          "pct_primes_Omega1": 50.55,
+          "pct_semiprimes_Omega2": 45.52,
+          "pct_Omega_ge_3": 3.93
+        },
+        "alpha_0.1667": {
+          "avg_S": 19014.66,
+          "pct_primes_Omega1": 36.17,
+          "pct_semiprimes_Omega2": 47.58,
+          "pct_Omega_ge_3": 16.25
+        }
+      }
+    }
+  ],
+  "chen_verified_up_to": 100000,
+  "lemoine_verified_range": [
+    7,
+    499999
+  ],
+  "lemoine_odd_count_verified": 249997,
+  "lemoine_max_min_q": [
+    496723,
+    463
+  ]
+}

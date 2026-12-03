@@ -1,0 +1,77 @@
+[2026-12-03 00:20:19] [Exp 13 Fq[t]] Starting Track 1: Function-Field F_q[t] Goldbach & Derivative Parity Probe...
+[2026-12-03 00:20:20] [Exp 13 Fq[t]] F_2[t] sieved up to deg 16 in 0.92s (8,800 monic irreducibles)
+[2026-12-03 00:20:21] [Exp 13 Fq[t]] F_2[t] sieved up to deg 17 in 1.92s (16,510 monic irreducibles)
+[2026-12-03 00:20:21] [Exp 13 Fq[t]] F_5[t] sieved up to deg 7 in 2.05s (14,569 monic irreducibles)
+[2026-12-03 00:20:22] [Exp 13 Fq[t]] F_7[t] sieved up to deg 6 in 2.88s (23,632 monic irreducibles)
+[2026-12-03 00:20:25] [Exp 13 Fq[t]] F_3[t] sieved up to deg 11 in 6.25s (25,486 monic irreducibles)
+[2026-12-03 00:20:45] [Exp 13 Fq[t]] Saved /home/ml5379/goldbach_experiments/exp13_results.json in 26.12s
+[2026-12-03 00:20:45] [Exp 13 Fq[t]]   F_2[t] deg=15: checked=4096, failures=0, mean_G=581.19, min_G=444
+[2026-12-03 00:20:45] [Exp 13 Fq[t]]   F_2[t] deg=16: checked=4096, failures=0, mean_G=1016.12, min_G=776
+[2026-12-03 00:20:45] [Exp 13 Fq[t]]   F_3[t] deg=10: checked=3108, failures=0, mean_G=586.98, min_G=192
+[2026-12-03 00:20:45] [Exp 13 Fq[t]]   F_5[t] deg=6: checked=3125, failures=0, mean_G=532.54, min_G=358
+[2026-12-03 00:20:45] [Exp 13 Fq[t]]   F_7[t] deg=5: checked=3362, failures=0, mean_G=671.79, min_G=505
+[2026-12-03 00:20:50] [Exp 14 Zeta] Part Z1: Computing first ~2,000 nontrivial Riemann zeta zeros via 12-core Riemann-Siegel...
+[2026-12-03 00:20:50] [Exp 14 Zeta] Found 1985 zeta zeros up to t=2500.0 in 0.06s (first 3: [14.137196, 21.024377, 25.018401])
+[2026-12-03 00:20:50] [Exp 14 Zeta] Part Z2: Reconstructing spectral von Mangoldt weights up to 10,000 for K=[20, 100, 500, 1500] across 12 cores...
+[2026-12-03 00:21:37] [Exp 14 Zeta] Part Z1: Computing first ~2,000 nontrivial Riemann zeta zeros via 12-core Riemann-Siegel...
+[2026-12-03 00:21:37] [Exp 14 Zeta] Found 1985 zeta zeros up to t=2500.0 in 0.06s (first 3: [14.137196, 21.024377, 25.018401])
+[2026-12-03 00:21:37] [Exp 14 Zeta] Part Z2: Reconstructing spectral von Mangoldt weights up to 10,000 for K=[20, 100, 500, 1500] across 12 cores...
+[2026-12-03 00:21:38] [Exp 14 Zeta] Part Z2 spectral Lambda_K reconstruction finished in 1.04s
+[2026-12-03 00:21:38] [Exp 14 Zeta]   K=  20 zeros (gamma_max=77.1): comet Pearson r=0.70681, rel_RMSE=0.7487
+[2026-12-03 00:21:38] [Exp 14 Zeta]   K= 100 zeros (gamma_max=236.5): comet Pearson r=0.70681, rel_RMSE=0.7486
+[2026-12-03 00:21:38] [Exp 14 Zeta]   K= 500 zeros (gamma_max=811.2): comet Pearson r=0.71410, rel_RMSE=0.7477
+[2026-12-03 00:21:38] [Exp 14 Zeta]   K=1500 zeros (gamma_max=1980.9): comet Pearson r=0.77095, rel_RMSE=0.7372
+[2026-12-03 00:21:38] [Exp 14 Zeta] Saved /home/ml5379/goldbach_experiments/exp14_results.json in 1.5s
+[2026-12-03 00:22:12] [Exp 14 Zeta] Part Z1: Computing ~25,000 nontrivial Riemann zeta zeros via 12-core Riemann-Siegel...
+[2026-12-03 00:22:14] [Exp 14 Zeta] Found 22489 zeta zeros up to t=20000.0 in 1.05s (first 3: [14.137196, 21.024377, 25.018401])
+[2026-12-03 00:22:14] [Exp 14 Zeta] Part Z2: Reconstructing spectral von Mangoldt weights up to 2,000 for K=[100, 500, 2000, 6000, 14000, 22489] across 12 cores...
+[2026-12-03 00:22:17] [Exp 14 Zeta] Part Z2 spectral Lambda_K reconstruction finished in 3.35s
+[2026-12-03 00:22:17] [Exp 14 Zeta]   K= 100 zeros (gamma_max=236.5): comet Pearson r=0.79505, rel_RMSE=0.7608
+[2026-12-03 00:22:17] [Exp 14 Zeta]   K= 500 zeros (gamma_max=811.2): comet Pearson r=0.86684, rel_RMSE=0.7049
+[2026-12-03 00:22:17] [Exp 14 Zeta]   K=2000 zeros (gamma_max=2515.3): comet Pearson r=0.84866, rel_RMSE=0.4548
+[2026-12-03 00:22:17] [Exp 14 Zeta]   K=6000 zeros (gamma_max=6365.9): comet Pearson r=0.99784, rel_RMSE=0.1382
+[2026-12-03 00:22:17] [Exp 14 Zeta]   K=14000 zeros (gamma_max=13222.8): comet Pearson r=0.99870, rel_RMSE=0.0325
+[2026-12-03 00:22:17] [Exp 14 Zeta]   K=22489 zeros (gamma_max=19999.3): comet Pearson r=0.99936, rel_RMSE=0.0281
+[2026-12-03 00:22:17] [Exp 14 Zeta] Saved /home/ml5379/goldbach_experiments/exp14_results.json in 4.46s
+[2026-12-03 00:22:22] [Exp 15 Lattice+Sarnak] Building tables up to 2,000,000...
+[2026-12-03 00:22:23] [Exp 15 Lattice+Sarnak] Running Part L1: Prime-exponent lattice & abc-quality across 10 targets...
+[2026-12-03 00:22:24] [Exp 15 Lattice+Sarnak] Part L1 finished in 1.13s
+[2026-12-03 00:22:24] [Exp 15 Lattice+Sarnak]   2n=10,002: max_abc_q=0.42278 [29, 9973, 10002], Om(partner|p)=1.9487 vs Om(partner|Om2)=2.22955
+[2026-12-03 00:22:24] [Exp 15 Lattice+Sarnak]   2n=16,384: max_abc_q=0.84415 [3, 16381, 16384], Om(partner|p)=2.63981 vs Om(partner|Om2)=2.44216
+[2026-12-03 00:22:24] [Exp 15 Lattice+Sarnak]   2n=65,536: max_abc_q=0.75876 [17, 65519, 65536], Om(partner|p)=2.78566 vs Om(partner|Om2)=2.59937
+[2026-12-03 00:22:24] [Exp 15 Lattice+Sarnak]   2n=131,040: max_abc_q=0.52304 [17, 131023, 131040], Om(partner|p)=1.67181 vs Om(partner|Om2)=2.11267
+[2026-12-03 00:22:24] [Exp 15 Lattice+Sarnak]   2n=262,144: max_abc_q=0.8442 [5, 262139, 262144], Om(partner|p)=2.91326 vs Om(partner|Om2)=2.725
+[2026-12-03 00:22:24] [Exp 15 Lattice+Sarnak]   2n=500,010: max_abc_q=0.44215 [31, 499979, 500010], Om(partner|p)=1.84077 vs Om(partner|Om2)=2.31781
+[2026-12-03 00:22:24] [Exp 15 Lattice+Sarnak]   2n=1,000,002: max_abc_q=0.45185 [19, 999983, 1000002], Om(partner|p)=2.32932 vs Om(partner|Om2)=2.54282
+[2026-12-03 00:22:24] [Exp 15 Lattice+Sarnak]   2n=1,048,576: max_abc_q=0.88555 [3, 1048573, 1048576], Om(partner|p)=3.02015 vs Om(partner|Om2)=2.84519
+[2026-12-03 00:22:24] [Exp 15 Lattice+Sarnak]   2n=1,999,830: max_abc_q=0.46184 [11, 1999819, 1999830], Om(partner|p)=1.91679 vs Om(partner|Om2)=2.3731
+[2026-12-03 00:22:24] [Exp 15 Lattice+Sarnak]   2n=2,000,000: max_abc_q=0.7735 [7, 1999993, 2000000], Om(partner|p)=2.79386 vs Om(partner|Om2)=2.73878
+[2026-12-03 00:22:24] [Exp 15 Lattice+Sarnak] Running Part L2: Sarnak & quadratic-phase orthogonality across 6 targets...
+[2026-12-03 00:22:25] [Exp 15 Lattice+Sarnak] Part L2 finished in 1.09s
+[2026-12-03 00:22:25] [Exp 15 Lattice+Sarnak]   2n=10,002: TM_lam=0.020342, RS_lam=-0.004068, quad(sqrt2)=0.025736, chowla_unw=0.014899 vs logw=0.061622
+[2026-12-03 00:22:25] [Exp 15 Lattice+Sarnak]   2n=50,010: TM_lam=-0.012663, RS_lam=0.000974, quad(sqrt2)=0.015041, chowla_unw=-0.0003 vs logw=0.067816
+[2026-12-03 00:22:25] [Exp 15 Lattice+Sarnak]   2n=200,002: TM_lam=0.005004, RS_lam=0.016904, quad(sqrt2)=0.005964, chowla_unw=0.000645 vs logw=-0.125192
+[2026-12-03 00:22:25] [Exp 15 Lattice+Sarnak]   2n=500,010: TM_lam=-0.005826, RS_lam=0.003563, quad(sqrt2)=0.003413, chowla_unw=0.001402 vs logw=-0.195275
+[2026-12-03 00:22:25] [Exp 15 Lattice+Sarnak]   2n=1,000,002: TM_lam=0.002624, RS_lam=0.006675, quad(sqrt2)=0.001142, chowla_unw=-0.001131 vs logw=0.102006
+[2026-12-03 00:22:25] [Exp 15 Lattice+Sarnak]   2n=1,999,830: TM_lam=-0.003122, RS_lam=0.001632, quad(sqrt2)=0.004832, chowla_unw=-0.002206 vs logw=-0.052134
+[2026-12-03 00:22:25] [Exp 15 Lattice+Sarnak] Saved /home/ml5379/goldbach_experiments/exp15_results.json in 2.22s
+[2026-12-03 00:22:40] [Exp 16 Graph] Starting Track 4: Cayley Expander Graph Spectra across M = 2^12 .. 2^18...
+[2026-12-03 00:22:46] [Exp 16 Graph] Saved /home/ml5379/goldbach_experiments/exp16_results.json in 6.15s
+[2026-12-03 00:22:46] [Exp 16 Graph]   M=4,096 (d=616): lam2/d primes=0.41987, om2=0.13342, rand_odd=0.12894; min_2step primes=100
+[2026-12-03 00:22:46] [Exp 16 Graph]   M=16,384 (d=2,054): lam2/d primes=0.42577, om2=0.13124, rand_odd=0.06923; min_2step primes=304
+[2026-12-03 00:22:46] [Exp 16 Graph]   M=65,536 (d=7,022): lam2/d primes=0.42105, om2=0.1403, rand_odd=0.04688; min_2step primes=904
+[2026-12-03 00:22:46] [Exp 16 Graph]   M=131,072 (d=13,082): lam2/d primes=0.41907, om2=0.16508, rand_odd=0.03458; min_2step primes=1644
+[2026-12-03 00:22:46] [Exp 16 Graph]   M=262,144 (d=24,500): lam2/d primes=0.42006, om2=0.16815, rand_odd=0.02832; min_2step primes=2879
+[2026-12-03 00:22:56] [Exp 17 Variants] Sieving primes up to 30,000,000...
+[2026-12-03 00:22:57] [Exp 17 Variants] Sieve ready in 0.45s (1,857,859 primes, 928,779 == 1 mod 4)
+[2026-12-03 00:22:57] [Exp 17 Variants] Part V1: Verifying Lemoine's conjecture (odd N = p + 2q) on [7, 19,999,999] across 12 cores...
+[2026-12-03 00:22:59] [Exp 17 Variants] Part V1 Lemoine done in 1.86s: checked=14,999,997, fails=0, max q_min=967 at 18,338,311
+[2026-12-03 00:22:59] [Exp 17 Variants] Part V2: Verifying p == 1 (mod 4) Goldbach on [10, 19,999,998] across 12 cores...
+[2026-12-03 00:22:59] [Exp 17 Variants] Part V2 (1 mod 4) done in 0.69s: checked=7,499,998, fails=3, last_fail=62, max p_min=1973
+[2026-12-03 00:22:59] [Exp 17 Variants] Part V3: Testing Twin-prime & Sophie Germain sumsets up to 10,000,000...
+[2026-12-03 00:23:23] [Exp 17 Variants] Part V3 done: twin_members=117,959 -> fails=34, last_fail=4208; SG=56,031 -> fails=3277313, last_fail=9999998
+[2026-12-03 00:23:23] [Exp 17 Variants] Saved /home/ml5379/goldbach_experiments/exp17_results.json in 27.07s
+[2026-12-03 00:23:57] [Exp 18 Synthesis] Running Experiment 18: Cross-World Synthesis & Sophie Germain Mod-6 Check...
+[2026-12-03 00:25:09] [Exp 18 Synthesis] Sophie Germain on 2n == 4 (mod 6) up to 10M: checked=1,666,666, fails=11, last_fail=7018
+[2026-12-03 00:25:09] [Exp 18 Synthesis] Saved /home/ml5379/goldbach_experiments/exp18_results.json in 72.27s
+[2026-12-03 00:25:35] All 15 unit tests passed; Phase 4 complete.

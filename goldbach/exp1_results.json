@@ -1,0 +1,216 @@
+{
+  "max_even_tested": 2000000,
+  "all_verified_goldbach": true,
+  "c2_constant": 0.6601617963961932,
+  "elapsed_seconds": 13.91,
+  "interval_stats": [
+    {
+      "range": [
+        1000,
+        10000
+      ],
+      "count": 4501,
+      "mean_ratio_li2": 0.889794,
+      "std_ratio_li2": 0.05452,
+      "min_ratio_li2": 0.638355,
+      "max_ratio_li2": 1.071919,
+      "mean_ratio_asym": 1.283594,
+      "min_G": [
+        1112,
+        16
+      ],
+      "max_G": [
+        9240,
+        329
+      ]
+    },
+    {
+      "range": [
+        10000,
+        100000
+      ],
+      "count": 45001,
+      "mean_ratio_li2": 0.954167,
+      "std_ratio_li2": 0.025087,
+      "min_ratio_li2": 0.801184,
+      "max_ratio_li2": 1.062709,
+      "mean_ratio_asym": 1.226204,
+      "min_G": [
+        10006,
+        92
+      ],
+      "max_G": [
+        99330,
+        2168
+      ]
+    },
+    {
+      "range": [
+        100000,
+        500000
+      ],
+      "count": 200001,
+      "mean_ratio_li2": 0.974923,
+      "std_ratio_li2": 0.012196,
+      "min_ratio_li2": 0.895896,
+      "max_ratio_li2": 1.03363,
+      "mean_ratio_asym": 1.191943,
+      "min_G": [
+        100094,
+        570
+      ],
+      "max_G": [
+        480480,
+        8499
+      ]
+    },
+    {
+      "range": [
+        500000,
+        1000000
+      ],
+      "count": 250001,
+      "mean_ratio_li2": 0.981384,
+      "std_ratio_li2": 0.00792,
+      "min_ratio_li2": 0.937008,
+      "max_ratio_li2": 1.020546,
+      "mean_ratio_asym": 1.176325,
+      "min_G": [
+        506642,
+        2201
+      ],
+      "max_G": [
+        990990,
+        15594
+      ]
+    },
+    {
+      "range": [
+        1000000,
+        2000000
+      ],
+      "count": 500001,
+      "mean_ratio_li2": 0.984329,
+      "std_ratio_li2": 0.006015,
+      "min_ratio_li2": 0.950431,
+      "max_ratio_li2": 1.014861,
+      "mean_ratio_asym": 1.166498,
+      "min_G": [
+        1002002,
+        3963
+      ],
+      "max_G": [
+        1981980,
+        27988
+      ]
+    }
+  ],
+  "comet_bands_1M_to_2M": [
+    {
+      "gcd_n_105": 1,
+      "count": 228571,
+      "mean_G_over_base_Li2": 1.01929,
+      "mean_singular_factor": 1.03549,
+      "prime357_factor": 1.0,
+      "min_G": 3963,
+      "max_G": 9810
+    },
+    {
+      "gcd_n_105": 3,
+      "count": 114286,
+      "mean_G_over_base_Li2": 2.03848,
+      "mean_singular_factor": 2.07099,
+      "prime357_factor": 2.0,
+      "min_G": 8009,
+      "max_G": 19074
+    },
+    {
+      "gcd_n_105": 5,
+      "count": 57144,
+      "mean_G_over_base_Li2": 1.35901,
+      "mean_singular_factor": 1.38066,
+      "prime357_factor": 1.33333,
+      "min_G": 5318,
+      "max_G": 12848
+    },
+    {
+      "gcd_n_105": 7,
+      "count": 38095,
+      "mean_G_over_base_Li2": 1.22309,
+      "mean_singular_factor": 1.24259,
+      "prime357_factor": 1.2,
+      "min_G": 4786,
+      "max_G": 11613
+    },
+    {
+      "gcd_n_105": 15,
+      "count": 28571,
+      "mean_G_over_base_Li2": 2.71792,
+      "mean_singular_factor": 2.76131,
+      "prime357_factor": 2.66667,
+      "min_G": 10669,
+      "max_G": 24877
+    },
+    {
+      "gcd_n_105": 21,
+      "count": 19048,
+      "mean_G_over_base_Li2": 2.44618,
+      "mean_singular_factor": 2.4852,
+      "prime357_factor": 2.4,
+      "min_G": 9634,
+      "max_G": 23467
+    },
+    {
+      "gcd_n_105": 35,
+      "count": 9524,
+      "mean_G_over_base_Li2": 1.6308,
+      "mean_singular_factor": 1.65679,
+      "prime357_factor": 1.6,
+      "min_G": 6438,
+      "max_G": 14608
+    },
+    {
+      "gcd_n_105": 105,
+      "count": 4762,
+      "mean_G_over_base_Li2": 3.26139,
+      "mean_singular_factor": 3.31353,
+      "prime357_factor": 3.2,
+      "min_G": 12906,
+      "max_G": 27988
+    }
+  ],
+  "lower_envelope": [
+    {
+      "X": 100,
+      "min_G_for_2n_ge_X_up_to_2M": 3
+    },
+    {
+      "X": 1000,
+      "min_G_for_2n_ge_X_up_to_2M": 16
+    },
+    {
+      "X": 10000,
+      "min_G_for_2n_ge_X_up_to_2M": 92
+    },
+    {
+      "X": 50000,
+      "min_G_for_2n_ge_X_up_to_2M": 328
+    },
+    {
+      "X": 100000,
+      "min_G_for_2n_ge_X_up_to_2M": 570
+    },
+    {
+      "X": 500000,
+      "min_G_for_2n_ge_X_up_to_2M": 2201
+    },
+    {
+      "X": 1000000,
+      "min_G_for_2n_ge_X_up_to_2M": 3963
+    },
+    {
+      "X": 1500000,
+      "min_G_for_2n_ge_X_up_to_2M": 5582
+    }
+  ]
+}

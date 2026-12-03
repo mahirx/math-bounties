@@ -1,0 +1,196 @@
+[2026-12-02 23:46:30] Initialized 3-hour push log
+[2026-12-02 23:47:04] [Exp 8] Starting 20M-scale build & bitmask packing...
+[2026-12-02 23:47:13] [Exp 8] Tables & 20M-bit masks ready in 8.42s (primes=1,270,607)
+[2026-12-02 23:47:13] [Exp 8] Running Part A1: 40,008 even integers across 12 forked cores (313 batches)...
+[2026-12-02 23:48:04] [Exp 8]   Window [50,000, 60,000]: rms_C_lam*sqrtN=1.3376, mean_p_lam=-0.0105645 (x sqrtN=-2.362)
+[2026-12-02 23:48:04] [Exp 8]   Window [200,000, 210,000]: rms_C_lam*sqrtN=1.3948, mean_p_lam=-0.0053081 (x sqrtN=-2.374)
+[2026-12-02 23:48:04] [Exp 8]   Window [500,000, 510,000]: rms_C_lam*sqrtN=1.4243, mean_p_lam=-0.003614 (x sqrtN=-2.556)
+[2026-12-02 23:48:04] [Exp 8]   Window [1,000,000, 1,010,000]: rms_C_lam*sqrtN=1.4109, mean_p_lam=-0.0017777 (x sqrtN=-1.778)
+[2026-12-02 23:48:04] [Exp 8]   Window [2,000,000, 2,010,000]: rms_C_lam*sqrtN=1.3928, mean_p_lam=-0.0018576 (x sqrtN=-2.627)
+[2026-12-02 23:48:04] [Exp 8]   Window [5,000,000, 5,010,000]: rms_C_lam*sqrtN=1.4113, mean_p_lam=-0.0012409 (x sqrtN=-2.775)
+[2026-12-02 23:48:04] [Exp 8]   Window [10,000,000, 10,010,000]: rms_C_lam*sqrtN=1.4204, mean_p_lam=-0.0005813 (x sqrtN=-1.838)
+[2026-12-02 23:48:04] [Exp 8]   Window [19,990,000, 20,000,000]: rms_C_lam*sqrtN=1.4055, mean_p_lam=-0.0005212 (x sqrtN=-2.33)
+[2026-12-02 23:48:04] [Exp 8] Part A1 finished in 50.89s
+[2026-12-02 23:48:04] [Exp 8] Running Part A2: W=510510 & 16-bin spatial-stratified MI on 10 targets...
+[2026-12-02 23:48:08] [Exp 8] Part A2 finished in 3.81s
+[2026-12-02 23:48:08] [Exp 8]   2n=200,002 (gcd210=2): I(U510510)=4.28e-04 vs CE_min=0.9613 (2244.9x), strat16_U30030=5.94e-04
+[2026-12-02 23:48:08] [Exp 8]   2n=200,130 (gcd210=210): I(U510510)=6.13e-04 vs CE_min=0.9604 (1566.0x), strat16_U30030=6.15e-04
+[2026-12-02 23:48:08] [Exp 8]   2n=1,000,002 (gcd210=6): I(U510510)=3.54e-05 vs CE_min=0.5502 (15555.2x), strat16_U30030=9.61e-05
+[2026-12-02 23:48:08] [Exp 8]   2n=1,000,230 (gcd210=210): I(U510510)=1.52e-04 vs CE_min=0.5474 (3612.1x), strat16_U30030=1.40e-04
+[2026-12-02 23:48:08] [Exp 8]   2n=5,000,002 (gcd210=14): I(U510510)=3.49e-04 vs CE_min=0.3789 (1086.8x), strat16_U30030=3.34e-04
+[2026-12-02 23:48:08] [Exp 8]   2n=5,000,100 (gcd210=210): I(U510510)=7.14e-05 vs CE_min=0.3783 (5301.6x), strat16_U30030=6.61e-05
+[2026-12-02 23:48:08] [Exp 8]   2n=10,000,002 (gcd210=6): I(U510510)=1.52e-05 vs CE_min=0.3301 (21769.5x), strat16_U30030=1.78e-05
+[2026-12-02 23:48:08] [Exp 8]   2n=10,000,230 (gcd210=30): I(U510510)=9.14e-05 vs CE_min=0.3299 (3610.9x), strat16_U30030=8.96e-05
+[2026-12-02 23:48:08] [Exp 8]   2n=19,999,998 (gcd210=6): I(U510510)=3.09e-05 vs CE_min=0.2911 (9424.3x), strat16_U30030=3.10e-05
+[2026-12-02 23:48:08] [Exp 8]   2n=19,999,830 (gcd210=30): I(U510510)=4.72e-05 vs CE_min=0.2912 (6167.1x), strat16_U30030=4.60e-05
+[2026-12-02 23:48:08] [Exp 8] Running Part A3: High-resolution FFTs up to M=2^21 (2,097,152) on 4 targets...
+[2026-12-02 23:48:23] [Exp 8] Part A3 finished in 15.10s
+[2026-12-02 23:48:23] [Exp 8]   2n=524,282 (M=1,048,576): G=5,190, actual_align=-0.006864, req_zero=0.198907, H_phase_pw=0.999814
+[2026-12-02 23:48:23] [Exp 8]   2n=524,160 (M=1,048,576): G=16,416, actual_align=0.069943, req_zero=0.537668, H_phase_pw=0.994782
+[2026-12-02 23:48:23] [Exp 8]   2n=1,048,570 (M=2,097,152): G=12,096, actual_align=0.00111, req_zero=0.230165, H_phase_pw=0.999648
+[2026-12-02 23:48:23] [Exp 8]   2n=1,048,530 (M=2,097,152): G=27,160, actual_align=0.033625, req_zero=0.485686, H_phase_pw=0.998383
+[2026-12-02 23:48:23] [Exp 8] Saved /home/ml5379/goldbach_experiments/exp8_results.json (total 78.23s)
+[2026-12-02 23:49:00] [Exp 9] Launching 36 parallel SA Pareto runs across 12 CPU cores...
+[2026-12-02 23:49:04] [Exp 9]   Done T=16382 d=840 beta=2.0 gamma=0.0: G=0, MI=0.5016, lam=0.0021 (orig 0.0021), H_ph=0.9813, om3=545
+[2026-12-02 23:49:04] [Exp 9]   Done T=16382 d=420 beta=2.0 gamma=0.0: G=0, MI=0.5216, lam=0.0021 (orig 0.0021), H_ph=0.9797, om3=557
+[2026-12-02 23:49:04] [Exp 9]   Done T=16382 d=420 beta=0.5 gamma=0.0: G=0, MI=0.5251, lam=0.0021 (orig 0.0021), H_ph=0.9815, om3=568
+[2026-12-02 23:49:04] [Exp 9]   Done T=16382 d=840 beta=8.0 gamma=0.0: G=0, MI=0.5148, lam=0.0021 (orig 0.0021), H_ph=0.9812, om3=563
+[2026-12-02 23:49:04] [Exp 9]   Done T=16380 d=420 beta=0.5 gamma=0.0: G=0, MI=0.5450, lam=-0.1538 (orig -0.1538), H_ph=0.8257, om3=232
+[2026-12-02 23:49:04] [Exp 9]   Done T=16380 d=420 beta=0.0 gamma=0.0: G=0, MI=0.5599, lam=-0.0959 (orig -0.1538), H_ph=0.8255, om3=203
+[2026-12-02 23:49:04] [Exp 9]   Done T=16380 d=420 beta=2.0 gamma=0.0: G=0, MI=0.5518, lam=-0.1538 (orig -0.1538), H_ph=0.8272, om3=227
+[2026-12-02 23:49:04] [Exp 9]   Done T=16382 d=420 beta=8.0 gamma=0.0: G=0, MI=0.5048, lam=0.0021 (orig 0.0021), H_ph=0.9798, om3=560
+[2026-12-02 23:49:04] [Exp 9]   Done T=16382 d=420 beta=0.0 gamma=0.0: G=0, MI=0.5115, lam=0.0232 (orig 0.0021), H_ph=0.9805, om3=550
+[2026-12-02 23:49:05] [Exp 9]   Done T=16382 d=840 beta=12.0 gamma=1.0: G=0, MI=0.5391, lam=0.0021 (orig 0.0021), H_ph=0.9798, om3=571
+[2026-12-02 23:49:05] [Exp 9]   Done T=16382 d=840 beta=4.0 gamma=1.0: G=0, MI=0.5082, lam=0.0021 (orig 0.0021), H_ph=0.9809, om3=558
+[2026-12-02 23:49:05] [Exp 9]   Done T=16382 d=420 beta=2.0 gamma=0.5: G=0, MI=0.5115, lam=0.0021 (orig 0.0021), H_ph=0.9810, om3=549
+[2026-12-02 23:49:07] [Exp 9]   Done T=16380 d=420 beta=8.0 gamma=0.0: G=0, MI=0.5405, lam=-0.1538 (orig -0.1538), H_ph=0.8259, om3=224
+[2026-12-02 23:49:07] [Exp 9]   Done T=16380 d=840 beta=2.0 gamma=0.0: G=0, MI=0.5427, lam=-0.1538 (orig -0.1538), H_ph=0.8261, om3=218
+[2026-12-02 23:49:08] [Exp 9]   Done T=16380 d=840 beta=8.0 gamma=0.0: G=0, MI=0.5495, lam=-0.1538 (orig -0.1538), H_ph=0.8262, om3=224
+[2026-12-02 23:49:09] [Exp 9]   Done T=16380 d=840 beta=4.0 gamma=1.0: G=0, MI=0.5564, lam=-0.1538 (orig -0.1538), H_ph=0.8226, om3=228
+[2026-12-02 23:49:10] [Exp 9]   Done T=16380 d=840 beta=12.0 gamma=1.0: G=0, MI=0.5506, lam=-0.1538 (orig -0.1538), H_ph=0.8234, om3=231
+[2026-12-02 23:49:11] [Exp 9]   Done T=16380 d=420 beta=2.0 gamma=0.5: G=2, MI=0.5370, lam=-0.1538 (orig -0.1538), H_ph=0.8246, om3=218
+[2026-12-02 23:49:11] [Exp 9]   Done T=65534 d=420 beta=0.5 gamma=0.0: G=0, MI=0.3457, lam=0.0054 (orig 0.0054), H_ph=0.9866, om3=1964
+[2026-12-02 23:49:12] [Exp 9]   Done T=65534 d=420 beta=0.0 gamma=0.0: G=0, MI=0.3443, lam=0.0026 (orig 0.0054), H_ph=0.9869, om3=1927
+[2026-12-02 23:49:12] [Exp 9]   Done T=65534 d=420 beta=2.0 gamma=0.0: G=0, MI=0.3490, lam=0.0054 (orig 0.0054), H_ph=0.9867, om3=1905
+[2026-12-02 23:49:12] [Exp 9]   Done T=65534 d=420 beta=8.0 gamma=0.0: G=0, MI=0.3462, lam=0.0054 (orig 0.0054), H_ph=0.9867, om3=1932
+[2026-12-02 23:49:13] [Exp 9]   Done T=65534 d=840 beta=2.0 gamma=0.0: G=0, MI=0.3523, lam=0.0054 (orig 0.0054), H_ph=0.9867, om3=1926
+[2026-12-02 23:49:13] [Exp 9]   Done T=65534 d=840 beta=8.0 gamma=0.0: G=0, MI=0.3542, lam=0.0054 (orig 0.0054), H_ph=0.9868, om3=1895
+[2026-12-02 23:49:17] [Exp 9]   Done T=65520 d=420 beta=0.0 gamma=0.0: G=0, MI=0.3486, lam=-0.0179 (orig -0.0421), H_ph=0.8976, om3=907
+[2026-12-02 23:49:18] [Exp 9]   Done T=65534 d=420 beta=2.0 gamma=0.5: G=0, MI=0.3476, lam=0.0054 (orig 0.0054), H_ph=0.9864, om3=1969
+[2026-12-02 23:49:18] [Exp 9]   Done T=65534 d=840 beta=4.0 gamma=1.0: G=0, MI=0.3462, lam=0.0054 (orig 0.0054), H_ph=0.9867, om3=1936
+[2026-12-02 23:49:19] [Exp 9]   Done T=65520 d=420 beta=0.5 gamma=0.0: G=0, MI=0.3446, lam=-0.0421 (orig -0.0421), H_ph=0.8966, om3=965
+[2026-12-02 23:49:20] [Exp 9]   Done T=65534 d=840 beta=12.0 gamma=1.0: G=0, MI=0.3519, lam=0.0054 (orig 0.0054), H_ph=0.9870, om3=1924
+[2026-12-02 23:49:20] [Exp 9]   Done T=65520 d=420 beta=2.0 gamma=0.0: G=0, MI=0.3470, lam=-0.0421 (orig -0.0421), H_ph=0.8981, om3=965
+[2026-12-02 23:49:21] [Exp 9]   Done T=65520 d=420 beta=8.0 gamma=0.0: G=0, MI=0.3472, lam=-0.0421 (orig -0.0421), H_ph=0.8985, om3=961
+[2026-12-02 23:49:21] [Exp 9]   Done T=65520 d=840 beta=2.0 gamma=0.0: G=0, MI=0.3467, lam=-0.0421 (orig -0.0421), H_ph=0.8976, om3=963
+[2026-12-02 23:49:21] [Exp 9]   Done T=65520 d=840 beta=8.0 gamma=0.0: G=0, MI=0.3440, lam=-0.0421 (orig -0.0421), H_ph=0.8976, om3=976
+[2026-12-02 23:49:22] [Exp 9]   Done T=65520 d=420 beta=2.0 gamma=0.5: G=0, MI=0.3412, lam=-0.0421 (orig -0.0421), H_ph=0.8977, om3=1002
+[2026-12-02 23:49:23] [Exp 9]   Done T=65520 d=840 beta=12.0 gamma=1.0: G=0, MI=0.3461, lam=-0.0421 (orig -0.0421), H_ph=0.8973, om3=962
+[2026-12-02 23:49:23] [Exp 9]   Done T=65520 d=840 beta=4.0 gamma=1.0: G=0, MI=0.3454, lam=-0.0421 (orig -0.0421), H_ph=0.8975, om3=946
+[2026-12-02 23:49:23] [Exp 9] Saved /home/ml5379/goldbach_experiments/exp9_results.json in 23.25s
+[2026-12-02 23:49:30] [Exp 10] Part C1: Computing exact Maynard-Tao variational bounds M_k across k=1..12...
+[2026-12-02 23:54:54] [Exp 10] Part C1: Computing exact Maynard-Tao variational bounds M_k across k=1..12...
+[2026-12-02 23:54:54] [Exp 10]   k=1 deg=6 (dim=7): M_k=1.0, 0.5*M_k=0.5
+[2026-12-02 23:54:54] [Exp 10]   k=2 deg=6 (dim=16): M_k=1.385933, 0.5*M_k=0.692967
+[2026-12-02 23:54:54] [Exp 10]   k=3 deg=5 (dim=16): M_k=1.646427, 0.5*M_k=0.823214
+[2026-12-02 23:54:54] [Exp 10]   k=4 deg=5 (dim=18): M_k=1.84531, 0.5*M_k=0.922655
+[2026-12-02 23:54:54] [Exp 10]   k=5 deg=4 (dim=12): M_k=2.005879, 0.5*M_k=1.00294
+[2026-12-02 23:54:54] [Exp 10]   k=6 deg=4 (dim=12): M_k=2.140919, 0.5*M_k=1.07046
+[2026-12-02 23:54:54] [Exp 10]   k=8 deg=3 (dim=7): M_k=2.345556, 0.5*M_k=1.172778
+[2026-12-02 23:54:54] [Exp 10]   k=10 deg=3 (dim=7): M_k=2.505632, 0.5*M_k=1.252816
+[2026-12-02 23:54:54] [Exp 10]   k=12 deg=3 (dim=7): M_k=2.631776, 0.5*M_k=1.315888
+[2026-12-02 23:54:54] [Exp 10]   k=15 deg=2 (dim=4): M_k=2.685621, 0.5*M_k=1.34281
+[2026-12-02 23:54:54] [Exp 10]   k=20 deg=2 (dim=4): M_k=1.576565, 0.5*M_k=0.788282
+[2026-12-02 23:54:54] [Exp 10] Part C2: Evaluating Selberg polynomial weights empirically on 2n-p up to 500,000...
+[2026-12-02 23:54:59] [Exp 10]   win=[200000, 201000] theta=0.3333 poly=[1.0]: Om1=0.25842, Om2=0.42003, boost_Om1/Om2=1.2234
+[2026-12-02 23:54:59] [Exp 10]   win=[200000, 201000] theta=0.5 poly=[1.0]: Om1=0.35082, Om2=0.45883, boost_Om1/Om2=1.5204
+[2026-12-02 23:54:59] [Exp 10]   win=[200000, 201000] theta=0.5 poly=[1.0, 0.8]: Om1=0.3142, Om2=0.44754, boost_Om1/Om2=1.3961
+[2026-12-02 23:54:59] [Exp 10]   win=[200000, 201000] theta=0.5 poly=[1.0, -0.5, 0.3]: Om1=0.35764, Om2=0.45945, boost_Om1/Om2=1.5479
+[2026-12-02 23:54:59] [Exp 10]   win=[200000, 201000] theta=0.6667 poly=[1.0]: Om1=0.44016, Om2=0.45357, boost_Om1/Om2=1.9297
+[2026-12-02 23:54:59] [Exp 10]   win=[200000, 201000] theta=1.0 poly=[1.0]: Om1=0.6189, Om2=0.33687, boost_Om1/Om2=3.6534
+[2026-12-02 23:54:59] [Exp 10]   win=[499500, 500000] theta=0.5 poly=[1.0]: Om1=0.34402, Om2=0.46202, boost_Om1/Om2=1.5489
+[2026-12-02 23:54:59] [Exp 10]   win=[499500, 500000] theta=0.5 poly=[1.0, 0.8]: Om1=0.30751, Om2=0.45023, boost_Om1/Om2=1.4208
+[2026-12-02 23:54:59] [Exp 10]   win=[499500, 500000] theta=1.0 poly=[1.0]: Om1=0.61017, Om2=0.34362, boost_Om1/Om2=3.6938
+[2026-12-02 23:54:59] [Exp 10]   win=[499500, 500000] theta=1.0 poly=[1.0, 0.8]: Om1=0.54943, Om2=0.41085, boost_Om1/Om2=2.7819
+[2026-12-02 23:54:59] [Exp 10] Part C3: Measuring Chen's bilinear semiprime core q1 in (N^(1/3), N^(1/2)]...
+[2026-12-02 23:55:03] [Exp 10]   win=[50000, 51000]: core_frac=0.26865, core_Om2/G1=0.492
+[2026-12-02 23:55:03] [Exp 10]   win=[200000, 201000]: core_frac=0.26511, core_Om2/G1=0.5272
+[2026-12-02 23:55:03] [Exp 10]   win=[499000, 500000]: core_frac=0.24509, core_Om2/G1=0.5104
+[2026-12-02 23:55:03] [Exp 10] Saved /home/ml5379/goldbach_experiments/exp10_results.json in 9.79s
+[2026-12-02 23:55:27] [Exp 10] Part C1: Computing exact Maynard-Tao variational bounds M_k across k=1..12...
+[2026-12-02 23:55:31] [Exp 10]   k=1 deg=6 (dim=7): M_k=1.0, 0.5*M_k=0.5
+[2026-12-02 23:55:31] [Exp 10]   k=2 deg=6 (dim=16): M_k=1.385933, 0.5*M_k=0.692967
+[2026-12-02 23:55:31] [Exp 10]   k=3 deg=5 (dim=16): M_k=1.646427, 0.5*M_k=0.823214
+[2026-12-02 23:55:31] [Exp 10]   k=4 deg=5 (dim=18): M_k=1.84531, 0.5*M_k=0.922655
+[2026-12-02 23:55:31] [Exp 10]   k=5 deg=4 (dim=12): M_k=2.005879, 0.5*M_k=1.00294
+[2026-12-02 23:55:31] [Exp 10]   k=6 deg=4 (dim=12): M_k=2.140919, 0.5*M_k=1.07046
+[2026-12-02 23:55:31] [Exp 10]   k=8 deg=3 (dim=7): M_k=2.345556, 0.5*M_k=1.172778
+[2026-12-02 23:55:31] [Exp 10]   k=10 deg=3 (dim=7): M_k=2.505632, 0.5*M_k=1.252816
+[2026-12-02 23:55:31] [Exp 10]   k=12 deg=3 (dim=7): M_k=2.631776, 0.5*M_k=1.315888
+[2026-12-02 23:55:31] [Exp 10]   k=15 deg=3 (dim=7): M_k=2.777506, 0.5*M_k=1.388753
+[2026-12-02 23:55:31] [Exp 10]   k=20 deg=3 (dim=7): M_k=2.947034, 0.5*M_k=1.473517
+[2026-12-02 23:55:31] [Exp 10]   k=25 deg=2 (dim=4): M_k=2.923913, 0.5*M_k=1.461956
+[2026-12-02 23:55:31] [Exp 10] Part C2: Evaluating Selberg polynomial weights empirically on 2n-p up to 500,000...
+[2026-12-02 23:55:35] [Exp 10]   win=[200000, 201000] theta=0.3333 poly=[1.0]: Om1=0.25842, Om2=0.42003, boost_Om1/Om2=1.2234
+[2026-12-02 23:55:35] [Exp 10]   win=[200000, 201000] theta=0.5 poly=[1.0]: Om1=0.35082, Om2=0.45883, boost_Om1/Om2=1.5204
+[2026-12-02 23:55:35] [Exp 10]   win=[200000, 201000] theta=0.5 poly=[1.0, 0.8]: Om1=0.3142, Om2=0.44754, boost_Om1/Om2=1.3961
+[2026-12-02 23:55:35] [Exp 10]   win=[200000, 201000] theta=0.5 poly=[1.0, -0.5, 0.3]: Om1=0.35764, Om2=0.45945, boost_Om1/Om2=1.5479
+[2026-12-02 23:55:35] [Exp 10]   win=[200000, 201000] theta=0.6667 poly=[1.0]: Om1=0.44016, Om2=0.45357, boost_Om1/Om2=1.9297
+[2026-12-02 23:55:35] [Exp 10]   win=[200000, 201000] theta=1.0 poly=[1.0]: Om1=0.6189, Om2=0.33687, boost_Om1/Om2=3.6534
+[2026-12-02 23:55:35] [Exp 10]   win=[499500, 500000] theta=0.5 poly=[1.0]: Om1=0.34402, Om2=0.46202, boost_Om1/Om2=1.5489
+[2026-12-02 23:55:35] [Exp 10]   win=[499500, 500000] theta=0.5 poly=[1.0, 0.8]: Om1=0.30751, Om2=0.45023, boost_Om1/Om2=1.4208
+[2026-12-02 23:55:35] [Exp 10]   win=[499500, 500000] theta=1.0 poly=[1.0]: Om1=0.61017, Om2=0.34362, boost_Om1/Om2=3.6938
+[2026-12-02 23:55:35] [Exp 10]   win=[499500, 500000] theta=1.0 poly=[1.0, 0.8]: Om1=0.54943, Om2=0.41085, boost_Om1/Om2=2.7819
+[2026-12-02 23:55:35] [Exp 10] Part C3: Measuring Chen's bilinear semiprime core q1 in (N^(1/3), N^(1/2)]...
+[2026-12-02 23:55:39] [Exp 10]   win=[50000, 51000]: core_frac=0.26865, core_Om2/G1=0.492
+[2026-12-02 23:55:39] [Exp 10]   win=[200000, 201000]: core_frac=0.26511, core_Om2/G1=0.5272
+[2026-12-02 23:55:39] [Exp 10]   win=[499000, 500000]: core_frac=0.24509, core_Om2/G1=0.5104
+[2026-12-02 23:55:39] [Exp 10] Saved /home/ml5379/goldbach_experiments/exp10_results.json in 11.48s
+[2026-12-02 23:56:11] [Exp 11] Building 50M-scale tables & bitmasks (Omega=1, Omega=2, Liouville)...
+[2026-12-02 23:56:28] [Exp 11] 50M tables & bitmasks packed in 17.28s
+[2026-12-02 23:56:28] [Exp 11] Running Part D1: 16,008 even integers (50M-bit ops) across 12 forked cores...
+[2026-12-02 23:56:28] [Exp 11]   Part D1 progress: 50/251 batches complete
+[2026-12-02 23:56:29] [Exp 11]   Part D1 progress: 100/251 batches complete
+[2026-12-02 23:56:33] [Exp 11]   Part D1 progress: 150/251 batches complete
+[2026-12-02 23:56:45] [Exp 11]   Part D1 progress: 200/251 batches complete
+[2026-12-02 23:57:06] [Exp 11]   Part D1 progress: 250/251 batches complete
+[2026-12-02 23:57:06] [Exp 11]   Part D1 progress: 251/251 batches complete
+[2026-12-02 23:57:06] [Exp 11]   [100,000, 104,000]: C_lam*sqrtN=1.3746, Om1_lam*sqrtN=-2.185, Om2_lam*sqrtN=-1.724
+[2026-12-02 23:57:06] [Exp 11]   [500,000, 504,000]: C_lam*sqrtN=1.4218, Om1_lam*sqrtN=-2.43, Om2_lam*sqrtN=-1.707
+[2026-12-02 23:57:06] [Exp 11]   [2,000,000, 2,004,000]: C_lam*sqrtN=1.4082, Om1_lam*sqrtN=-2.544, Om2_lam*sqrtN=-1.907
+[2026-12-02 23:57:06] [Exp 11]   [5,000,000, 5,004,000]: C_lam*sqrtN=1.3993, Om1_lam*sqrtN=-2.788, Om2_lam*sqrtN=-2.234
+[2026-12-02 23:57:06] [Exp 11]   [10,000,000, 10,004,000]: C_lam*sqrtN=1.4107, Om1_lam*sqrtN=-1.887, Om2_lam*sqrtN=-1.213
+[2026-12-02 23:57:06] [Exp 11]   [20,000,000, 20,004,000]: C_lam*sqrtN=1.397, Om1_lam*sqrtN=-2.265, Om2_lam*sqrtN=-1.932
+[2026-12-02 23:57:06] [Exp 11]   [35,000,000, 35,004,000]: C_lam*sqrtN=1.3986, Om1_lam*sqrtN=-1.788, Om2_lam*sqrtN=-1.518
+[2026-12-02 23:57:06] [Exp 11]   [49,996,000, 50,000,000]: C_lam*sqrtN=1.4035, Om1_lam*sqrtN=-2.628, Om2_lam*sqrtN=-1.998
+[2026-12-02 23:57:06] [Exp 11] Part D1 finished in 38.14s
+[2026-12-02 23:57:06] [Exp 11] Running Part D2: 2x M=2^22 (4,194,304) + 24x M=2^17 FFTs & MaxEnt von Mises bounds...
+[2026-12-02 23:57:41] [Exp 11] Part D2 finished in 34.76s
+[2026-12-02 23:57:41] [Exp 11]   2n=2,097,146 (M=4,194,304): G=15,195, H_phase_act=0.999938 vs MaxEnt_zero=0.993675
+[2026-12-02 23:57:41] [Exp 11]   2n=2,097,060 (M=4,194,304): G=48,402, H_phase_act=0.999581 vs MaxEnt_zero=0.934137
+[2026-12-02 23:57:41] [Exp 11] Running Part D3: Direct Spectral-Uniformity Stealth SA on 4 tasks...
+[2026-12-02 23:57:50] [Exp 11] Part D3 finished in 9.27s
+[2026-12-02 23:57:50] [Exp 11]   T=16382 d=420: G=0, H_phase=0.981173 (von Mises MaxEnt ceiling=0.981962), MI=0.5115
+[2026-12-02 23:57:50] [Exp 11]   T=16382 d=840: G=0, H_phase=0.98047 (von Mises MaxEnt ceiling=0.981819), MI=0.5216
+[2026-12-02 23:57:50] [Exp 11]   T=16380 d=420: G=0, H_phase=0.826419 (von Mises MaxEnt ceiling=0.857603), MI=0.5552
+[2026-12-02 23:57:50] [Exp 11]   T=16380 d=840: G=0, H_phase=0.827805 (von Mises MaxEnt ceiling=0.859687), MI=0.5439
+[2026-12-02 23:57:50] [Exp 11] Saved /home/ml5379/goldbach_experiments/exp11_results.json in 99.45s
+[2026-12-02 23:58:47] [Exp 12] Part E0: Running 2D Gaussian-integer Z[i] Goldbach & 2D Mutual Information analysis...
+[2026-12-02 23:59:26] [Exp 12] Part E0 finished: checked=12,956 even Z[i], failures=0, mean_G2d=5466.15
+[2026-12-02 23:59:26] [Exp 12] Part E1: Building 100M-scale tables & bitmasks (Omega=1, Omega=2, Liouville)...
+[2026-12-03 00:00:05] [Exp 12] 100M bitmasks packed in 78.58s
+[2026-12-03 00:00:05] [Exp 12] Running Part E1: 8,008 even integers (100M-bit ops, 251 batches) across 12 cores...
+[2026-12-03 00:00:05] [Exp 12]   Part E1 progress: 50/251 batches complete
+[2026-12-03 00:00:06] [Exp 12]   Part E1 progress: 100/251 batches complete
+[2026-12-03 00:00:12] [Exp 12]   Part E1 progress: 150/251 batches complete
+[2026-12-03 00:00:28] [Exp 12]   Part E1 progress: 200/251 batches complete
+[2026-12-03 00:00:51] [Exp 12]   Part E1 progress: 250/251 batches complete
+[2026-12-03 00:00:51] [Exp 12]   Part E1 progress: 251/251 batches complete
+[2026-12-03 00:00:51] [Exp 12]   [100,000, 102,000]: C_lam*sqrtN=1.3993, Om1*sqrtN=-2.13, Om2*sqrtN=-1.671
+[2026-12-03 00:00:51] [Exp 12]   [500,000, 502,000]: C_lam*sqrtN=1.4282, Om1*sqrtN=-2.524, Om2*sqrtN=-1.693
+[2026-12-03 00:00:51] [Exp 12]   [2,000,000, 2,002,000]: C_lam*sqrtN=1.4003, Om1*sqrtN=-2.543, Om2*sqrtN=-1.892
+[2026-12-03 00:00:51] [Exp 12]   [10,000,000, 10,002,000]: C_lam*sqrtN=1.4192, Om1*sqrtN=-1.874, Om2*sqrtN=-1.286
+[2026-12-03 00:00:51] [Exp 12]   [25,000,000, 25,002,000]: C_lam*sqrtN=1.4239, Om1*sqrtN=-1.981, Om2*sqrtN=-1.41
+[2026-12-03 00:00:51] [Exp 12]   [50,000,000, 50,002,000]: C_lam*sqrtN=1.3957, Om1*sqrtN=-2.671, Om2*sqrtN=-2.026
+[2026-12-03 00:00:51] [Exp 12]   [75,000,000, 75,002,000]: C_lam*sqrtN=1.433, Om1*sqrtN=-2.734, Om2*sqrtN=-2.197
+[2026-12-03 00:00:51] [Exp 12]   [99,998,000, 100,000,000]: C_lam*sqrtN=1.4732, Om1*sqrtN=-2.397, Om2*sqrtN=-1.577
+[2026-12-03 00:00:51] [Exp 12] Part E1 (100M scan) finished in 45.90s
+[2026-12-03 00:00:51] [Exp 12] Part E2: Running 2x M=2^23 (8,388,608) exact FFTs at 2n ~ 4.19M...
+[2026-12-03 00:02:14] [Exp 12] Part E2 (M=2^23 FFTs) finished in 82.89s
+[2026-12-03 00:02:14] [Exp 12]   2n=4,194,302 (M=8,388,608): G=33,178, H_phase_act=0.999947 vs MaxEnt_zero=0.991263
+[2026-12-03 00:02:14] [Exp 12]   2n=4,194,120 (M=8,388,608): G=87,720, H_phase_act=0.99976 vs MaxEnt_zero=0.941156
+[2026-12-03 00:02:14] [Exp 12] Part E3: Running 12 parallel 2.5M-step Stealth Pareto SA runs at 2n=131,040 & 131,066...
+[2026-12-03 00:02:45] [Exp 12]   SA T=131066 d=420 b=0.0 g=0.0: G=0, nbr_L1=678, lam=0.00449 (orig -0.00106), MI=0.2884, H_ph=0.98939
+[2026-12-03 00:02:45] [Exp 12]   SA T=131040 d=420 b=8.0 g=0.0: G=0, nbr_L1=691, lam=-0.05586 (orig -0.05586), MI=0.2920, H_ph=0.91859
+[2026-12-03 00:02:46] [Exp 12]   SA T=131066 d=420 b=8.0 g=0.0: G=0, nbr_L1=608, lam=-0.00106 (orig -0.00106), MI=0.2872, H_ph=0.98936
+[2026-12-03 00:02:54] [Exp 12]   SA T=131040 d=840 b=10.0 g=1.0: G=0, nbr_L1=1, lam=-0.05586 (orig -0.05586), MI=0.2898, H_ph=0.91819
+[2026-12-03 00:03:01] [Exp 12]   SA T=131040 d=420 b=2.0 g=0.0: G=0, nbr_L1=630, lam=-0.05586 (orig -0.05586), MI=0.2906, H_ph=0.91835
+[2026-12-03 00:03:01] [Exp 12]   SA T=131066 d=420 b=2.0 g=0.0: G=0, nbr_L1=778, lam=-0.00106 (orig -0.00106), MI=0.2889, H_ph=0.98942
+[2026-12-03 00:03:01] [Exp 12]   SA T=131040 d=420 b=0.0 g=0.0: G=0, nbr_L1=721, lam=-0.03250 (orig -0.05586), MI=0.2881, H_ph=0.91908
+[2026-12-03 00:03:06] [Exp 12]   SA T=131066 d=840 b=10.0 g=1.0: G=0, nbr_L1=0, lam=-0.00106 (orig -0.00106), MI=0.2916, H_ph=0.98934
+[2026-12-03 00:03:07] [Exp 12]   SA T=131066 d=840 b=4.0 g=0.5: G=0, nbr_L1=0, lam=-0.00106 (orig -0.00106), MI=0.2839, H_ph=0.98935
+[2026-12-03 00:03:09] [Exp 12]   SA T=131040 d=420 b=4.0 g=1.0: G=0, nbr_L1=1, lam=-0.05586 (orig -0.05586), MI=0.2924, H_ph=0.91893
+[2026-12-03 00:03:09] [Exp 12]   SA T=131040 d=840 b=4.0 g=0.5: G=0, nbr_L1=1, lam=-0.05586 (orig -0.05586), MI=0.2898, H_ph=0.91808
+[2026-12-03 00:03:09] [Exp 12]   SA T=131066 d=420 b=4.0 g=1.0: G=0, nbr_L1=0, lam=-0.00106 (orig -0.00106), MI=0.2911, H_ph=0.98959
+[2026-12-03 00:03:09] [Exp 12] Saved /home/ml5379/goldbach_experiments/exp12_results.json in 262.47s
+[2026-12-03 00:03:39] All 13 unit tests passed; Phase 3 complete.

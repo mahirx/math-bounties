@@ -1,0 +1,62 @@
+{
+  "elapsed_seconds": 72.27,
+  "sophie_germain_mod6_4": {
+    "max_even": 10000000,
+    "sg_primes_count": 56031,
+    "compatible_mod6_4_checked": 1666666,
+    "compatible_failures": 11,
+    "last_compatible_failure": 7018,
+    "first_10_compatible_failures": [
+      148,
+      568,
+      628,
+      1348,
+      1576,
+      1726,
+      2188,
+      2896,
+      3280,
+      5266
+    ]
+  },
+  "cross_world_scorecard": {
+    "world_1_info_theory_MI_U210_bits": {
+      "true_primes": 0.0010724,
+      "parity_fake_omega12": 0.0009177,
+      "zero_goldbach_counterexample": 0.3616843,
+      "separates_counterexample": true,
+      "breaks_omega1_vs_omega2_parity": false
+    },
+    "world_2_spectral_phase_entropy_H_phase": {
+      "true_primes": 0.991747,
+      "parity_fake_omega12": 0.992072,
+      "zero_goldbach_counterexample": 0.908216,
+      "separates_counterexample": true,
+      "breaks_omega1_vs_omega2_parity": false
+    },
+    "world_3_cayley_expander_lambda2_over_d_M262k": {
+      "true_primes": 0.42006,
+      "parity_fake_omega12": 0.41503,
+      "random_coprime30": 0.4115,
+      "separates_counterexample": true,
+      "breaks_omega1_vs_omega2_parity": false
+    },
+    "world_4_ergodic_sarnak_quad_phase_sqrt2": {
+      "true_primes_2M": 0.004832,
+      "omega2_semiprimes_2M": 0.001239,
+      "breaks_omega1_vs_omega2_parity": false
+    },
+    "world_5_function_field_F3t_local_deriv_gcd_pct": {
+      "omega1_irred_pct": 34.43,
+      "omega2_semiprime_pct": 35.71,
+      "local_deriv_breaks_parity": false,
+      "note": "Function-field breakthroughs rely on global etale cohomology of configuration spaces over F_q, not local f'(t) GCDs."
+    },
+    "world_6_zeta_zeros_explicit_formula": {
+      "zeros_computed": 22489,
+      "nyquist_transition_K6000_r": 0.997836,
+      "K22489_r": 0.999362,
+      "note": "Requires gamma_max > pi * 2n (~O(n ln n) zeros) to resolve Goldbach comet pointwise."
+    }
+  }
+}

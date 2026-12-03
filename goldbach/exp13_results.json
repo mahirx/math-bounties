@@ -1,0 +1,380 @@
+{
+  "elapsed_seconds": 26.12,
+  "fields": [
+    {
+      "q": 2,
+      "max_deg_sieved": 16,
+      "target_deg": 15,
+      "num_monic_irred_deg_d": 2182,
+      "goldbach_targets_checked": 4096,
+      "goldbach_failures": 0,
+      "mean_G": 581.19,
+      "min_G": 444,
+      "max_G": 1066,
+      "probe_targets": [
+        {
+          "N_encoded": 24582,
+          "G_ordered_deg_d": 764,
+          "I_raw_bits": 0.038153,
+          "I_sift_deg2_bits": 4.4e-05,
+          "I_ce_min_bits": 0.298518,
+          "ratio_ce_to_actual": 6861.14,
+          "C_lambda_Fq": 0.010742,
+          "C_mu_Fq": 0.005493,
+          "prime_shifted_lambda_Fq": -0.065078,
+          "derivative_parity_stats": {
+            "om1": {
+              "count": 764,
+              "squarefree_fail": 0,
+              "deg_drop": 0,
+              "gcd_fp_hp_gt0": 464
+            },
+            "om2": {
+              "count": 968,
+              "squarefree_fail": 0,
+              "deg_drop": 0,
+              "gcd_fp_hp_gt0": 611
+            },
+            "om3p": {
+              "count": 450,
+              "squarefree_fail": 116,
+              "deg_drop": 0,
+              "gcd_fp_hp_gt0": 288
+            }
+          }
+        },
+        {
+          "N_encoded": 21546,
+          "G_ordered_deg_d": 750,
+          "I_raw_bits": 0.036682,
+          "I_sift_deg2_bits": 0.000227,
+          "I_ce_min_bits": 0.298518,
+          "ratio_ce_to_actual": 1316.12,
+          "C_lambda_Fq": 0.000977,
+          "C_mu_Fq": 0.005371,
+          "prime_shifted_lambda_Fq": -0.054079,
+          "derivative_parity_stats": {
+            "om1": {
+              "count": 750,
+              "squarefree_fail": 0,
+              "deg_drop": 0,
+              "gcd_fp_hp_gt0": 190
+            },
+            "om2": {
+              "count": 984,
+              "squarefree_fail": 0,
+              "deg_drop": 0,
+              "gcd_fp_hp_gt0": 251
+            },
+            "om3p": {
+              "count": 448,
+              "squarefree_fail": 132,
+              "deg_drop": 0,
+              "gcd_fp_hp_gt0": 109
+            }
+          }
+        }
+      ]
+    },
+    {
+      "q": 2,
+      "max_deg_sieved": 17,
+      "target_deg": 16,
+      "num_monic_irred_deg_d": 4080,
+      "goldbach_targets_checked": 4096,
+      "goldbach_failures": 0,
+      "mean_G": 1016.12,
+      "min_G": 776,
+      "max_G": 1860,
+      "probe_targets": [
+        {
+          "N_encoded": 49158,
+          "G_ordered_deg_d": 864,
+          "I_raw_bits": 0.012192,
+          "I_sift_deg2_bits": 0.000336,
+          "I_ce_min_bits": 0.249036,
+          "ratio_ce_to_actual": 741.65,
+          "C_lambda_Fq": 0.004761,
+          "C_mu_Fq": 0.007843,
+          "prime_shifted_lambda_Fq": -0.012745,
+          "derivative_parity_stats": {
+            "om1": {
+              "count": 864,
+              "squarefree_fail": 0,
+              "deg_drop": 864,
+              "gcd_fp_hp_gt0": 528
+            },
+            "om2": {
+              "count": 1584,
+              "squarefree_fail": 8,
+              "deg_drop": 1584,
+              "gcd_fp_hp_gt0": 968
+            },
+            "om3p": {
+              "count": 1632,
+              "squarefree_fail": 544,
+              "deg_drop": 1632,
+              "gcd_fp_hp_gt0": 1029
+            }
+          }
+        },
+        {
+          "N_encoded": 43050,
+          "G_ordered_deg_d": 1358,
+          "I_raw_bits": 0.03385,
+          "I_sift_deg2_bits": 1e-06,
+          "I_ce_min_bits": 0.249036,
+          "ratio_ce_to_actual": 233737.12,
+          "C_lambda_Fq": 0.003418,
+          "C_mu_Fq": 0.001099,
+          "prime_shifted_lambda_Fq": -0.028431,
+          "derivative_parity_stats": {
+            "om1": {
+              "count": 1358,
+              "squarefree_fail": 0,
+              "deg_drop": 1358,
+              "gcd_fp_hp_gt0": 872
+            },
+            "om2": {
+              "count": 1901,
+              "squarefree_fail": 8,
+              "deg_drop": 1901,
+              "gcd_fp_hp_gt0": 1223
+            },
+            "om3p": {
+              "count": 821,
+              "squarefree_fail": 197,
+              "deg_drop": 821,
+              "gcd_fp_hp_gt0": 522
+            }
+          }
+        }
+      ]
+    },
+    {
+      "q": 3,
+      "max_deg_sieved": 11,
+      "target_deg": 10,
+      "num_monic_irred_deg_d": 5880,
+      "goldbach_targets_checked": 3108,
+      "goldbach_failures": 0,
+      "mean_G": 586.98,
+      "min_G": 192,
+      "max_G": 2432,
+      "probe_targets": [
+        {
+          "N_encoded": 118100,
+          "G_ordered_deg_d": 292,
+          "I_raw_bits": 0.00262,
+          "I_sift_deg2_bits": 0.001588,
+          "I_ce_min_bits": 0.845937,
+          "ratio_ce_to_actual": 532.67,
+          "C_lambda_Fq": 0.006655,
+          "C_mu_Fq": 0.013125,
+          "prime_shifted_lambda_Fq": 0.036054,
+          "derivative_parity_stats": {
+            "om1": {
+              "count": 292,
+              "squarefree_fail": 0,
+              "deg_drop": 0,
+              "gcd_fp_hp_gt0": 104
+            },
+            "om2": {
+              "count": 978,
+              "squarefree_fail": 0,
+              "deg_drop": 0,
+              "gcd_fp_hp_gt0": 256
+            },
+            "om3p": {
+              "count": 4610,
+              "squarefree_fail": 2612,
+              "deg_drop": 0,
+              "gcd_fp_hp_gt0": 1600
+            }
+          }
+        },
+        {
+          "N_encoded": 118107,
+          "G_ordered_deg_d": 2788,
+          "I_raw_bits": 0.08007,
+          "I_sift_deg2_bits": 5.1e-05,
+          "I_ce_min_bits": 0.784562,
+          "ratio_ce_to_actual": 15516.39,
+          "C_lambda_Fq": 0.003268,
+          "C_mu_Fq": 0.019611,
+          "prime_shifted_lambda_Fq": -0.057143,
+          "derivative_parity_stats": {
+            "om1": {
+              "count": 2788,
+              "squarefree_fail": 0,
+              "deg_drop": 0,
+              "gcd_fp_hp_gt0": 960
+            },
+            "om2": {
+              "count": 2772,
+              "squarefree_fail": 28,
+              "deg_drop": 0,
+              "gcd_fp_hp_gt0": 990
+            },
+            "om3p": {
+              "count": 320,
+              "squarefree_fail": 78,
+              "deg_drop": 0,
+              "gcd_fp_hp_gt0": 112
+            }
+          }
+        }
+      ]
+    },
+    {
+      "q": 5,
+      "max_deg_sieved": 7,
+      "target_deg": 6,
+      "num_monic_irred_deg_d": 2580,
+      "goldbach_targets_checked": 3125,
+      "goldbach_failures": 0,
+      "mean_G": 532.54,
+      "min_G": 358,
+      "max_G": 1250,
+      "probe_targets": [
+        {
+          "N_encoded": 31251,
+          "G_ordered_deg_d": 404,
+          "I_raw_bits": 7.6e-05,
+          "I_sift_deg2_bits": 0.023114,
+          "I_ce_min_bits": 1.0,
+          "ratio_ce_to_actual": 43.26,
+          "C_lambda_Fq": 0.042304,
+          "C_mu_Fq": 0.032064,
+          "prime_shifted_lambda_Fq": -0.054264,
+          "derivative_parity_stats": {
+            "om1": {
+              "count": 404,
+              "squarefree_fail": 0,
+              "deg_drop": 0,
+              "gcd_fp_hp_gt0": 80
+            },
+            "om2": {
+              "count": 730,
+              "squarefree_fail": 0,
+              "deg_drop": 0,
+              "gcd_fp_hp_gt0": 118
+            },
+            "om3p": {
+              "count": 1446,
+              "squarefree_fail": 593,
+              "deg_drop": 0,
+              "gcd_fp_hp_gt0": 318
+            }
+          }
+        },
+        {
+          "N_encoded": 31325,
+          "G_ordered_deg_d": 1250,
+          "I_raw_bits": 0.08471,
+          "I_sift_deg2_bits": 0.000199,
+          "I_ce_min_bits": 1.0,
+          "ratio_ce_to_actual": 5019.97,
+          "C_lambda_Fq": 0.00672,
+          "C_mu_Fq": 0.034688,
+          "prime_shifted_lambda_Fq": -0.069767,
+          "derivative_parity_stats": {
+            "om1": {
+              "count": 1250,
+              "squarefree_fail": 0,
+              "deg_drop": 0,
+              "gcd_fp_hp_gt0": 226
+            },
+            "om2": {
+              "count": 1200,
+              "squarefree_fail": 8,
+              "deg_drop": 0,
+              "gcd_fp_hp_gt0": 252
+            },
+            "om3p": {
+              "count": 130,
+              "squarefree_fail": 64,
+              "deg_drop": 0,
+              "gcd_fp_hp_gt0": 38
+            }
+          }
+        }
+      ]
+    },
+    {
+      "q": 7,
+      "max_deg_sieved": 6,
+      "target_deg": 5,
+      "num_monic_irred_deg_d": 3360,
+      "goldbach_targets_checked": 3362,
+      "goldbach_failures": 0,
+      "mean_G": 671.79,
+      "min_G": 505,
+      "max_G": 1390,
+      "probe_targets": [
+        {
+          "N_encoded": 33615,
+          "G_ordered_deg_d": 656,
+          "I_raw_bits": 2.5e-05,
+          "I_sift_deg2_bits": 0.0,
+          "I_ce_min_bits": 1.0,
+          "ratio_ce_to_actual": 1000000000000.0,
+          "C_lambda_Fq": -0.016957,
+          "C_mu_Fq": -0.016719,
+          "prime_shifted_lambda_Fq": -0.005952,
+          "derivative_parity_stats": {
+            "om1": {
+              "count": 656,
+              "squarefree_fail": 0,
+              "deg_drop": 0,
+              "gcd_fp_hp_gt0": 88
+            },
+            "om2": {
+              "count": 1307,
+              "squarefree_fail": 0,
+              "deg_drop": 0,
+              "gcd_fp_hp_gt0": 175
+            },
+            "om3p": {
+              "count": 1397,
+              "squarefree_fail": 478,
+              "deg_drop": 0,
+              "gcd_fp_hp_gt0": 217
+            }
+          }
+        },
+        {
+          "N_encoded": 33649,
+          "G_ordered_deg_d": 950,
+          "I_raw_bits": 0.007248,
+          "I_sift_deg2_bits": 0.0,
+          "I_ce_min_bits": 1.0,
+          "ratio_ce_to_actual": 1000000000000.0,
+          "C_lambda_Fq": 0.003034,
+          "C_mu_Fq": -0.006485,
+          "prime_shifted_lambda_Fq": -0.013095,
+          "derivative_parity_stats": {
+            "om1": {
+              "count": 950,
+              "squarefree_fail": 0,
+              "deg_drop": 0,
+              "gcd_fp_hp_gt0": 22
+            },
+            "om2": {
+              "count": 1480,
+              "squarefree_fail": 0,
+              "deg_drop": 0,
+              "gcd_fp_hp_gt0": 66
+            },
+            "om3p": {
+              "count": 930,
+              "squarefree_fail": 350,
+              "deg_drop": 0,
+              "gcd_fp_hp_gt0": 26
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
