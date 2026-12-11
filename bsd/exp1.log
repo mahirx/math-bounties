@@ -1,0 +1,11 @@
+Starting Exp 1 (12-core rank >= 2 census) with 12 workers...
+Grid candidates: 7479
+  Grid progress: 1500/7479 (96 rank>=2 hits, 96.9s)
+  Grid progress: 3000/7479 (191 rank>=2 hits, 177.7s)
+  Grid progress: 4500/7479 (310 rank>=2 hits, 299.3s)
+  Grid progress: 6000/7479 (408 rank>=2 hits, 398.0s)
+  Grid progress: 7479/7479 (521 rank>=2 hits, 505.1s)
+Grid rank >= 2 distinct minimal curves: 521 (505.1s)
+Congruent rank >= 2 (n<=160): 7 (515.0s)
+Twist rank >= 2 (|d|<=40): 2 (518.1s)
+Exp 1 DONE in 518.11s: total=528, proved_weak_r2=521, proved_weak_r3=7, sha_checked=528, sha_failures=0, nontrivial_sha=0

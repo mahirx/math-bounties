@@ -1,0 +1,4 @@
+Starting Exp 3 (Mod-p Galois Congruence Search) on 12 cores...
+Fingerprinted 2295 distinct minimal curves (N<=6000) in 4.4s
+Split: rank>=2=190, rank<=1=2105
+Exp 3 DONE in 4.82s: {'3': {'total': 8, 'irreducible': 8, 'irreducible_tamagawa_aligned': 0}, '5': {'total': 2, 'irreducible': 2, 'irreducible_tamagawa_aligned': 2}, '7': {'total': 2, 'irreducible': 2, 'irreducible_tamagawa_aligned': 2}}

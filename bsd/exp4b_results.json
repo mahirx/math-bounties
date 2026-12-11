@@ -1,0 +1,471 @@
+{
+  "elapsed_sec": 10.35,
+  "rank_ge2_with_3torsion_count": 11,
+  "proved_weak_bsd_count": 1,
+  "nontrivial_sha_count": 0,
+  "nontrivial_sha_examples": [],
+  "curves": [
+    {
+      "curve": [
+        -7,
+        0,
+        7,
+        0,
+        0
+      ],
+      "conductor": 1862,
+      "root_number": 1,
+      "torsion": 3,
+      "tamagawa_product": 6,
+      "descent_method": "skipped-large-invariants",
+      "r_lower": 2,
+      "r_upper": null,
+      "alg_rank_proved": false,
+      "an_rank_upper_certified": 2,
+      "weak_bsd_proved": false,
+      "proof_note": "Lower bound r_alg>=2, upper=None (skipped-large-invariants)",
+      "L_leading_taylor": "1.8268078524344907361300103",
+      "L_tail_bound": "1.000000000000000000714876218E-20",
+      "regulator": "0.85226940335579717059790267",
+      "omega": "3.2151943597437570430718039",
+      "sha_an": "0.999999999999999999999999995157951682",
+      "basis": [
+        [
+          "-7",
+          "-7"
+        ],
+        [
+          "-14",
+          "-49"
+        ]
+      ],
+      "param_ab": [
+        -7,
+        7
+      ],
+      "sel_hat_3_size": 3,
+      "sel_hat_3_dim_f3": 1,
+      "sha_nearest_square": 1
+    },
+    {
+      "curve": [
+        4,
+        0,
+        14,
+        0,
+        0
+      ],
+      "conductor": 4396,
+      "root_number": 1,
+      "torsion": 3,
+      "tamagawa_product": 9,
+      "descent_method": "skipped-large-invariants",
+      "r_lower": 2,
+      "r_upper": null,
+      "alg_rank_proved": false,
+      "an_rank_upper_certified": 2,
+      "weak_bsd_proved": false,
+      "proof_note": "Lower bound r_alg>=2, upper=None (skipped-large-invariants)",
+      "L_leading_taylor": "3.1437154066312829302238839",
+      "L_tail_bound": "1.000000000000000007231222024E-20",
+      "regulator": "1.7797096252372392256341588",
+      "omega": "1.7664204104151084309119419",
+      "sha_an": "0.999999999999999999999999994074167463",
+      "basis": [
+        [
+          "7",
+          "7"
+        ],
+        [
+          "4",
+          "2"
+        ]
+      ],
+      "param_ab": [
+        4,
+        14
+      ],
+      "sel_hat_3_size": 9,
+      "sel_hat_3_dim_f3": 2,
+      "sha_nearest_square": 1
+    },
+    {
+      "curve": [
+        -12,
+        0,
+        3,
+        0,
+        0
+      ],
+      "conductor": 5427,
+      "root_number": 1,
+      "torsion": 3,
+      "tamagawa_product": 3,
+      "descent_method": "skipped-large-invariants",
+      "r_lower": 2,
+      "r_upper": null,
+      "alg_rank_proved": false,
+      "an_rank_upper_certified": 2,
+      "weak_bsd_proved": false,
+      "proof_note": "Lower bound r_alg>=2, upper=None (skipped-large-invariants)",
+      "L_leading_taylor": "3.9816436280298924831628870",
+      "L_tail_bound": "1.000000000000000011683438845E-20",
+      "regulator": "3.7819190062289708292303194",
+      "omega": "3.1584311732789363825619939",
+      "sha_an": "1.00000000000000000000000002002658879",
+      "basis": [
+        [
+          "-6",
+          "-3"
+        ],
+        [
+          "10",
+          "125"
+        ]
+      ],
+      "param_ab": [
+        -12,
+        3
+      ],
+      "sel_hat_3_size": 3,
+      "sel_hat_3_dim_f3": 1,
+      "sha_nearest_square": 1
+    },
+    {
+      "curve": [
+        -8,
+        0,
+        18,
+        0,
+        0
+      ],
+      "conductor": 5988,
+      "root_number": 1,
+      "torsion": 3,
+      "tamagawa_product": 18,
+      "descent_method": "skipped-large-invariants",
+      "r_lower": 2,
+      "r_upper": null,
+      "alg_rank_proved": false,
+      "an_rank_upper_certified": 2,
+      "weak_bsd_proved": false,
+      "proof_note": "Lower bound r_alg>=2, upper=None (skipped-large-invariants)",
+      "L_leading_taylor": "4.7150108331541389817508821",
+      "L_tail_bound": "1.000000000000000014381727456E-20",
+      "regulator": "0.97999691116688596071548898",
+      "omega": "2.4056253542370649293934866",
+      "sha_an": "1.00000000000000000000000000628245604",
+      "basis": [
+        [
+          "-18",
+          "-54"
+        ],
+        [
+          "-9",
+          "-81"
+        ]
+      ],
+      "param_ab": [
+        -8,
+        18
+      ],
+      "sel_hat_3_size": 9,
+      "sel_hat_3_dim_f3": 2,
+      "sha_nearest_square": 1
+    },
+    {
+      "curve": [
+        10,
+        0,
+        29,
+        0,
+        0
+      ],
+      "conductor": 6293,
+      "root_number": 1,
+      "torsion": 3,
+      "tamagawa_product": 3,
+      "descent_method": "skipped-large-invariants",
+      "r_lower": 2,
+      "r_upper": null,
+      "alg_rank_proved": false,
+      "an_rank_upper_certified": 2,
+      "weak_bsd_proved": false,
+      "proof_note": "Lower bound r_alg>=2, upper=None (skipped-large-invariants)",
+      "L_leading_taylor": "3.4308817891920248758321455",
+      "L_tail_bound": "1.000000000000000016253166832E-20",
+      "regulator": "4.4819777258165386396062438",
+      "omega": "2.2964516999470212852296693",
+      "sha_an": "1.00000000000000000000000002377071444",
+      "basis": [
+        [
+          "-2",
+          "-1"
+        ],
+        [
+          "-12",
+          "64"
+        ]
+      ],
+      "param_ab": [
+        10,
+        29
+      ],
+      "sel_hat_3_size": 3,
+      "sel_hat_3_dim_f3": 1,
+      "sha_nearest_square": 1
+    },
+    {
+      "curve": [
+        10,
+        0,
+        11,
+        0,
+        0
+      ],
+      "conductor": 7733,
+      "root_number": 1,
+      "torsion": 3,
+      "tamagawa_product": 3,
+      "descent_method": "skipped-large-invariants",
+      "r_lower": 2,
+      "r_upper": null,
+      "alg_rank_proved": false,
+      "an_rank_upper_certified": 2,
+      "weak_bsd_proved": false,
+      "proof_note": "Lower bound r_alg>=2, upper=None (skipped-large-invariants)",
+      "L_leading_taylor": "3.3222367449952835411455026",
+      "L_tail_bound": "1.000000000000000023623860966E-20",
+      "regulator": "3.5608454136914835014105121",
+      "omega": "2.7989730182230763861700011",
+      "sha_an": "1.00000000000000000000000004252927666",
+      "basis": [
+        [
+          "-22",
+          "121"
+        ],
+        [
+          "66",
+          "-968"
+        ]
+      ],
+      "param_ab": [
+        10,
+        11
+      ],
+      "sel_hat_3_size": 3,
+      "sel_hat_3_dim_f3": 1,
+      "sha_nearest_square": 1
+    },
+    {
+      "curve": [
+        0,
+        0,
+        19,
+        0,
+        0
+      ],
+      "conductor": 9747,
+      "root_number": 1,
+      "torsion": 3,
+      "tamagawa_product": 3,
+      "descent_method": "general-2-quartic",
+      "r_lower": 2,
+      "r_upper": 2,
+      "alg_rank_proved": true,
+      "an_rank_upper_certified": 2,
+      "weak_bsd_proved": true,
+      "proof_note": "Proved r_alg=2 (exact 2-descent + det(H)>0); Kolyvagin+Gross-Zagier contrapositive forces r_an>=2; certified error bound proves L''(E,1)!=0 so r_an=2=r_alg unconditionally!",
+      "L_leading_taylor": "4.7632425646308006732002232",
+      "L_tail_bound": "1.000000000000000036541646505E-20",
+      "regulator": "7.1945915998217958732634352",
+      "omega": "1.9861763514479886310510348",
+      "sha_an": "1.00000000000000000000000002202422931",
+      "basis": [
+        [
+          "-38/9",
+          "-152/27"
+        ],
+        [
+          "114/25",
+          "513/125"
+        ]
+      ],
+      "param_ab": [
+        0,
+        19
+      ],
+      "sel_hat_3_size": 3,
+      "sel_hat_3_dim_f3": 1,
+      "sha_nearest_square": 1
+    },
+    {
+      "curve": [
+        -10,
+        0,
+        28,
+        0,
+        0
+      ],
+      "conductor": 12292,
+      "root_number": 1,
+      "torsion": 3,
+      "tamagawa_product": 9,
+      "descent_method": "skipped-large-invariants",
+      "r_lower": 2,
+      "r_upper": null,
+      "alg_rank_proved": false,
+      "an_rank_upper_certified": 2,
+      "weak_bsd_proved": false,
+      "proof_note": "Lower bound r_alg>=2, upper=None (skipped-large-invariants)",
+      "L_leading_taylor": "4.9081398650803252888513444",
+      "L_tail_bound": "1.000000000000000054792367355E-20",
+      "regulator": "2.3838938474276961395655817",
+      "omega": "2.0588751761645669972478236",
+      "sha_an": "0.999999999999999999999999922953690532",
+      "basis": [
+        [
+          "-28",
+          "-112"
+        ],
+        [
+          "-21",
+          "-189"
+        ]
+      ],
+      "param_ab": [
+        -10,
+        28
+      ],
+      "sel_hat_3_size": 9,
+      "sel_hat_3_dim_f3": 2,
+      "sha_nearest_square": 1
+    },
+    {
+      "curve": [
+        -10,
+        0,
+        41,
+        0,
+        0
+      ],
+      "conductor": 12341,
+      "root_number": 1,
+      "torsion": 3,
+      "tamagawa_product": 6,
+      "descent_method": "skipped-large-invariants",
+      "r_lower": 2,
+      "r_upper": null,
+      "alg_rank_proved": false,
+      "an_rank_upper_certified": 2,
+      "weak_bsd_proved": false,
+      "proof_note": "Lower bound r_alg>=2, upper=None (skipped-large-invariants)",
+      "L_leading_taylor": "6.1426389970163958264090264",
+      "L_tail_bound": "1.000000000000000055445746158E-20",
+      "regulator": "5.0188364256527536267881184",
+      "omega": "1.8358754328850674571380567",
+      "sha_an": "0.999999999999999999999999949705226235",
+      "basis": [
+        [
+          "6",
+          "27"
+        ],
+        [
+          "-30",
+          "-125"
+        ]
+      ],
+      "param_ab": [
+        -10,
+        41
+      ],
+      "sel_hat_3_size": 3,
+      "sel_hat_3_dim_f3": 1,
+      "sha_nearest_square": 1
+    },
+    {
+      "curve": [
+        -10,
+        0,
+        10,
+        0,
+        0
+      ],
+      "conductor": 12700,
+      "root_number": 1,
+      "torsion": 3,
+      "tamagawa_product": 9,
+      "descent_method": "skipped-large-invariants",
+      "r_lower": 2,
+      "r_upper": null,
+      "alg_rank_proved": false,
+      "an_rank_upper_certified": 2,
+      "weak_bsd_proved": false,
+      "proof_note": "Lower bound r_alg>=2, upper=None (skipped-large-invariants)",
+      "L_leading_taylor": "4.4610689209187780401856934",
+      "L_tail_bound": "1.000000000000000059691854729E-20",
+      "regulator": "1.6550501791447731625351000",
+      "omega": "2.6954281973637684949412386",
+      "sha_an": "0.999999999999999999999999908674591583",
+      "basis": [
+        [
+          "10",
+          "-10"
+        ],
+        [
+          "4",
+          "-2"
+        ]
+      ],
+      "param_ab": [
+        -10,
+        10
+      ],
+      "sel_hat_3_size": 9,
+      "sel_hat_3_dim_f3": 2,
+      "sha_nearest_square": 1
+    },
+    {
+      "curve": [
+        -7,
+        0,
+        40,
+        0,
+        0
+      ],
+      "conductor": 14230,
+      "root_number": 1,
+      "torsion": 3,
+      "tamagawa_product": 27,
+      "descent_method": "skipped-large-invariants",
+      "r_lower": 2,
+      "r_upper": null,
+      "alg_rank_proved": false,
+      "an_rank_upper_certified": 2,
+      "weak_bsd_proved": false,
+      "proof_note": "Lower bound r_alg>=2, upper=None (skipped-large-invariants)",
+      "L_leading_taylor": "6.7979803547907301482717495",
+      "L_tail_bound": "1.000000000000000069421881506E-20",
+      "regulator": "1.2234516163588389954360176",
+      "omega": "1.8521316423945064219456725",
+      "sha_an": "0.999999999999999999999999857777453265",
+      "basis": [
+        [
+          "8",
+          "-16"
+        ],
+        [
+          "40",
+          "-160"
+        ]
+      ],
+      "param_ab": [
+        -7,
+        40
+      ],
+      "sel_hat_3_size": 9,
+      "sel_hat_3_dim_f3": 2,
+      "sha_nearest_square": 1
+    }
+  ]
+}
