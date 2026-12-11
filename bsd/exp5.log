@@ -1,0 +1,251 @@
+Starting Exp 5 (5-hour 12-core sweep), target elapsed >= 18150.0s
+[Stage A] Cong n<=195: 21 Sel>=2 hits, total_elapsed=2888.8s
+[Stage A] Cong n<=395: 51 Sel>=2 hits, total_elapsed=2927.4s
+[Stage A] Cong n<=590: 82 Sel>=2 hits, total_elapsed=2956.3s
+[Stage A] Cong n<=787: 111 Sel>=2 hits, total_elapsed=2988.7s
+[Stage A] Cong n<=986: 142 Sel>=2 hits, total_elapsed=3027.7s
+[Stage A] Cong n<=1185: 177 Sel>=2 hits, total_elapsed=3076.5s
+[Stage A] Cong n<=1378: 209 Sel>=2 hits, total_elapsed=3129.7s
+[Stage A] Cong n<=1571: 243 Sel>=2 hits, total_elapsed=3195.4s
+[Stage A] Cong n<=1774: 277 Sel>=2 hits, total_elapsed=3267.8s
+[Stage A] Cong n<=1977: 310 Sel>=2 hits, total_elapsed=3350.8s
+[Stage A] Cong n<=1999: 313 Sel>=2 hits, total_elapsed=3366.3s
+[Stage B] Total deduplicated (A, B) candidates up to radius 139: 77748
+[Stage B] Batch 1: processed 1200/77748, distinct rank>=2=108 (r3=2, r>=4=0), total_elapsed=3464.3s
+[Stage B] Batch 2: processed 2400/77748, distinct rank>=2=154 (r3=2, r>=4=0), total_elapsed=3506.9s
+[Stage B] Batch 3: processed 3600/77748, distinct rank>=2=198 (r3=4, r>=4=0), total_elapsed=3546.5s
+[Stage B] Batch 4: processed 4800/77748, distinct rank>=2=232 (r3=5, r>=4=0), total_elapsed=3574.6s
+[Stage B] Batch 5: processed 6000/77748, distinct rank>=2=262 (r3=5, r>=4=0), total_elapsed=3597.6s
+[Stage B] Batch 6: processed 7200/77748, distinct rank>=2=284 (r3=5, r>=4=0), total_elapsed=3618.6s
+[Stage B] Batch 7: processed 8400/77748, distinct rank>=2=305 (r3=5, r>=4=0), total_elapsed=3637.2s
+[Stage B] Batch 8: processed 9600/77748, distinct rank>=2=321 (r3=5, r>=4=0), total_elapsed=3653.3s
+[Stage B] Batch 9: processed 10800/77748, distinct rank>=2=336 (r3=5, r>=4=0), total_elapsed=3666.6s
+[Stage B] Batch 10: processed 12000/77748, distinct rank>=2=348 (r3=5, r>=4=0), total_elapsed=3678.6s
+[Stage B] Batch 11: processed 13200/77748, distinct rank>=2=361 (r3=5, r>=4=0), total_elapsed=3689.4s
+[Stage B] Batch 12: processed 14400/77748, distinct rank>=2=375 (r3=5, r>=4=0), total_elapsed=3702.0s
+[Stage B] Batch 13: processed 15600/77748, distinct rank>=2=391 (r3=5, r>=4=0), total_elapsed=3716.0s
+[Stage B] Batch 14: processed 16800/77748, distinct rank>=2=411 (r3=6, r>=4=0), total_elapsed=3729.9s
+[Stage B] Batch 15: processed 18000/77748, distinct rank>=2=424 (r3=6, r>=4=0), total_elapsed=3742.0s
+[Stage B] Batch 16: processed 19200/77748, distinct rank>=2=431 (r3=6, r>=4=0), total_elapsed=3750.0s
+[Stage B] Batch 17: processed 20400/77748, distinct rank>=2=437 (r3=6, r>=4=0), total_elapsed=3755.0s
+[Stage B] Batch 18: processed 21600/77748, distinct rank>=2=447 (r3=7, r>=4=0), total_elapsed=3766.8s
+[Stage B] Batch 19: processed 22800/77748, distinct rank>=2=461 (r3=7, r>=4=0), total_elapsed=3777.8s
+[Stage B] Batch 20: processed 24000/77748, distinct rank>=2=467 (r3=7, r>=4=0), total_elapsed=3785.3s
+[Stage B] Batch 21: processed 25200/77748, distinct rank>=2=472 (r3=7, r>=4=0), total_elapsed=3791.6s
+[Stage B] Batch 22: processed 26400/77748, distinct rank>=2=493 (r3=7, r>=4=0), total_elapsed=3811.5s
+[Stage B] Batch 23: processed 27600/77748, distinct rank>=2=502 (r3=7, r>=4=0), total_elapsed=3820.4s
+[Stage B] Batch 24: processed 28800/77748, distinct rank>=2=511 (r3=8, r>=4=0), total_elapsed=3829.3s
+[Stage B] Batch 25: processed 30000/77748, distinct rank>=2=520 (r3=8, r>=4=0), total_elapsed=3839.5s
+[Stage B] Batch 26: processed 31200/77748, distinct rank>=2=524 (r3=8, r>=4=0), total_elapsed=3847.6s
+[Stage B] Batch 27: processed 32400/77748, distinct rank>=2=534 (r3=8, r>=4=0), total_elapsed=3853.8s
+[Stage B] Batch 28: processed 33600/77748, distinct rank>=2=542 (r3=9, r>=4=0), total_elapsed=3863.2s
+[Stage B] Batch 29: processed 34800/77748, distinct rank>=2=550 (r3=9, r>=4=0), total_elapsed=3871.3s
+[Stage B] Batch 30: processed 36000/77748, distinct rank>=2=558 (r3=9, r>=4=0), total_elapsed=3879.1s
+[Stage B] Batch 31: processed 37200/77748, distinct rank>=2=572 (r3=9, r>=4=0), total_elapsed=3890.0s
+[Stage B] Batch 32: processed 38400/77748, distinct rank>=2=577 (r3=9, r>=4=0), total_elapsed=3894.6s
+[Stage B] Batch 33: processed 39600/77748, distinct rank>=2=581 (r3=9, r>=4=0), total_elapsed=3899.2s
+[Stage B] Batch 34: processed 40800/77748, distinct rank>=2=605 (r3=10, r>=4=0), total_elapsed=3920.5s
+[Stage B] Batch 35: processed 42000/77748, distinct rank>=2=610 (r3=10, r>=4=0), total_elapsed=3927.6s
+[Stage B] Batch 36: processed 43200/77748, distinct rank>=2=614 (r3=10, r>=4=0), total_elapsed=3933.3s
+[Stage B] Batch 37: processed 44400/77748, distinct rank>=2=615 (r3=10, r>=4=0), total_elapsed=3935.2s
+[Stage B] Batch 38: processed 45600/77748, distinct rank>=2=625 (r3=10, r>=4=0), total_elapsed=3945.2s
+[Stage B] Batch 39: processed 46800/77748, distinct rank>=2=631 (r3=10, r>=4=0), total_elapsed=3954.1s
+[Stage B] Batch 40: processed 48000/77748, distinct rank>=2=634 (r3=10, r>=4=0), total_elapsed=3959.9s
+[Stage B] Batch 41: processed 49200/77748, distinct rank>=2=638 (r3=10, r>=4=0), total_elapsed=3965.6s
+[Stage B] Batch 42: processed 50400/77748, distinct rank>=2=646 (r3=10, r>=4=0), total_elapsed=3973.1s
+[Stage B] Batch 43: processed 51600/77748, distinct rank>=2=647 (r3=10, r>=4=0), total_elapsed=3975.8s
+[Stage B] Batch 44: processed 52800/77748, distinct rank>=2=653 (r3=10, r>=4=0), total_elapsed=3984.8s
+[Stage B] Batch 45: processed 54000/77748, distinct rank>=2=657 (r3=10, r>=4=0), total_elapsed=3989.4s
+[Stage B] Batch 46: processed 55200/77748, distinct rank>=2=661 (r3=10, r>=4=0), total_elapsed=3994.2s
+[Stage B] Batch 47: processed 56400/77748, distinct rank>=2=662 (r3=10, r>=4=0), total_elapsed=3997.1s
+[Stage B] Batch 48: processed 57600/77748, distinct rank>=2=670 (r3=10, r>=4=0), total_elapsed=4004.3s
+[Stage B] Batch 49: processed 58800/77748, distinct rank>=2=678 (r3=10, r>=4=0), total_elapsed=4013.0s
+[Stage B] Batch 50: processed 60000/77748, distinct rank>=2=679 (r3=10, r>=4=0), total_elapsed=4016.0s
+[Stage B] Batch 51: processed 61200/77748, distinct rank>=2=681 (r3=10, r>=4=0), total_elapsed=4019.5s
+[Stage B] Batch 52: processed 62400/77748, distinct rank>=2=685 (r3=10, r>=4=0), total_elapsed=4024.8s
+[Stage B] Batch 53: processed 63600/77748, distinct rank>=2=692 (r3=10, r>=4=0), total_elapsed=4033.5s
+[Stage B] Batch 54: processed 64800/77748, distinct rank>=2=694 (r3=10, r>=4=0), total_elapsed=4038.0s
+[Stage B] Batch 55: processed 66000/77748, distinct rank>=2=701 (r3=10, r>=4=0), total_elapsed=4046.2s
+[Stage B] Batch 56: processed 67200/77748, distinct rank>=2=702 (r3=10, r>=4=0), total_elapsed=4049.5s
+[Stage B] Batch 57: processed 68400/77748, distinct rank>=2=709 (r3=12, r>=4=0), total_elapsed=4057.8s
+[Stage B] Batch 58: processed 69600/77748, distinct rank>=2=714 (r3=12, r>=4=0), total_elapsed=4062.2s
+[Stage B] Batch 59: processed 70800/77748, distinct rank>=2=716 (r3=12, r>=4=0), total_elapsed=4065.8s
+[Stage B] Batch 60: processed 72000/77748, distinct rank>=2=720 (r3=12, r>=4=0), total_elapsed=4069.7s
+[Stage B] Batch 61: processed 73200/77748, distinct rank>=2=724 (r3=12, r>=4=0), total_elapsed=4073.9s
+[Stage B] Batch 62: processed 74400/77748, distinct rank>=2=729 (r3=12, r>=4=0), total_elapsed=4079.1s
+[Stage B] Batch 63: processed 75600/77748, distinct rank>=2=731 (r3=12, r>=4=0), total_elapsed=4083.4s
+[Stage B] Batch 64: processed 76800/77748, distinct rank>=2=734 (r3=12, r>=4=0), total_elapsed=4091.9s
+[Stage B] Batch 65: processed 77748/77748, distinct rank>=2=734 (r3=12, r>=4=0), total_elapsed=4092.2s
+[Stage C] Twist scan up to |d|<24: summary={'11a1': {'0': 13, '1': 18}, '37a1': {'0': 16, '1': 15}, '389a1': {'1': 11, '0': 11}, '433a1': {'1': 10, '0': 12}, '5077a1': {'0': 6, '1': 4}}, total_elapsed=4094.8s
+[Stage C] Twist scan up to |d|<48: summary={'11a1': {'0': 27, '1': 33, '2': 1}, '37a1': {'0': 28, '1': 28, '2': 2}, '389a1': {'1': 15, '0': 15, '2': 1}, '433a1': {'1': 13, '0': 17, '2': 1}, '5077a1': {'0': 6, '1': 4}}, total_elapsed=4101.0s
+[Stage C] Twist scan up to |d|<74: summary={'11a1': {'0': 42, '1': 47, '2': 2}, '37a1': {'0': 31, '1': 34, '2': 4}, '389a1': {'1': 17, '0': 16, '2': 1}, '433a1': {'1': 14, '0': 17, '2': 1}, '5077a1': {'0': 6, '1': 4}}, total_elapsed=4110.4s
+[Stage C] Twist scan up to |d|<98: summary={'11a1': {'0': 51, '1': 56, '2': 2}, '37a1': {'0': 34, '1': 40, '2': 7}, '389a1': {'1': 17, '0': 16, '2': 1}, '433a1': {'1': 14, '0': 17, '2': 1}, '5077a1': {'0': 6, '1': 4}}, total_elapsed=4115.0s
+[Stage C] Twist scan up to |d|<123: summary={'11a1': {'0': 55, '1': 61, '2': 4}, '37a1': {'0': 38, '1': 44, '2': 9}, '389a1': {'1': 17, '0': 16, '2': 1}, '433a1': {'1': 14, '0': 17, '2': 1}, '5077a1': {'0': 6, '1': 4}}, total_elapsed=4123.1s
+[Stage C] Twist scan up to |d|<147: summary={'11a1': {'0': 58, '1': 68, '2': 5}, '37a1': {'0': 42, '1': 49, '2': 10}, '389a1': {'1': 17, '0': 16, '2': 1}, '433a1': {'1': 14, '0': 17, '2': 1}, '5077a1': {'0': 6, '1': 4}}, total_elapsed=4126.4s
+[Stage C] Twist scan up to |d|<175: summary={'11a1': {'0': 63, '1': 75, '2': 6}, '37a1': {'0': 47, '1': 54, '2': 10}, '389a1': {'1': 17, '0': 16, '2': 1}, '433a1': {'1': 14, '0': 17, '2': 1}, '5077a1': {'0': 6, '1': 4}}, total_elapsed=4127.4s
+[Stage C] Twist scan up to |d|<198: summary={'11a1': {'0': 69, '1': 80, '2': 6}, '37a1': {'0': 47, '1': 56, '2': 12}, '389a1': {'1': 17, '0': 16, '2': 1}, '433a1': {'1': 14, '0': 17, '2': 1}, '5077a1': {'0': 6, '1': 4}}, total_elapsed=4128.3s
+[Stage C] Twist scan up to |d|<220: summary={'11a1': {'0': 73, '1': 86, '2': 7}, '37a1': {'0': 47, '1': 56, '2': 12}, '389a1': {'1': 17, '0': 16, '2': 1}, '433a1': {'1': 14, '0': 17, '2': 1}, '5077a1': {'0': 6, '1': 4}}, total_elapsed=4128.8s
+[Stage C] Twist scan up to |d|<247: summary={'11a1': {'0': 78, '1': 92, '2': 7}, '37a1': {'0': 47, '1': 57, '2': 13}, '389a1': {'1': 17, '0': 16, '2': 1}, '433a1': {'1': 14, '0': 17, '2': 1}, '5077a1': {'0': 6, '1': 4}}, total_elapsed=4129.5s
+[Stage C] Twist scan up to |d|<270: summary={'11a1': {'0': 84, '1': 97, '2': 8}, '37a1': {'0': 48, '1': 58, '2': 13}, '389a1': {'1': 17, '0': 16, '2': 1}, '433a1': {'1': 14, '0': 17, '2': 1}, '5077a1': {'0': 6, '1': 4}}, total_elapsed=4130.1s
+[Stage C] Twist scan up to |d|<296: summary={'11a1': {'0': 87, '1': 103, '2': 9}, '37a1': {'0': 48, '1': 58, '2': 13}, '389a1': {'1': 17, '0': 16, '2': 1}, '433a1': {'1': 14, '0': 17, '2': 1}, '5077a1': {'0': 6, '1': 4}}, total_elapsed=4130.7s
+[Stage C] Twist scan up to |d|<320: summary={'11a1': {'0': 92, '1': 107, '2': 10}, '37a1': {'0': 48, '1': 58, '2': 13}, '389a1': {'1': 17, '0': 16, '2': 1}, '433a1': {'1': 14, '0': 17, '2': 1}, '5077a1': {'0': 6, '1': 4}}, total_elapsed=4137.9s
+[Stage C] Twist scan up to |d|<347: summary={'11a1': {'0': 93, '1': 111, '2': 10}, '37a1': {'0': 48, '1': 58, '2': 13}, '389a1': {'1': 17, '0': 16, '2': 1}, '433a1': {'1': 14, '0': 17, '2': 1}, '5077a1': {'0': 6, '1': 4}}, total_elapsed=4138.2s
+[Stage C] Twist scan up to |d|<351: summary={'11a1': {'0': 93, '1': 111, '2': 10}, '37a1': {'0': 48, '1': 58, '2': 13}, '389a1': {'1': 17, '0': 16, '2': 1}, '433a1': {'1': 14, '0': 17, '2': 1}, '5077a1': {'0': 6, '1': 4}}, total_elapsed=4138.2s
+[Stage D] Deep resolving 546 unresolved curves...
+[Stage D] Extended radius<142: distinct rank>=2=737, total_elapsed=4698.7s
+[Stage D] Extended radius<144: distinct rank>=2=743, total_elapsed=4705.0s
+[Stage D] Extended radius<146: distinct rank>=2=772, total_elapsed=4723.4s
+[Stage D] Extended radius<148: distinct rank>=2=775, total_elapsed=4726.9s
+[Stage D] Extended radius<150: distinct rank>=2=780, total_elapsed=4734.2s
+[Stage D] Extended radius<151: distinct rank>=2=783, total_elapsed=4740.5s
+[Stage D] Extended radius<152: distinct rank>=2=785, total_elapsed=4744.6s
+[Stage D] Extended radius<153: distinct rank>=2=786, total_elapsed=4747.5s
+[Stage D] Extended radius<154: distinct rank>=2=789, total_elapsed=4752.6s
+[Stage D] Extended radius<155: distinct rank>=2=795, total_elapsed=4761.7s
+[Stage D] Extended radius<156: distinct rank>=2=797, total_elapsed=4767.6s
+[Stage D] Extended radius<157: distinct rank>=2=803, total_elapsed=4772.8s
+[Stage D] Extended radius<158: distinct rank>=2=804, total_elapsed=4775.0s
+[Stage D] Extended radius<159: distinct rank>=2=805, total_elapsed=4777.1s
+[Stage D] Extended radius<160: distinct rank>=2=806, total_elapsed=4779.6s
+[Stage D] Extended radius<161: distinct rank>=2=815, total_elapsed=4791.0s
+[Stage D] Extended radius<162: distinct rank>=2=815, total_elapsed=4791.1s
+[Stage D] Extended radius<163: distinct rank>=2=819, total_elapsed=4796.8s
+[Stage D] Extended radius<164: distinct rank>=2=821, total_elapsed=4801.2s
+[Stage D] Extended radius<165: distinct rank>=2=824, total_elapsed=4803.4s
+[Stage D] Extended radius<166: distinct rank>=2=824, total_elapsed=4803.8s
+[Stage D] Extended radius<167: distinct rank>=2=831, total_elapsed=4816.4s
+[Stage D] Extended radius<168: distinct rank>=2=831, total_elapsed=4816.7s
+[Stage D] Extended radius<169: distinct rank>=2=832, total_elapsed=4819.5s
+[Stage D] Extended radius<170: distinct rank>=2=837, total_elapsed=4826.0s
+[Stage D] Extended radius<171: distinct rank>=2=840, total_elapsed=4829.2s
+[Stage D] Extended radius<172: distinct rank>=2=845, total_elapsed=4835.4s
+[Stage D] Extended radius<173: distinct rank>=2=846, total_elapsed=4837.5s
+[Stage D] Extended radius<174: distinct rank>=2=846, total_elapsed=4837.8s
+[Stage D] Extended radius<175: distinct rank>=2=852, total_elapsed=4843.3s
+[Stage D] Extended radius<176: distinct rank>=2=853, total_elapsed=4846.4s
+[Stage D] Extended radius<177: distinct rank>=2=862, total_elapsed=4855.0s
+[Stage D] Extended radius<178: distinct rank>=2=863, total_elapsed=4857.4s
+[Stage D] Extended radius<179: distinct rank>=2=867, total_elapsed=4862.9s
+[Stage D] Extended radius<180: distinct rank>=2=870, total_elapsed=4868.6s
+[Stage D] Extended radius<181: distinct rank>=2=872, total_elapsed=4871.9s
+[Stage D] Extended radius<182: distinct rank>=2=874, total_elapsed=4875.7s
+[Stage D] Extended radius<183: distinct rank>=2=877, total_elapsed=4880.6s
+[Stage D] Extended radius<184: distinct rank>=2=879, total_elapsed=4883.9s
+[Stage D] Extended radius<185: distinct rank>=2=881, total_elapsed=4888.8s
+[Stage D] Extended radius<186: distinct rank>=2=881, total_elapsed=4889.1s
+[Stage D] Extended radius<187: distinct rank>=2=885, total_elapsed=4893.4s
+[Stage D] Extended radius<188: distinct rank>=2=886, total_elapsed=4895.3s
+[Stage D] Extended radius<189: distinct rank>=2=888, total_elapsed=4898.1s
+[Stage D] Extended radius<190: distinct rank>=2=891, total_elapsed=4901.3s
+[Stage D] Extended radius<191: distinct rank>=2=895, total_elapsed=4907.3s
+[Stage D] Extended radius<192: distinct rank>=2=896, total_elapsed=4910.5s
+[Stage D] Extended radius<193: distinct rank>=2=901, total_elapsed=4915.9s
+[Stage D] Extended radius<194: distinct rank>=2=902, total_elapsed=4918.0s
+[Stage D] Extended radius<195: distinct rank>=2=906, total_elapsed=4924.7s
+[Stage D] Extended radius<196: distinct rank>=2=908, total_elapsed=4929.1s
+[Stage D] Extended radius<197: distinct rank>=2=919, total_elapsed=4937.1s
+[Stage D] Extended radius<198: distinct rank>=2=919, total_elapsed=4937.3s
+[Stage D] Extended radius<199: distinct rank>=2=920, total_elapsed=4940.4s
+[Stage D] Extended radius<200: distinct rank>=2=921, total_elapsed=4944.1s
+[Stage D] Extended radius<201: distinct rank>=2=922, total_elapsed=4945.4s
+[Stage D] Extended radius<202: distinct rank>=2=925, total_elapsed=4949.4s
+[Stage D] Extended radius<203: distinct rank>=2=926, total_elapsed=4951.8s
+[Stage D] Extended radius<204: distinct rank>=2=928, total_elapsed=4956.1s
+[Stage D] Extended radius<205: distinct rank>=2=929, total_elapsed=4959.1s
+[Stage D] Extended radius<206: distinct rank>=2=929, total_elapsed=4959.3s
+[Stage D] Extended radius<207: distinct rank>=2=934, total_elapsed=4966.5s
+[Stage D] Extended radius<208: distinct rank>=2=935, total_elapsed=4968.8s
+[Stage D] Extended radius<209: distinct rank>=2=942, total_elapsed=4976.8s
+[Stage D] Extended radius<210: distinct rank>=2=945, total_elapsed=4979.8s
+[Stage D] Extended radius<211: distinct rank>=2=947, total_elapsed=4984.7s
+[Stage D] Extended radius<212: distinct rank>=2=949, total_elapsed=4994.2s
+[Stage D] Extended radius<213: distinct rank>=2=951, total_elapsed=4997.3s
+[Stage D] Extended radius<214: distinct rank>=2=951, total_elapsed=4997.5s
+[Stage D] Extended radius<215: distinct rank>=2=954, total_elapsed=5001.5s
+[Stage D] Extended radius<216: distinct rank>=2=954, total_elapsed=5001.6s
+[Stage D] Extended radius<217: distinct rank>=2=959, total_elapsed=5006.5s
+[Stage D] Extended radius<218: distinct rank>=2=960, total_elapsed=5009.9s
+[Stage D] Extended radius<219: distinct rank>=2=962, total_elapsed=5013.6s
+[Stage D] Extended radius<220: distinct rank>=2=965, total_elapsed=5019.8s
+[Stage D] Extended radius<221: distinct rank>=2=965, total_elapsed=5020.1s
+[Stage D] Extended radius<222: distinct rank>=2=966, total_elapsed=5021.4s
+[Stage D] Extended radius<223: distinct rank>=2=970, total_elapsed=5029.1s
+[Stage D] Extended radius<224: distinct rank>=2=972, total_elapsed=5031.3s
+[Stage D] Extended radius<225: distinct rank>=2=977, total_elapsed=5038.2s
+[Stage D] Extended radius<226: distinct rank>=2=982, total_elapsed=5044.4s
+[Stage D] Extended radius<227: distinct rank>=2=986, total_elapsed=5051.0s
+[Stage D] Extended radius<228: distinct rank>=2=987, total_elapsed=5053.3s
+[Stage D] Extended radius<229: distinct rank>=2=989, total_elapsed=5057.1s
+[Stage D] Extended radius<230: distinct rank>=2=991, total_elapsed=5061.2s
+[Stage D] Extended radius<231: distinct rank>=2=992, total_elapsed=5066.8s
+[Stage D] Extended radius<232: distinct rank>=2=993, total_elapsed=5069.2s
+[Stage D] Extended radius<233: distinct rank>=2=993, total_elapsed=5069.5s
+[Stage D] Extended radius<234: distinct rank>=2=993, total_elapsed=5069.6s
+[Stage D] Extended radius<235: distinct rank>=2=995, total_elapsed=5072.7s
+[Stage D] Extended radius<236: distinct rank>=2=995, total_elapsed=5072.8s
+[Stage D] Extended radius<237: distinct rank>=2=1001, total_elapsed=5080.5s
+[Stage D] Extended radius<238: distinct rank>=2=1001, total_elapsed=5080.7s
+[Stage D] Extended radius<239: distinct rank>=2=1003, total_elapsed=5087.7s
+[Stage D] Extended radius<240: distinct rank>=2=1003, total_elapsed=5087.9s
+[Stage D] Extended radius<241: distinct rank>=2=1011, total_elapsed=5099.5s
+[Stage D] Extended radius<242: distinct rank>=2=1014, total_elapsed=5104.0s
+[Stage D] Extended radius<243: distinct rank>=2=1015, total_elapsed=5106.9s
+[Stage D] Extended radius<244: distinct rank>=2=1019, total_elapsed=5112.3s
+[Stage D] Extended radius<245: distinct rank>=2=1022, total_elapsed=5120.4s
+[Stage D] Extended radius<246: distinct rank>=2=1022, total_elapsed=5120.6s
+[Stage D] Extended radius<247: distinct rank>=2=1027, total_elapsed=5128.1s
+[Stage D] Extended radius<248: distinct rank>=2=1028, total_elapsed=5130.6s
+[Stage D] Extended radius<249: distinct rank>=2=1028, total_elapsed=5130.8s
+[Stage D] Extended radius<250: distinct rank>=2=1029, total_elapsed=5133.4s
+[Stage D] Extended radius<251: distinct rank>=2=1031, total_elapsed=5136.5s
+[Stage D] Extended radius<252: distinct rank>=2=1031, total_elapsed=5136.6s
+[Stage D] Extended radius<253: distinct rank>=2=1033, total_elapsed=5139.7s
+[Stage D] Extended radius<254: distinct rank>=2=1034, total_elapsed=5142.3s
+[Stage D] Extended radius<255: distinct rank>=2=1039, total_elapsed=5149.1s
+[Stage D] Extended radius<256: distinct rank>=2=1041, total_elapsed=5152.1s
+[Stage D] Extended radius<257: distinct rank>=2=1047, total_elapsed=5158.6s
+[Stage D] Extended radius<258: distinct rank>=2=1047, total_elapsed=5158.7s
+[Stage D] Extended radius<259: distinct rank>=2=1048, total_elapsed=5161.4s
+[Stage D] Extended radius<260: distinct rank>=2=1050, total_elapsed=5164.2s
+[Stage D] Extended radius<261: distinct rank>=2=1051, total_elapsed=5166.2s
+[Stage D] Extended radius<262: distinct rank>=2=1052, total_elapsed=5170.1s
+[Stage D] Extended radius<263: distinct rank>=2=1055, total_elapsed=5177.0s
+[Stage D] Extended radius<264: distinct rank>=2=1057, total_elapsed=5180.2s
+[Stage D] Extended radius<265: distinct rank>=2=1060, total_elapsed=5184.3s
+[Stage D] Extended radius<266: distinct rank>=2=1060, total_elapsed=5184.4s
+[Stage D] Extended radius<267: distinct rank>=2=1064, total_elapsed=5190.3s
+[Stage D] Extended radius<268: distinct rank>=2=1064, total_elapsed=5190.4s
+[Stage D] Extended radius<269: distinct rank>=2=1067, total_elapsed=5194.4s
+[Stage D] Extended radius<270: distinct rank>=2=1069, total_elapsed=5200.5s
+[Stage D] Extended radius<271: distinct rank>=2=1072, total_elapsed=5205.3s
+[Stage D] Extended radius<272: distinct rank>=2=1075, total_elapsed=5208.7s
+[Stage D] Extended radius<273: distinct rank>=2=1081, total_elapsed=5216.8s
+[Stage D] Extended radius<274: distinct rank>=2=1082, total_elapsed=5219.1s
+[Stage D] Extended radius<275: distinct rank>=2=1086, total_elapsed=5224.8s
+[Stage D] Extended radius<276: distinct rank>=2=1086, total_elapsed=5224.9s
+[Stage D] Extended radius<277: distinct rank>=2=1088, total_elapsed=5227.5s
+[Stage D] Extended radius<278: distinct rank>=2=1088, total_elapsed=5227.9s
+[Stage D] Extended radius<279: distinct rank>=2=1090, total_elapsed=5233.5s
+[Stage D] Extended radius<280: distinct rank>=2=1092, total_elapsed=5236.2s
+[Stage D] Extended radius<281: distinct rank>=2=1094, total_elapsed=5238.8s
+[Stage D] Extended radius<282: distinct rank>=2=1094, total_elapsed=5238.9s
+[Stage D] Extended radius<283: distinct rank>=2=1095, total_elapsed=5241.8s
+[Stage D] Extended radius<284: distinct rank>=2=1096, total_elapsed=5250.5s
+[Stage D] Extended radius<285: distinct rank>=2=1097, total_elapsed=5253.4s
+[Stage D] Extended radius<286: distinct rank>=2=1098, total_elapsed=5255.4s
+[Stage D] Extended radius<287: distinct rank>=2=1103, total_elapsed=5262.5s
+[Stage D] Extended radius<288: distinct rank>=2=1103, total_elapsed=5262.6s
+[Stage D] Extended radius<289: distinct rank>=2=1110, total_elapsed=5271.3s
+[Stage D] Extended radius<290: distinct rank>=2=1115, total_elapsed=5278.3s
+[Stage D] Extended radius<291: distinct rank>=2=1117, total_elapsed=5282.5s
+[Stage D] Extended radius<292: distinct rank>=2=1119, total_elapsed=5284.6s
+[Stage D] Extended radius<293: distinct rank>=2=1120, total_elapsed=5288.0s
+[Stage D] Extended radius<294: distinct rank>=2=1121, total_elapsed=5290.2s
+[Stage D] Extended radius<295: distinct rank>=2=1124, total_elapsed=5294.1s
+[Stage D] Extended radius<296: distinct rank>=2=1125, total_elapsed=5296.5s
+[Stage D] Extended radius<297: distinct rank>=2=1125, total_elapsed=5296.7s
+[Stage D] Extended radius<298: distinct rank>=2=1126, total_elapsed=5298.3s
+[Stage D] Extended radius<299: distinct rank>=2=1126, total_elapsed=5298.6s
+[Stage D] Extended radius<300: distinct rank>=2=1126, total_elapsed=5298.9s
+[Stage D] Extended radius<301: distinct rank>=2=1128, total_elapsed=5303.0s
+Exp 5 COMPLETE! Total session elapsed: 5303.01s
